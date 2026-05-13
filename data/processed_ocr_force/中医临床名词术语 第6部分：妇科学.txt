@@ -1,0 +1,245 @@
+--- 第 1 页 ---
+ICS 01.040.11 (CS ( 10
+@昌 巾华人民共利困国'家标 佳 GB/'' 42467.6-2023
+中医临床名词术语 第 6部分:妇科学
+Clinical terminology 0[ traditional Chinese nedicinc- Part 6:Gynccology
+2023-03-17 发布
+2023-03-17 实施
+国家市场监督管琪总局 发 布 困家标-化管琪委员会
+
+--- 第 2 页 ---
+GB/T 42467.6-2023
+目 ^次
+前言 引言 1 范围 2 规范性引用文件 3 总论
+4 月经病 5 带下病 6 妊娠病 7 产后病 8 妇科杂病 参考文献 索引
+
+--- 第 3 页 ---
+GB/T 42467.6-2023
+前 ^言
+本文件按照 GB/I 1.1 2020《标准化工作导则 笫1部分:标准化文件的结构和起草规则》的规定 起草 本文件是 GB/T 42467《中医临床名词术语》第6部分 GB/T 42467己经发布了以下部分: 笫1部分:内科学; 笫2部分:外科学; 笫3部分:皮肤科学; 笫4部分:肛肠科学; 笫5部分:骨伤科学; 第6部分:妇科学; 笫7部分:儿科学; 笫8部分:眼科学; 笫9部分:耳鼻喉科学= 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。 本文件由国家中医药管理局提出 本文件由全国中医标雄化技术委员会(SAC/TC 478)归口 本文件起草单位:中国中医科学院中国医史文献研究所 ,全国科学技术名词审定委员会中医药学名 词审定委员会 中华中医药学会 中国中医科学院.北京中医药大学东直门医院 中日友好医院,河北中 医学院.广州中医药大学第一附属医院.广东省中医院 ,成都中医药大学 ,首都医科大学附属北京妇产 医院。 本文件主要起草人:朱建平 ,王永炎.洪梅 ,高新颜 ,蔡景峰 苏祥飞 ,邱功,赵艳 ,吴文清 ,肖承惊, 许润三.杜惠兰 ,罗颂平.壬小云 陆华 ,壬景尚 ,段笑娇。
+
+--- 第 4 页 ---
+GB/T 42467.6-2023
+引 ^言
+中医药学是我国传统的科学技术中唯一能完整地保留至今并以自身独特的体系仍在继续发展的学 科 ,有很强的生命力。这种生命力来自于它所具有的独特理论体系及确切的临床疗效。中医药独特的 理论是由独特的概念构成的 ,而中医药独特的概念是由中国独特的语言所构成的中医药术语来表述的 。 中医药术语的标准化.是中医药学制定标准.学科规范的基础性工作 ,是一项十分重要的系统工程。 它对于中医药知识的传播 ,国内外医药交流 ,学科与行业间的沟通 ,中医药科技成果的推广使用和生产 技术的发展.中医药书刊和教材的编辑出版 ,特别是对中医药现代化.产业化.国际化.都具有十分重要 而深远的意义。 GB/T 42467《中医临床名词术语 是指导中医教学 医疗.科学研究.管理 生产.经瞢 ,新闻出版及 学术交流中有关"中医临床名词术语"规范使用的基础性和通用性标准 按照国家中医药管理局中医药 重点学科建设专家委员会中医药学科建设规划指导目录 ,GB/T 42467《中医临床名词术语 》由 9个部分 构成。 笫1部分:内科学。目的在于规范内科疾病名词术语的使用 笫2部分:外科学。 目的在于规范外科疾病名词术语的使用 笫3部分:皮肤科学。 目的在于规范皮肤科疾病名词术语的使用 笫4部分:肛肠科学 = 目的在于规范肛肠科疾病名词术语的使用 笫5部分:骨伤科学。 目的在于规范骨伤科疾病名词术语的使用_ 笫6部分:妇科学= 目的在于规范妇科疾病名词术语的使用 笫7 部分:儿科学 目的在于规范儿科疾病名词术语的使用 笫8部分:眼科学 目的在于规范眼科疾病名词术语的使用 -笫9部分:耳鼻喉科学。目的在于规范耳鼻喉科疾病名词术语的使用。 GB/T 42467《中医临床名词术语 》选词原则:坚持能中不酉 ,切合临床实用.相对的完整性;选词范 围:以中医各专科疾病为主.适当选取部分西医病名且属中医优势病种 ,概念内涵明确(如糖尿病视网膜 病娈 子宫内膜异位症等) ,中医文献原无记载属新近出现的疾病(如艾滋病等) ,部分古病名(如心衰,肾 衰等) 本文件规范的妇科疾病名词术语是目前本领域专家的长期共识,而临床上出现的新疾病 ,尚未规范 的新病名 ,有待临床发展和学术进步 ,领域专家达到共识后 ,予以补充。
+
+--- 第 5 页 ---
+GB/T 42467.6-2023
+中医临床名词术语 第6部分:妇科学
+1 范围
+本文件界定了中医妇科学总论 ,月经病 ,带下病 ,妊娠病 ,产后病 ,妇科杂病等术语的中文名 ,英文 名.定义。 本文件适用于中医教学 医疗.科学研究 管理 生产 经营.新闻出版及学术交流等。
+2 规范性引用文件
+本文件没有规范性引用文件
+3 总论
+3.1 中医妇科学 gynecology Of traditional Chinese medicine ; traditional Chinese gynecology; TCM gyne- cology 研究妇女生理.病理特点和月经病.带下病.妊娠病 ,产后病及杂病等妇女特有疾病的诊断,治疗与 预防的临床中医学科。
+4 月经病
+4.1 月经病 menstruation disease / disorder ; menopathy 月经的周期.经期和经量.经质.经色发生异常 ,伴随月经周期或于经断前后出现明显不适症状的疾 病的统称= 4.2 月经不调 menstrual irregularities 月经周期.经期.经量的异常 ,即月经先期 ,月经后期.月经先后无定期 ,经期延长.月经过多 月经过 少等的统称_ 4.2.1 月经先期 advanced menstruation 以月经提前?天至半月以内者 ,并且连续发生 2个周期以上 ,经期基本正常为特征的月经病 4.2.2 月经后期 delayed menstruation 以月经周期错后 7天以上.甚至3~5个月一行,并且连续发生 2个月经周期以上 ,经期基本正常为 特征的月经病 _ 4.2.3 月经先后无定期 irregular menstruation Cycle 以月经周期时或提前时或延后 7天以上.交替不定.且连续 3 个周期以上为特征的月经病 _
+
+--- 第 6 页 ---
+GB/T 42467.6-2023
+4.2.4 经期延长 prolonged menstruation ; menostaxis 以月经周期正常 ,经期超过7天以上.葚或淋漓 2周方净为特征的月经病 4.2.5 月经过多 heavy menstrual bleeding; menorrhagia 以月经周期正常.经量明显多于正常 ,超过 &0 mI , 连续发生 2个周期以上为特征的月经病 4.2.6 月经过少 decreased menstruation ; scanty menstruation ; hypomenorrhea 以月经周期正常.经量明显少于正常经量的二分之一,或少于20 mI , 或经期不足 2天.甚或点滴即 净 ,且连续2个周期以上为特征的月经病 4.2.7 经间期出血 intermenstrual bleeding 以月经周期基本正常.在两次月经之间(排卵期 )发生周期性出血为特征的月经病 4.3 经行乳房胀痛 menstrual distending pain 0[ breasts 以行经前后或经期 ,周期性出现乳房胀满或疼痛 ,或伴乳头痒痛 ,经后缓解为特征的月经病 4.4 经行泄泻 menstrual diarrhea 以行经前后.经期.周期性出现大便泄泻 ,日行数次 ,经净自止为特征的月经病 4.5 经行浮肿 menstrual edema 以行经前后 ,经期出现周期性头面四肢浮肿 ,经后缓解为特征的月经病。 4.6 经行头痛 menstrual headache 以行经前后.经期出现周期性头痛 ,经后缓解为特征的月经病。 4.7 经行发热 menstrual [ever 以经前或经期出现周期性发热 ,经后缓解为特征的月经病 4.8 经行身痛 menstrual body pain 以行经前后.经期出现周期性身体疼痛.经后缓解为特征的月经病 4.9 经行吐衄 menstrual hematemesis and epistaxis 以经期出现周期性的吐血.鼻衄并伴有月经量少或不行 ,经后缓解为特征的月经病 4.10 经行口糜 menstrual aphthous stomatitis 以经前.经期出现周期性口舌糜烂.生疮.经后缓解为特征的月经病 4.11 经行风疹块 menstrual wheal ; menstrual urticaria 以经前.经期出现周期性皮肤起疹块 ,瘙痒异常 ,经后自愈为特征的月经病 4.12 经行情志异常 menstrual mental disorders 以经前.经期出现周期性烦躁易怒 ,情忐抑郁.悲伤欲哭.坐卧不宁 ,经后又复如常人为特征的月 2
+
+--- 第 7 页 ---
+GB/T 42467.6-2023
+经病 4.13
+经行眩晕 menstrual vertigo 以行经前后.经期 ,出现周期性头晕目眩 ,视物昏花 ,经后缓解为特征的月经病 = 4.14 闭经 amenorrhea 以女子年逾 16周岁无月经来潮 ,或巳有月经中断6个月以上为特征的月经病 _ 4.15 经水早断 premature menopause 以 40 岁之前月经稀发大于4个月或闭经为主要表现的月经病 _ 注: 相当于卵巢早衰。 4.16 痛经 dysmenorrhea 以行经前后.经期 ,出现周期性小腹痛 ,或痛引腰骶,甚至剧痛晕厥 ,经后缓解为特征的月经病。 4.17 子宫内膜异位症 endometriosis ; EMI 子宫内膜组织(腺体和间质)出现在子宫体以外部位 ,引起周期性下腹痛与痛经为主要表现的妇科 疾病。 4.18 多囊卵巢综合征 polycystic ovary syndrome; PCOS 以持续性无排卵 ,雄性激素过多和胰岛素抵抗 ,生育期妇女出现月经紊乱.不孕.肥胖 ,多毛.痤 疮.双侧卵巢呈多囊性增大等为主要表现的生殖功能障碍与糖代谢异常并存的内分泌紊乱综合征。 4.19 崩漏 metrorrhagia and metrostaxis 以妇女月经周期紊乱.阴道突然大量下血不止 ,或小量下血淋漓不断为主要表现的月经病 4.20 崩中 metrorrhagia 以妇女月经周期紊乱.阴道下血不止 ,量大而势急如崩为主要表现的月经病 4.21 漏下 metrostaxis 以妇女月经周期紊乱.阴道下血 ,量少而淋漓不断为主要表现的月经病 _ 4.22 绝经前后诸证 perimenopausal disorders 妇女在绝经期前后 ,出现月经紊乱 ,烘热汗出 ,面赤口干.手足心热 ,或烦躁易怒 ,头晕目眩 ,耳鸣心 悸 ,失眠健忘 ,腰背酸痛等特征的月经病 - 4.23 经断复来 vaginal bleeding after menopause 以妇女绝经后又见阴道出血为特征的疾病 4.24 绝经妇女骨质疏松症 postmenopausal osteoporosis 以绝经后腰背疼痛.腰酸膝软 ,骨密度降低 ,容易骨折为主要表现的与绝经有关的代谢性骨病 3
+
+--- 第 8 页 ---
+GB/I 42467.6-2023
+5 带下病
+5.1 带下病 leucorrhea disease /disorder 以带下量.色.质.气味异常为主要表现的疾病 5.2 带下过多 profuse vaginal discharge 以带下量明显增多为特征的带下病。 5.3 带下过少 oligo-vaginal discharge 以带下量明显减少为特征的带下病 = 5.4 白带[病] White leucorrhea disease 带下以色白为主的带下病 5.5 黄带[病] yellow leucorrhea disease 带下以色黄为主的带下病 5.6 赤带[病] red leucorrhea disease 以带下似血非血昱红色黏液.或如洗肉水样为特征的带下病- 5.7 五色带[病] parti-colored leucorrhea disease 以带下赤自相杂或五色杂呈.葚至腐臭难闻为特征的带下病。
+6 妊娠病
+6.1 妊娠病 gestational disease / disorder 妇女在妊娠期闻.出现与妊娠有关疾病的统称 6.2 妊娠恶阻 morning sickness ; hyperemesis gravidarum 以严重的恶心呕吐.头晕厌食.甚则食入即吐等为特征的妊娠病 6.3 妊娠腹痛 abdominal pain during pregnancy 胞阻 出现以小腹疼痛为特征的妊娠病 6.4 异位妊娠 ectopic pregnancy ; heterotopic pregnancy 受精卵在子宫体腔以外着床发育 ,以一侧下腹疼痛.不规则阴道出血等为特征的妊娠病 _ 6.5 胎漏 vaginal bleeding during pregnancy 以阴道少量出血 ,肘下时止 ,或淋漓不断 ,而无腰酸腹痛为特征的妊娠病
+
+--- 第 9 页 ---
+GB/T 42467.6-2023
+6.6 胎动不安 threatened abortion 以自觉胎动 ,下腹坠胀.腰酸腹痛 ,或伴阴道少量流血为特征的妊娠病 6.7 堕胎 early abortion 以妊娠 12周内 ,胚胎自然殒堕为特征的妊娠病 6.8 小产 late abortion 以妊娠12周~28周内,胎儿巳成形而自然殒堕为特征的妊娠病 6.9 早产 preterm birth ; premature delivery ; premature labor 以妊娠在 28 足周后至 37 足周前而中断妊娠为特征的妊娠病 6.10 滑胎 habitual abortion ; recurrent spontaneous abortion RSA 以堕胎或小产连续发生 3次或3次以上为特征的妊娠病 注: 相当于复发性流产.俗称习惯性流产 6.11 胎萎不长 retarded growth Of fetus 以孕妇腹形小于相应妊娠月份.胎儿存活而生长迟缓为特征的妊娠病 6.12 胎死不下 retenlion Of dead fetus ; missed abortion 以胎死胞中 ,不能自行排出为特征的妊娠病 6.13 子死腹中 dead fetus in uterus 以妊娠足月.临产前.产程中胎儿死于母腹中 ,不能自行娩出为特征的妊娠病 6.14 子烦 gestational dysphoria 妊娠烦 以烦闷不安.郁郁不乐.或烦躁易怒为特征的妊娠病 6.15 子悬 floating sensation pregnancy disease ; gestational suspension 胎气上逆 以妊娠中晚期孕妇出现胸胁胀满 ,甚则呼吸喘急 ,烦躁不安为特征的妊娠病 - 6.16 子肿 gestational edema L 妊娠肿胀 以妊娠中晚期.肢体面目发生肿胀为特征的妊娠病 6.17 子满 hydramnios 妊娠肿满 以妊娠 5个月后胎水过多 ,腹大异常 ,胸膈胀满 ,葚则喘不得卧为特征的妊娠病 _
+
+--- 第 10 页 ---
+GB/T 42467.6-2023
+6.18 子晕 gestational vertigo 妊娠眩晕 以妊娠中晚期.头晕目眩 ,视物模糊.葚者昏眩欲厥为特征的妊娠病 6.19 子痫 eclampsia 妊娠痫证 以妊娠晚期.临产时.新产后 ,忽然眩晕 ,倒仆 ,昏不知入,两目上视 ,牙关紧闭 ,口吐自沫,四肢抽 搐 ,全身强直.少顷可醒 ,时或复发.甚则昏迷不醒为特征的妊娠病 6.19.1 先兆子痫 preeclampsia 以妊娠晚期 ,或临产时 ,或新产后 ,忽然眩晕,头痛 ,眼花耳鸣 ,胸闷 ,恶心 ,呕吐 ,血压显著升高为特 征的子痫= 6.19.2 子痫发作期 attacking stage 0f eclampsia 以突然昏倒 ,不省人事 ,两目上视 ,瞳神散大.肌肉抽搐 ,牙关紧闭.喉中痰声漉漉或鼾声如雷 ,血压 持续偏高.脉搏加快等为特征而频繁发作的子痫 6.20 子喑 gestational aphonia 妊娠失音 以妊娠期闻 ,孕妇出现声音嘶哑 ,葚则不能出声为特征的妊娠病 6.21 子嗽 gestational cough 以妊娠期闻 ,咳嗽.久咳不己为特征的妊娠病 6.22 子淋 gestational stranguria 以妊娠期闻 ,尿频.尿急.淋漓涩痛为特征的妊娠病 6.23 妊娠小便不通 bladder pressure disorder ; urine retention during pregnancy 以妊娠期闻小便不通 ,小腹胀急疼痛为特征的妊娠病 6.24 妊娠大便不通 gestational constipation 以妊娠期闻大便秘结不通 ,或欲大便而努责不下为特征的妊娠病 = 6.25 妊娠泄泻 gestational diarrhea 以妊娠期闻腹痛肠鸣 ,大便次数增多.稀薄为特征的妊娠病 _ 6.26 妊娠瘙痒症 gestational pruritus 以妊娠期闻出现皮肤瘙痒 ,甚则遍及全身为特征的妊娠病 6.27 妊娠贫血 gestational anemia 以孕妇出现倦怠气短,面色淡白 ,食欲不振 ,甚至浮肿 ,血红蛋自或红细胞明显下降等为特征的妊 娠病
+
+--- 第 11 页 ---
+GB/T 42467.6-2023
+6.28 胎水过少 oligohydramnios 羊水过少 以妊娠晚期羊水量少于300 IL 为特征的妊娠病 6.29 孕痈 intestinal abscess during pregnancy 以妊娠期闻合并肠痈为特征的妊娠病 6.30 葡萄胎 hydatidiform mole 鬼胎 以胚胎异常 ,累累成串 ,细蒂相连 ,崩下血泡 ,状如葡萄为特征的妊娠病 _ 6.31 妊娠偏头痛 migraine during pregnancy 以孕妇出现单侧或双侧头痛.呈阵发性或持续性反复发作 ,恶心呕吐为特征的妊娠病。 6.32 妊娠消渴 consumptive thirst during pregnancy 原有隐性糖尿病而怀孕.以多饮.多食.多尿等为特征的妊娠病 6.33 妊娠疱疹 gestational pemphigoid 以孕妇外阴.肛周和阴道出现疱疹.色红肿起.继后形成溃疡,可有疼痛 ,自带增多.尿痛.乏力 ,低 热.腹股闻臀核肿大压痛等为特征的妊娠病 6.34 妊娠紫癜 gestational purpura 以孕妇皮下或黏膜出现紫斑,葚则鼻衄.尿血等为特征的妊娠病 6.35 妊娠风疹 gestational rubella 以孕妇出现皮肤发红起团块或斑疹 ,丘疹 ,伴发热.头痛为特征的妊娠病 _ 6.36 妊娠下肢抽筋 lower-limb spasm during pregnancy 以妊娠后期出现小腿抽痛 ,常在夜间或睡眠时加剧为特征的妊娠病 6.37 C 妊娠惊悸 gestational palpitation 以孕后心悸善惊 ,心神不宁为特征的妊娠病 6.38 妊娠乳痈 mammary abscess in pregnancy 妊娠期闻合并乳痈为主要特征的妊娠病 6.39 妊娠烦渴 vexation and thirst during pregnancy 以妊娠期间口干烦渴为特征的妊娠病 6.40 妊娠腰痛 gestational Iumbago 以妊娠期间腰痛为特征的妊娠病 _
+
+--- 第 12 页 ---
+GB/T 42467.6-2023
+6.41 妊娠遗尿 gestational enuresis 以妊娠晚期小便不能控制而自行排出为特征的妊娠病 6.42 过期妊娠 prolonged pregnancy 以妊娠足月逾 2周以上尚未临产为特征的妊娠病= 6.43 难产 difficult delivery 以妊娠足月临产时 ,胎儿不能顺利娩出为特征的妊娠病 6.44 胞衣不下 retention Of placenta 以胎儿娩出后 ,超过半小肘胎盘不能自然娩出为特征的妊娠病 6.45 胞膜先破 premature rupture Of amnion 以妊娠足月 ,分娩前或分娩早期腹痛刚作 ,胞膜巳破 ,胎水外流.影响分娩进程或致胎儿死亡为特征 的疾病_
+7 产后病
+7.1 产后病 postpartum disease / disorder ; puerperal disease / disorder 产妇在产褥期内发生与分娩或产褥有关疾病的统称 7.2 产后血崩 massive postpartum hemorrhage 以产妇在胎儿娩出后 ,突然阴道大量出血为特征的产后病 _ 7.3 晚期产后出血 late stage 0f postpartum hemorrhage 以分娩 24h后 ,产褥期内发生子宫持续或间断性大量出血为特征的产后病 7.4 产后血晕 postpartum hemorrhagic syncope 以产妇分娩后突然头晕眼花 ,不能起坐 ,心胸满闷 ,恶心呕吐 ,喘促气急 ,葚则神昏口噤 ,不省人事为 特征的产后病 _ 7.5 产后痉病 postpartum convulsion disease 以新产后或产褥期内.产妇突然项背强直 四肢抽搐 ,葚则口噤不开,角弓反张为特征的产后病= 7.6 产后大便难 postpartum constipation 以产后饮食如常 ,大便秘结艰涩 ,数月不解 ,或大便硬结 ,难以排出等为特征的产后病 7.7 产后发热 postpartum fever 以产褥期内 ,高热.寒战 ,或发热持续不退.或伴有其他症状为特征的产后病。 7.8 产后伤暑 postpartum summerheat affection 产后正值夏日,伤于暑邪 ,以身热汗出 ,烦渴引饮 ,面赤头晕.神疲乏力.胸闷气喘为特征的产后病
+
+--- 第 13 页 ---
+GB/T 42467.6-2023
+7.9 产后腹痛 postpartum abdominal pain 以产妇在产褥期发生与分娩有关的小腹疼痛为特征的产后病_ 7.10 恶露不绝 prolonged lochiorrhea ; postpartum lochiorrhea 以产后血性恶露持续 10天以上.仍淋漓不净为主要特征的产后病 _ 7.11 恶露不下 lochioschesis 以分娩后恶露蓄积胞中 ,停滞不下 ,或下亦甚少 ,小腹疼痛为特征的产后病_ 7.12 产后小便不通 postpartum retention 0f urine 以产后小便点滴而下,葚则闭塞不通.小腹胀急疼痛为特征的产后病 _ 7.13 产后小便淋痛 postpartum strangury 以产后小便淋漓涩痛 ,伴尿频.尿急等为特征的产后病 7.14 产后小便失禁 postpartum enuresis 以产后小便不能自制 ,或睡中自遗为特征的产后病 - 7.15 产后小便频数 postpartum frequent urination 以产后小便次数增多 ,劳累后加重等为特征的产后病 = 7.16 产后尿血 postpartum hemafuria 以产后小便中混有血液.而无疼痛之感为特征的产后病 7.17 产后自汗 postpartum spontaneous sweating 以产后清醒时汗出 ,不能自止 ,动则尤甚为特征的产后病 = 7.18 产后盗汗 postpartum night sweating 以产后睡眠中汗出湿衣 ,醒来自止为特征的产后病 7.19 产后身痛 postpartum body pain 以产褥期内 ,出现肢体与关节酸痛.麻木 ,重着为特征的产后病 _ 7.20 缺乳 oligogalactia 以哺乳期内 ,产妇乳汁葚少 ,葚则全无为特征的产后病 7.21 产后乳汁自溢 galactorrhea 以哺乳期内 ,乳汁不经婴儿吸吮而自然流出为特征的产后病 。 7.22 产后虚羸 postpartum debility 以产后饮食减少 ,四肢无力.动则气短自汗 ,头昏眼花.日渐疲乏羸瘦为特征的产后病
+
+--- 第 14 页 ---
+GB/T 42467.6-2023
+7.23 产后抑郁 postpartum depression 以产妇在分娩后出现情绪低落.精神抑郁为特征的产后病
+8 妇科杂病
+不孕症 infertility 以育龄期夫妇有规律性生活 ,未采取避孕措施.女子1年以上不受孕为主要表现的疾病 8.1.1 原发不孕[症] primary infertility 全不产 以育龄女子从未有过妊娠史 ,未避孕而不受孕为特征的不孕症 8.1.2 继发不孕[症] secondary infertility 断绪 以既往有过妊娠史 ,未避孕1年以上而不受孕为特征的不孕症 = 8.2 肠覃 lower abdominal mass [in woman] ;ovarian cyst 以胞宫旁少腹内出现圆滑柔韧的肿块,一般不影响月经为主要表现的疾病 注:相当于卵巢囊肿 _ 8.3 石瘢 stony uterine mass 以胞宫长有包块.质地坚硬.固定不移为主要表现的疾病 注: 相当于子宫肌瘤 8.4 阴户囊肿 vaginal CySt 以女性阴道口一侧或双侧出现囊性肿块为主要表现的疾病 8.5 宫颈息肉 cervical polyp 以宫颈管黏膜增生向宫颈外口凸出.形成一个或多个赘生物为主要表现的疾病 8.6 妇人癯瘢 pelvic mass in woman 以妇女下腹部有结块 ,或痛 ,或胀 ,或满 ,甚或阴道出血为主要表现的疾病 8.7 子宫颈癌 Cervical cancer 以带下赤自腥臭.不规则阴道出血 ,性交后出血 ,腰腹作痛及贫血 ,或严重消瘦等全身衰竭症状为主 要表现的位于子宫颈部的恶性肿瘤 8.8 阴挺 uterine Or vaginal prolapse 子宫脱垂 以子宫从正常位置沿阴道下移 ,甚至完全脱出于阴道口外 ,或阴道前后壁膨出为主要表现的疾病。 10
+
+--- 第 15 页 ---
+GB/T 42467.6-2023
+阴痒 pruritus vulvae 以妇女外阴部或阴道内瘙痒 ,葚则奇痒难忍 ,坐立不安为主要表现的疾病 8.10 阴疮 Vulval SOrC 以妇女阴户肿痛.甚则化脓破溃.或阴户侧出现肿块如蚕茧状等为主要表现的疾病 8.11 阴肿 vulval swelling 以妇女外阴部肿胀或伴有疼痛为主要表现的疾病 8.12 阴痛 Vaginal pain 以妇女阴中或阴户抽掣疼痛 ,葚或连及少腹为主要表现的疾病 _ 8.13 阴冷 Vulval coldness 以妇女自觉外阴及阴中寒冷 ,甚则冷及小腹臀部为主要表现的疾病 8.14 阴燥 vulval dryness 以妇女外阴皮肤和黏膜不同程度地娈自.粗糙.甚至逐渐萎缩为主要表现的疾病 8.15 阴吹 vaginal flatus ; [latus vaginalis 以妇女阴道中时时出气,或出气有声 ,状如矢气为主要表现的疾病 _ 8.16 脏躁 hysteria 以妇女情志异常 ,精神抑郁 ,心中烦乱.无故悲伤欲哭.哭笑无常 ,呵欠频作为主要表现的疾病 8.17 盆腔炎 pelvic inflammatory disease; PID 女性内生殖器官及周围组织.盆腔腹膜发生的炎症 ,以小腹或少腹疼痛拒按或坠胀.引及腰骶 ,或伴 发热.自带增多为主要表现的疾病。 8.17.1 急性盆腔炎性疾病 acute pelvic inflammatory disease 急性发作的以小腹或少腹疼痛拒按.伴高热恶寒 ,自带增多等为特征的盆腔炎。 8.17.2 CN9 盆腔炎性疾病后遗症 sequelae Of pelvic inflammatory disease ; sequelae O[ PID 反复发作 ,经久不愈的以小腹或少腹疼痛拒按或坠胀.引及腰骶 ,或伴低热 ,白带增多等为特征的盆 腔炎。 8.18 交接出血 postcoital bleeding; PCB 以妇女性交后阴道出血为主要表现的疾病 8.19 热入血室 heat invading blood chamber ; heat entering uterus 以妇女在经期或月经前后 ,因感受外邪.邪热乘虚侵入血窒.热与血搏 ,出现寒热如疟.或胸胁.少腹 满痛.或谵语 ,或伴经量异常为主要表现的疾病 11
+
+--- 第 16 页 ---
+GB/T 42467.6-2023
+8.20 性冷 asexuality 以妇女性欲低下 ,长期对性生活缺乏兴趣 ,甚至厌恶为主要表现的疾病 8.21 假孕 pseudocyesis ; false pregnancy 以育龄期妇女出现月经停闭.逐月腹大,甚或自觉有胎动感 ,而检查无妊娠体征为主要表现的疾病
+
+--- 第 17 页 ---
+GB/T 42467.6-2023
+参 考 文 献
+[1] GB/T 10112 2019 术语工作 原则与方法 [2] GB/T 15237.1一2000 术语工作 词汇 笫1部分:理论与应用 [3] GB/T 15657-2021 中医病证分类与代码 [4] GB/T 16785-2012 术语工作 概念和术语的协调 [5] GB/T 20001.1-2001 标|编写规则 第1部分:术语 [6] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词[M].北京:科学出版 社 ,2004. [7] 李经纬 ,区永欣.余瀛鳌 ,等.中医大辞典[M].北京:人民卫生出版社 ,1995. [8] 吴兰成.中医药学主题词表[M].北京:中医古籍出版社 ,1996. [9] 李振吉.中医药常用名词术语辞典[M].北京:中国中医药出版社 ,2001. [10] 中国大百科全书.传统医学卷编委会.中国大百科全书:传统医学卷[V].北京:大百科出版 社,1992. [11] 中国医学百科全书.中医学编辑委员会.中国医学百科全书:中医学[M].上海:上海科学技 术出版社,1997. [12] 姚乃礼.中医症状鉴别诊断学[M].北京:人民卫生出版社 ,2000. [13] 马宝璋.中医妇科学[M].上海:上海科学技术出版社 ,1997. [14] 欧阴惠卿.中医妇科学[M].北京:人民卫生出版社,2002. [15] 张玉珍.中医妇科学[M].北京:中国中医药出版社 ,2002. [16] 壬永炎 ,壬耀庭.今月中医妇科[M].北京:人民卫生出版社,2000. [17] 郑怀美.妇产科学:第3版[M].北京:人民卫生出版社,1980. [18] Alan H. DeCherney , Martin L. Pernoll. 现代妇产科疾病疾病诊断与洽疗:笫 &版[M].刘新 民.万小平 ,宋玉琴.主译.北京:人民卫生出版社,1998. [19] 朱杰.妇产科学[M].北京:人民卫生出版社.2012 [20] 罗颂平.中医妇产科学[M].北京:人民卫生出版社.2012 [21] 连方.中酉医结合妇产科学[M].北京:人民卫生出版社.2012 [22] 临床产科学编委会.临床产科学[M].天津:天津科学技术出版社,1999. [23] 金魁和.汉英医学大词典:笫 2版[M].北京:人民卫生出版社 ,2004. [24] Nigel Wiseman, Feng Ye. 实用英文中医辞典:英文笫 ? 版 [M]. 北京:人民卫生出版 社 ,2002. [25] 方廷钰 ,陈锋 ,壬梦琼 ,等.新汉英中医学词典[M].北京:中国医药科技出版社 ,2003. [26] 谢竹藩.中医药常用名词术语英译[M].北京:中国中医药出版社 ,2004. [27] 北京外国语学院英语系《汊英词典》编写组.汊英词典[M].北京:商务印书馆,1978. [28] 欧明.汉英中医辞典[M].广州:广东科技出版社 ,1986. [29] 原一祥 ,任继学 ,黄龙 ,等.汉英双解中医大辞典[M].北京:人民卫生出版社 ,1997. [30] 谢竹藩.楼之岑 ,黄孝楷 ,等.汉英中医药分类辞典[M].北京:新世界出版社 ,1994. [31] 北京中医药大学.汉英中医药学词典[M].北京:中医古籍出版社,1994. [32] 湖北中医学院《汉英中医药分类词典》编委会.汉英中医药分类词典 (计算机词库范本 ) [M].北京:科学出版社,1996. [33] 李照国.简明汊英中医词典[M].上海:上海科学技术出版社 ,2002. [34] 王晓鹰 ,章宜华 ,等.汊英医学词典[M].北京:外语教学与研究出版社 ,2003. 13
+
+--- 第 18 页 ---
+GB/T 42467.6-2023
+[35] 世界中医药学会联合会.中医基本名词术语中英对照国际标准[M].北京:人民卫生出版 社,2008. [36] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词:内科学 妇科学 儿 科学[M].北京:科学出版社,2011. [37] 朱建平 ,蔡永敏,黄涛 ,等.中医名词考证与规范:1-5卷[M]. 上海:上海科学技术出版社, 2020. [38] 张玉珍.中医妇科学[M].北京:中国中医药出版社.2007. [39] 犸晓玲 ,张婷婷.中医妇科学[M].北京:中国中医药出版社.2021. [40] World Health Organization Western Pacific Region。 WHO International Standard Termi- nologies on Traditional Medicine in the Western Pacific Region [M]. Manila: World Health Organization, 2007. [41] THO ICD-II Supplementary chapter traditional medicine conditions- Module。
+
+--- 第 19 页 ---
+GB/I' 42467.6-2023
+索 引
+汉语拼音索引
+断绪 多囊卵巢综合征 堕胎
+白带[病二 胞膜先破 胞衣不下 胞阻 崩漏 崩中 闭经 不孕症
+6.45 o 6.44
+6.3 4.19 4.20
+恶露不绝 恶露不下
+妇人瘸瘢
+产后病 产后大便难 产后盗汗 产后发热 产后腹痛 产后痉病 产后尿血 产后乳汁自溢 产后伤暑 产后身痛 产后小便不通 产后小便淋痛 产后小便频数 产后小便失禁 产后虚羸 产后血崩 产后血晕 产后抑郁 产后自汗 肠覃 赤带[病]
+宫颈息肉 鬼胎 过期妊娠
+7.7 7.9 7.5 7.16
+滑胎 黄带[病]
+7.19 7.12 7.13 7.15 7.14 7.22 7.2 7.4
+急性盆腔炎性疾病 继发不孕[症_ 假孕 交接出血 经断复来 经行发热 经行风疹块 经行浮肿 经行口糜 经行情志异常 经行乳房胀痛 经行身痛 经行头痛 经行吐衄 经行泄泻 经行眩晕 经间期出血
+带下病 带下过多 带下过少
+5.1 5.2 5.3
+
+--- 第 20 页 ---
+GB/I' 42467.6-2023
+经期延长 经水早断 绝经妇女骨质疏松症 绝经前后诸证
+妊娠遗尿 妊娠肿满 妊娠肿胀 妊娠紫癜
+漏下
+石瘢
+难产
+胎动不安 胎漏 胎气上逆 胎水过少 胎死不下 胎萎不长 痛经
+盆腔炎 盆腔炎性疾病后遗症 葡萄胎
+8.17 8.17.2 6.30
+全不产 缺乳
+晚期产后出血 五色带[病
+热入血室 妊娠病 妊娠大便不通 妊娠恶阻 妊娠烦渴 妊娠风疹 妊娠腹痛 妊娠惊悸 妊娠疱疹 妊娠偏头痛 妊娠贫血 妊娠乳痈 妊娠瘙痒症 妊娠失音 妊娠下肢抽筋 妊娠痫证 妊娠消渴 妊娠小便不通 妊娠泄泻 妊娠心烦 妊娠眩晕 妊娠腰痛 16
+先兆子痫 小产 性冷
+羊水过少 6.37 异位妊娠 6.33 阴疮 6.31 阴吹 6.27 阴户囊肿 6.38 阴冷 6.26 阴挺 6.20 阴痛 6.36 阴痒 6.19 ^阴燥 6.32 阴肿 6.23 原发不孕[症_ 6.25 月经病 6.14 月经不调 6.18 月经过多 6.40 月经过少
+8.10 8.15 8.4
+4.2 4.2.5 4.2.6
+
+--- 第 21 页 ---
+GB/I' 42467.6-2023
+月经后期 月经先后无定期 月经先期 孕痈
+4.2.2 4.2.3 4.2.1
+子宫脱垂 子淋 子满 子死腹中 子嗽 子痫 子痫发作期 子悬 子喑 子晕 子肿
+脏躁 早产 中医妇科学 子烦 子宫颈癌 子宫内膜异位症
+6.19.2 6.15
+6.20 6.18 6.16
+汉语笔画索引
+月经病
+三画
+五画
+小产 子死腹中 子肿 子宫内膜异位症 子宫脱垂 子宫颈癌 子晕 子烦 子悬 子淋 子喑 子痫 子痫发作期 子满 子嗽
+石瘢 白带[病 孕痈
+六画
+过期妊娠 早产 先兆子痫 全不产 多囊卵巢综合征 交接出血 产后大便难 产后小便不通 产后小便失禁 产后小便淋痛 产后小便频数 产后发热 产后伤暑 产后自汗 产后血晕 产后血崩 产后抑郁 产后身痛 产后尿血 产后乳汁自溢
+6.22 6.20 6.19 6.19.2 6.17
+8.18 7.6 7.12 7.14 7.13 7.15
+四画
+五色带[病_ 不孕症 中医妇科学 月经不调 月经过少 月经过多 月经先后无定期 月经先期 月经后期
+4.2 4.2.6 4.2.5 4.2.3 4.2.1 4.2.2
+7.23 7.19 7.16
+
+--- 第 22 页 ---
+GB/I' 42467.6-2023
+产后病 产后痉病 产后虚羸 产后盗汗 产后腹痛 闭经 羊水过少 异位妊娠 阴户囊肿 阴吹 阴冷 阴肿 阴挺 阴疮 阴痒 阴痛 阴燥 妇人癜瘢
+妊娠痫证 妊娠腰痛 妊娠腹痛 妊娠瘙痒症
+7.5 7.22 7.18
+画
+性冷 经水早断 经行口糜 经行风疹块 经行头痛 经行发热 经行吐衄 经行身痛 经行乳房胀痛 经行泄泻 经行眩晕 经行浮肿 经行情志异常 经间期出血 经断复来 经期延长
+8.15 8.13 8.11
+4.12 4.2.7 4.23 4.2.4
+七画
+赤带[病 肠覃 妊娠下肢抽筋 妊娠大便不通 妊娠小便不通 妊娠风疹 妊娠心烦 妊娠失音 妊娠乳痈 妊娠贫血 妊娠肿胀 妊娠肿满 妊娠泄泻 妊娠恶阻 妊娠眩晕 妊娠病 妊娠疱疹 妊娠烦渴 妊娠消渴 妊娠偏头痛 妊娠惊悸 妊娠紫癜 妊娠遗尿 18
+九画
+带下过少 带下过多 带下病 鬼胎 盆腔炎 盆腔炎性疾病后遗症 胞衣不下 胞阻 胞膜先破 胎水过少 胎气上逆 胎动不安 胎死不下 胎萎不长 胎漏 急性盆腔炎性疾病 宫颈息肉 绝经妇女骨质疏松症 绝经前后诸证
+8.17 8.17.2
+
+--- 第 23 页 ---
+GB/I' 42467.6-2023
+崩中 崩漏 假孕 断绪 堕胎
+4.20 4.19 8.21
+十画
+热入血室 恶露不下 恶露不绝 原发不孕[症 缺乳 脏躁 难产 继发不孕[症_
+8.19 7.11 7.10 8.1.1
+十二画
+葡萄胎 痛经 滑胎
+6.30 4.16 6.10
+十一画
+十四画
+黄带[病 晚期产后出血
+漏下
+英文对应词索引
+abdominal pain during Dregnancy acute pelvic inflammatory disease advanced menstrualion amenorrhea asexuality attacking stage 0f eclampsia
+8.17.1 4.2.1 4.14
+bladder pressure disorder
+Cervical Cancer
+cervical polyp consumptive thirst during pregnancy
+dead fetus in ulerUS
+Cecreased menstruation
+delayed menstruation difficult delivery dysmenorrhea
+early abortion
+
+--- 第 24 页 ---
+GB/I' 42467.6-2023
+eclampsia ectopic pregnancy EII'
+endometriosis
+false pregnancy [Iafus vaginalis [loating sensation pregnancy disease
+galactorrhea gestational anemia gestalional aphonia gestational constipation gestational cough gestational diarrhea gestational disease /disorder gestalional dysphoria gestational edema gestalional enuresis gestalional Iumbago gestational palpitation gestational pemphigoid gestational pruritus gestational purpura gestational rubella gestational stranguria gestational suspension gestational vertigo gynecology 0f traditional Chinese medicine
+7.21 6.27 6.20
+habitual abortion heat entering uterus heat invading blood chamber heavy menstrual bleeding heterotopic pregnancy hydatidiform mole hydramnios hyperemesis gravidarum hypomenorrhea hysteria 20
+
+--- 第 25 页 ---
+GB/I' 42467.6-2023
+infertility inlermenslrual bleeding intestinal abscess during pregnancy irregular menstrualion Cycle
+late ahorlion late stage 0[ postpartum hemorrhage leucorrhea disease / disorder lochioschesis Iower abdominal Iass i WOman lower-limb spasm during pregnancy
+mammary abscess in pregnancy massive postpartum hemorrhage menopathy menorrhagia menostaxis menstrual aphthous stomalitis menstrual body pain Iehslrual diarrhea menstrual distending pain 0[ breasts Ienstrual edema Ienstrual fever
+6.38 7.2 4.1
+4.2.5 4.2.4 4.10 4.8
+menstrual headache menstrual hematemesis and epistaxis menstrual irregularifies menstrual menlal disorders menstrual urticaria nenstrual vertigo Iehstrual Wheal
+4.2 4.12 4.11
+menstrualion disease /disorder metrorrhagia melrorrhagia and metrostaxis melrostaxis migraine during pregnancy missed abortion morning sickness
+4.20 4.19 4.21
+6.31 6.12 6.2
+oligogalactia
+
+--- 第 26 页 ---
+GB/I' 42467.6-2023
+oligohydramnios oligo-vaginal discharge ovarian CYSI
+parti-colored leucorrhea disease 卫CB PCOS pelvic infl:ammalory disease pelvic mass in woman perimenopalsal disorders PID polycystic ovary syndrome postcoital bleeding postmenopausal osteoporosis postpartum abdominal pain postpartum body pain postpartum constipation postpartum convulsion disease postpartum debilily postpartum depression postpartum disease / disorder postpartum enuresis postpartum fever postpartum frequent urination postpartum hematuria postpartum hemorrhagic syncope postpartum lochiorrhea postpartum night sweating postpartum retention 0[ urine postpartum sponlaneous swenting postpartum strangury postpartum summerheat a[fection preeclampsia premature delivery premalure Iabor premalure menopatse premalure Tuplure 0[ amnion preterm birth primary infertility profuse vaginal discharge prolonged lochiorrhea prolonged menstruation 22
+7.9 7.19 7.6 7.5 7.22 7.23 7.1
+7.10 7.18 7.12 7.17 7.13
+8.1.1 5.2 7.10 4.2.4
+
+--- 第 27 页 ---
+GB/I' 42467.6-2023
+prolonged pregnancy pruritus vulvae pseudocyesis puerperal disease /disorder
+recurrent sponlaneous abortion red leucorrhea disease
+relarded growth 0[ felus retention O[ dead [etus
+relention 0[ placenta RSA
+scanly menstruation secondary infertility sequelae 0[ pelvic inflammatory disease sequel:ae O[ PID stony uterine mass
+8.17.2 8.17.2
+'ICM gynecology threatened abortion traditional Chinese gynecology
+urine retention during pregnancy uerine Or vaginal prolapse
+vaginal bleeding after menopause vaginal bleeding during pregnancy vaginal cyst 9 vaginal [latus vaginal pain vexation and thirst during pregnancy vulval coldness vulval dryness vulval sore vulval swelling
+White Ieucorrhea disease
+
+--- 第 28 页 ---
+GB/T 42467.6-2023
+yellow leucorrhea disease

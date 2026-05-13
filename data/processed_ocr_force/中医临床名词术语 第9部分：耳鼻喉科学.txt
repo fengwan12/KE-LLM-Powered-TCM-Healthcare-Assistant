@@ -1,0 +1,266 @@
+--- 第 1 页 ---
+ICS 01.040.11 (CS ( 10
+@昌 巾华人民共利困囤'家标 佳 GB/'' 42467.9--2023
+中医临床名词术语 第 9部分:耳鼻喉科学
+Clinical terminology 0[ traditional Chinese medicinc- Part 9 : Otorhinolaryngology
+2023-03-17 发布
+2023-03-17 实施
+国家市场监督管琪总局 发 布 困家标漩化管琪委员会
+
+--- 第 2 页 ---
+GB/T 42467.9-2023
+目^次
+前言 引言 1 范围 2 规范性引用文件
+3 总论 4 耳病 5 鼻病 6 咽喉病 7 I腔病 参考文献 索引
+
+--- 第 3 页 ---
+GB/T 42467.9-2023
+前 ^言
+本文件按照 GB/T 1.1一2020《标准化工作导则 笫1部分:标准化文件的结构和起草规则》的规定 起草。 本文件是 GB/I 42467《中医临床名词术语》笫9部分。 GB/I 42467己经发布了以下部分: -笫1部分:内科学; 第2部分:外科学; 笫3部分:皮肤科学; 第4部分:肛肠科学; 笫5部分:骨伤科学; 笫6部分:妇科学; 笫7部分:儿科学; 笫8部分:眼科学; 笫9部分:耳鼻喉科学= 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。 本文件由国家中医药管理局提出 _ 本文件由全国中医标准化技术委员会(SAC/TC 478)归日 本文件起草单位:中国中医科学院中国医史文献研究所 ,全国科学技术名词审定委员会中医药学名 词审定委员会.中华中医药学会.中国申医科学院 ,南京中医药大学 ,北京申医药大学东方医院 ,广州中 医药大学笫一附属医院.北京中医药大学东直门医院.成都中医药大学附属医院。 本文件主要起草人:朱建平 高新颜 洪梅 ,邱功 蔡景峰 ,苏祥飞,吴文清 ,严道南.刘蓬.刘大新, 阮岩 ,王嘉玺.何伟平 ,李佳瑜.田理 ,冯雪
+
+--- 第 4 页 ---
+GB/T 42467.9-2023
+引^言
+中医药学是我国传统的科学技术中唯一能完整地保留至今并以自身独特的体系仍在继续发展的学 科 ,有很强的生命力。这种生命力来自于它所具有的独特理论体系及确切的临床疗效。中医药独特的 理论是由独特的概念构成的 ,而中医药独特的概念是由中国独特的语言所构成的中医药术语来表述的 中医药术语的标准化,是中医药学制定标准 ,学科规范的基础性工作,是一项十分重要的系统工程。 它对于中医药知识的传播 ,国内外医药交流.学科与行业间的沟通 ,中医药科技成果的推广使用和生产 技术的发展 ,中医药书刊和教材的编辑出版.特别是对中医药现代化.产业化 国际化 ,都具有十分重要 而深远的意义. GB/T 42467《中医临床名词术语》是指导中医教学医疗.科学研究 管理.生产 经营 新闻出版及 学术交流中有关"中医临床名词术语"规范使用的基础性和通用性标准。按照国家中医药管理局中医药 重点学科建设专家委员会中医药学科建设规划指导目录,GB/T 42467《中医临床名词术语》由 9个部分 构成。 笫1部分:内科学。目的在于规范内科疾病名词术语的使用 笫2部分:外科学。 目的在于规范外科疾病名词术语的使用 笫3部分:皮肤科学。 目的在于规范皮肤科疾病名词术语的使用_ 笫4部分:肛肠科学 目的在于规范肛肠科疾病名词术语的使用 目的在于规范骨伤科疾病名词术语的使用 -笫 6都分;婿5犁学 6部分:妇科学。 目的在于规范妇科疾病名词术语的使用 笫7部分:儿科学= 目的在于规范儿科疾病名词术语的使用 笫8部分:眼科学。 目的在于规范眼科疾病名词术语的使用 笫9部分:耳鼻喉科学。 目的在于规范耳鼻喉科疾病名词术语的使用 GB/T 42467《中医临床名词术语 》选词原则:坚持能中不酉 _切合临床实用.相对的完整性;选词范 围:以中医各专科疾病为主 ,适当选取部分酉医病名且属中医优势病种 ,概念内涵明确(如糖尿病视网膜 病娈 子宫内膜异位症等).中医文献原无记载属新近出现的疾病(如艾滋病等).部分古病名(如心衰 肾 衰等)= 本文件规范的耳鼻喉科疾病名词术语是目前本领域专家的长期共识,而临床上出现的新疾病 ,尚未 规范的新病名 ,有待临床发展和学术进步 ,领域专家达到共识后 ,予以补充
+
+--- 第 5 页 ---
+GB/T 42467.9-2023
+中医临床名词术语 第9部分:耳鼻喉科学
+1 范围
+本文件界定了中医耳鼻喉科总论及耳病 ,鼻病.咽喉病.T腔病等术语的中文名 ,英文名.定义。 本文件适用于中医教学 ,医疗.科学研究.管理.生产 经营 ,新闻出版及学术交流
+2 规范性引用文件
+本文件没有规范性引用文件
+3 总论
+中医耳鼻喉科学 otorhinolaryngology O[ traditional Chinese medicine; traditional Chinese otorhin- olaryngology = 'ICM otorhinolaryngology 研究耳 ,鼻.咽喉.日齿疾病诊治与预防的临床中医学科。
+耳病
+耳病 Car disease / disorder 耳部疾病的统称_ 4.2 耳聋[病] deafness_disease / disorder ] 以听觉障碍 ,轻者听而不真.重者不闻外声为主要表现的耳病 4.3 暴聋 sudden deafness 以单耳或双耳听才骤然减退为主要表现的耳病 _ 4.4 久聋 gradual deafness 以听力逐渐减退.病程较长为主要表现的耳病 4.5 耳鸭[病] tinnitusLdisease / disorder ] 以无相应声源时自觉耳中或头颅有鸣响声为主要表现的耳病 4.6 聋哑 deaf-mutism 以耳不能阐声致不能言语为主要表现的耳病-
+
+--- 第 6 页 ---
+GB/I 42467.9-2023
+大疱性鼓膜炎 bullous myringitis 以耳痛.鼓膜起血疱为主要表现的耳病 4.8 耵耳 impacted cerumen 以耳内耵聍堵塞.耳闷.听力下降为主要表现的耳病 4.9 断耳疮 severing auricle sore; pyogenic auricular perichondritis 以耳郭红肿剧痛.甚至溃烂脱落.缺损.畸形为主要表现的耳病 4.10 旋耳疮 Car CCZCna 发生于耳部皮肤 ,以局部潮红.灼热.瘙痒 ,水疱.糜烂.渗液.结痂为主要表现的湿疮 _ 注: 相当于耳部湿疹。 4.11 耳疔 ear furuncle 耳疖 以耳痛.外耳道局限性红肿为主要表现的耳病 4.12 耳疮 ear sore: diffusion of otitis externa 以外耳道弥漫性红肿疼痛为主要表现的耳病 4.13 耳带疮 zOster oticus 以耳痛 ,耳部疱疹 ,甚或耳聋眩晕 ,口眼喁斜为主要表现的耳病 4.14 耳郭痰包 phlegmatic nodule Of auricle; pseudocyst Of auricle 以耳郭局限性肿胀.皮色不娈.按之柔软而无痛为主要表现的耳病 4.15 耳面瘫 otogenic facial palsy 因耳部脉络痹阻导致的以口眼喁斜为主要表现的耳病 4.16 耳损伤 Car frauma 耳外伤 遭受外力所致耳郭及外耳道损伤.鼓膜破裂 ,耳窍深部损伤等的耳病 _ 4.17 耳眩晕 otogenic vertigo 因耳窍病娈引起的以头晕目眩.如坐舟车 ,天旋地转为主要表现的耳病_ 4.18 耳痔 Car pile 以耳内生长良性肿物为主要表现的耳病 4.19 耳菌 ear Cancer 以耳部肿块.疼痛.流污秽脓血为主要表现的恶性肿瘤 J9 2
+
+--- 第 7 页 ---
+GB/T 42467.9-2023
+耳胀 Car distention ; acute nonsuppurative otitis media 以急起耳内胀闷堵塞感为主要表现的耳病 4.21 耳闭 ear block; chronic nonsuppurative otitis media 以耳内胀闷堵塞及听力下降月久为主要表现的耳病 4.22 脓耳 purulent ear; suppurative otitis media 以鼓膜穿孔.耳内流脓 ,听力下降为主要表现的耳病 _ 4.23 脓耳娈证 deteriorated case Of purulent ear 脓耳娈生的耳后附骨痈.脓耳面瘫.脓耳眩晕及黄耳伤寒等疾病 4.23.1 耳后附骨痈 postauricular subperiosteal abscess 耳根毒 以耳内流脓.耳后完骨部红肿疼痛或溃破流脓为特征的脓耳娈证。 4.23.2 脓耳面瘫 facial paralysis due tO purulent ear 脓耳廿眼喁斜 以耳内流脓.口眼喁斜为特征的脓耳娈证 _ 4.23.3 脓耳眩晕 vertigo due to purulent ear 以耳内流脓.头晕目眩.天旋地转 ,恶心呕吐为特征的脓耳娈证 4.23.4 黄耳伤寒 cold-attack due to purulent ear; otogenic intracranial infection 以耳内流脓 ,高热如焚 ,头痛如劈.颈项强直 角弓反张.神志不清等为特征的脓耳娈证。 4.24 耳瘘 Car fistula ; congenital pre-auricular fistula 发生于耳前或耳后的瘘管 4.25 外耳道异物 foreign body entering ear 异物误入耳内引起的耳病 4.26 9 耳郭冻疮 ear frostbite 以耳郭受冻后 ,局部肿起 ,呈红紫疙瘩.痒痛难忍.葚则溃烂为主要表现的耳病 _
+5 鼻病
+鼻病 nose disease /disorder 鼻部疾病的统称 _
+
+--- 第 8 页 ---
+GB/I 42467.9-2023
+鼻疔 nasal furuncle 鼻疖 生于鼻部的疖肿 5.3 鼻疳 nasal gan disease; nasal vestibulitits and eczema 以鼻前孔附近痒痛不适 ,局部皮肤红肿.糜烂.渗液.结痂等为主要表现的鼻病 _ 5.4 酒糟鼻 ToSaCea 以鼻准赤色.丘疹 ,甚至局部皮肤增厚为主要表现的鼻病 = 5.5 鼻槁 withered nose 以鼻内干燥 ,甚至鼻黏膜萎缩 ,鼻腔宽大为主要表现的鼻病 5.6 鼻衄 10Se bleeding epistaxis 以鼻中出血为主要表现的鼻病 5.7 鼻鼾 allergic rhinitis 鼾嚏 以突然和反复发作的鼻痒 ,喷嚏.流清涕 ,鼻塞等为主要表现的鼻病 5.8 79 鼻损伤 nasal trauma 以鼻部遭受外伤 ,局部瘀肿疼痛 ,皮肉破损 ,葚至鼻骨骨折 ,鼻伤衄血为主要表现的鼻病。 5.9 鼻息肉 nasal polyp 鼻痔 以鼻窍内见有表面光滑.触之柔软而不痛的赘生物为主要表现的鼻病 5.10 鼻瘤 nasal tumor 发生于鼻部的良性肿瘤 5.11 鼻菌 carcinoma Of nose 发生于鼻部的恶性肿瘤 5.12 鼻血瘤 hematoma Of Iose 以反复鼻出血 ,鼻内见表面较光滑的赤色肿物为主要表现的鼻病 _ 5.13 鼻痰包 nasal pseudocyst 以鼻部出现圆滑柔韧囊肿为主要表现的鼻病 _ 5.14 鼻渊 nasal sinusitis 以鼻流浊涕 ,量多不止为主要表现的鼻病_
+
+--- 第 9 页 ---
+GB/T 42467.9-2023
+5.15 鼻窒 nasal obstruction disease; chronic rhinitis 以经常性鼻塞为主要表现的鼻病 5.16 伤风鼻塞 nasal obstruclion due t0 mild cold; acute rhinitis 感受风邪引起的以鼻塞.流涕.喷嚏为主要表现的急性鼻病 5.17 鼻异物 foreign bodly entering nose 外物误入鼻内引起的鼻病
+6 咽喉病
+咽喉病 throaf disease / disorder 咽喉部疾病的统称 6.2 疫喉 pestilent throat 感受时行疫疠之邪而引起的急性传染性咽喉病 6.3 白喉 diphtheria 以发热.咽喉痛 ,咽喉等处出现自色假膜不易剥脱为主要表现的急性传染性咽喉病。 6.4 喉痦 hoarseness disease 以声音不扬 ,葚至嘶哑失音为主要表现的喉病。 6.5 急喉痦 acute hoarseness disease 暴痦 以突然声音嘶哑 ,甚至失音为主要表现的喉病 6.6 慢喉痦 Chronic hoarseness disease 久痦 以声嘶失音 ,目久不愈为主要表现的喉病 _ 6.7 骨鲠 bone sticking 各种骨类或其他异物鲠于咽喉或食管等部位引起的以咽喉刺痛.吞咽不利等为主要表现的咽喉病= 6.8 喉痹 throat obstruction; pharyngitis 以咽部红肿疼痛 ,或干燥.异物感不适.吞咽不利等为主要表现的咽喉病 6.8.1 急喉痹 acute throat obstruction; acute pharyngitis 以发病急骤为特征的喉痹。
+
+--- 第 10 页 ---
+GB/I 42467.9-2023
+6.8.2 慢喉痹 chronic throat obstruction; chronic pharyngitis 以慢性反复发作为特征的喉痹 6.8.3 帘珠喉痹 beaded throat obstruction; chronic hypertrophic pharyngitis 以喉底颗粒状突起为特征的喉痹 6.9 喉风 throat wind 以咽喉肿痛 吸气性呼吸困难为主要表现的咽喉病_ 6.9.1 急喉风 acute throat wind 走马喉风 以吸气性呼吸困难为特征的急性喉风。 6.9.2 紧喉风 fulminant throat wind 以咽喉紧束感 ,呼吸困难.汤水难下为特征的喉风。 6.9.3 锁喉风 lockjaw throat wind 以牙关不开 ,口噤如锁为特征的喉风。 6.9.4 缠喉风 tangling throat wind 以咽喉红肿连及颈项葚至胸前.项强如蛇缠绕之状为特征的喉风。 6.9.5 哑瘴喉风 lockjaw-aphasia throat wind 感受山岚瘴气引起的以呼吸困难 ,咽喉肿塞疼痛.汤水难咽 ,牙关紧急 ,口不能音为特征的喉风。 6.10 喉息肉 laryngeal polypus = vocal cord polyp 以咽喉有表面光滑的赘生物为主要表现的咽喉病 6.11 喉癣 lichenoid erosion Of throat; throat tuberculosis 以咽喉痒痛.生疮溃腐.形如苔藓为主要表现的咽喉病 6.12 杨梅结毒 syphilis Of pharynx 因杨梅疮毒上冲.结于咽喉引起的以咽喉溃烂作痛.口出臭秽之气.经久不愈为主要表现的咽喉病。 6.13 喉痈 throat abscess 发生于咽喉及其邻近部位 ,以咽喉剧痛.吞咽困难 ,局部红肿高突为主要表现的疾病的统称。 6.13.1 喉关痈 peritonsillar abscess 发生于喉关部位的喉痈 6.13.2 上腭痈 upper palate abscess 发生于上腭部位的喉痈
+
+--- 第 11 页 ---
+GB/T 42467.9-2023
+6.13.3 里喉痈 retropharyngeal abscess 发生于喉底部位的喉痈_ 6.13.4 会厌痈 epiglottic abscess 发生于会厌的喉痈 6.13.5 颌下痈 submandibular abscess 发生于颔下部位的喉痈 6.13.6 兜腮痈 preauricular and parotid abscess 发生于腮部或颏下的喉痈。 6.14 梅核气 plum-stone qi; globus hystericus 以咽喉异物感如梅核梗阻 ,咽之不下,咯之不出为主要表现的咽喉病 6.15 N9 乳蛾 tonsillitis 以咽痛或咽异物感不适.喉核红肿.形如蚕蛾.表面或有黄自色脓点为主要表现的咽喉病 = 注: 相当于扁桃体炎。 6.15.1 急乳蛾 acute tonsililis 以发病急骤为特征的乳蛾 6.15.2 慢乳蛾 Chronic tonsililis 以慢性反复发作为特征的乳蛾。 6.16 石蛾 tonsil hypertrophy 以喉核肥大 ,妨碍吞咽或呼吸为主要表现的咽喉病- 6.17 会厌痰包 pseudocyst Of epiglottis 以会厌部出现圆滑柔韧囊肿为主要表现的咽喉病_ 6.18 咽喉菌 throal cancer 咽菌和喉菌的合称- 发生于咽喉部的恶性肿瘤 6.19 咽喉瘤 throaf tumor 咽瘤和喉瘤的合称。 发生于咽喉部的良性肿瘤 6.20 鼻咽癌 nasopharyngeal carcinoma; NPC 发于鼻咽部的恶性肿瘤 6.21 咽喉损伤 throat injury 咽喉部受外力致伤 ,或因高温.化学物品灼伤等导致的咽喉病_
+
+--- 第 12 页 ---
+GB/I 42467.9-2023
+6.22 喉咳 throat cough 以阵发性咽喉干痒 ,咳嗽无痰 ,或少痰或咽异物感为主要表现的咽喉病 _ 6.23 鼾眠 snoring sleep 以睡眠鼾声过大.气息滞涩不利 ,呼吸时有停止为主要表现的咽喉病_
+口腔病
+口腔病 oral disease T腔颔面部疾病的统称 7.2 口臭 halitosis 以口气臭秽为主要表现的疾病 7.3 口疮[病] oral soreldisease_ 以口腔黏膜单发或多发溃疡性损害.反复发作.甚或此起彼伏 ,溃疡可自愈为主要表现的II 腔病。 7.4
+雪口 thrush; oral candidiasis 鹅口疮 L 以日内黏膜满布白屑或白色斑膜为主要表现的日腔病 7.5 口糜 aphthous stomatitis; coccigenic stomatitis 以口内黏膜充血 ,水肿 ,糜烂与假膜形成为主要表现的口腔病 7.6 口腔白斑 oral leukoplakia 以口内黏膜产生灰自色斑片为主要表现的口腔病 = 7.7 牙疳 gum gan disease; ulcerative gingivitis 以牙龈红肿 ,溃烂疼痛 ,流腐臭脓血;口腔黏膜形成不规则形状的坏死性深溃疡 ,上覆灰黄或灰黑色 假膜 ,周围黏膜有明显的充血水肿 ,触之易出血等为主要表现的「腔病 7.7.1 风热牙疳 wind-heat gum gan disease; wind-heat ulcerative gingivitis 以齿龈红肿 ,溃烂 ,疼痛 ,出血 ,溢脓为主要表现的牙疳 7.8 走马[牙]疳 noma; acute gangrenous stomatitis 以牙龈肿烂.T气臭秽 ,潮热 ,进食困难 ,葚则齿缝出血 ,牙齿松动.牙龈紫黑 ,腐败溃烂 ,溃疡较深。 表面有灰黄色假膜 ,周边红肿明显 ,极易出血 ,葚则穿腮破唇 ,龈脱骨暴 ,进展急如走马 ,病势速而险为主 要表现的廿腔病。 注: 相当于坏疽性口炎。
+
+--- 第 13 页 ---
+GB/T 42467.9-2023
+7.9 牙宣 periodontal disease 以龈肉萎缩 ,牙根宣露 ,牙齿松动 ,牙龈出血或溢脓为主要表现的I 腔病 7.10 唇风 lip wind; chronic cheilitis 唇燥裂 以唇部红肿.疼痒 ,月久破裂流水为主要表现的「腔病 7.11 唇肿 swollen lip 以口唇突然肿胀为主要表现的口腔病 _ 7.12 口吻疮 labial commissure sore 以口角生疮为主要表现的口腔病 _ 7.13 舌蹇[病] stiff tongue 以中风 ,舌体转动不灵活 ,运动迟钝.语言不清 ,葚则舌体强硬 ,难于活动.不能言语 ,影响饮食为主 要表现的廿腔病 7.14 舌裂 fissured tongue 舌体表面有纵横交叉裂沟为主要表现的廿腔病 7.15 舌痰包 phlegmatic mass in tongue; sublingual gland cyst 以舌下出现圆滑柔韧囊肿为主要表现的口腔病 7.16 木舌 wooden tongue 以舌体肿胀 ,木硬满口 ,不能转动 ,疼痛剧烈为主要表现的日腔病。 7.17 重舌 double tongue; sublingual swollen tongue 子舌 以舌下肿胀突起 ,如舌下又生一小舌为主要表现的「腔病 7.18 舌疔 tongue pustule 生于舌上的疔疮 _ 7.19 连舌 tongue-tie; ankyloglossia 结舌 以舌系带过短致舌体转动伸缩不灵.妨碍饮食,吐字不清为主要表现的|腔病。 7.20 舌痛 tongue pain; glossodynia 以舌痛 ,舌涩.舌灼等感觉异常为主要表现的「腔病 7.21 涎石 salivary gland stone; sialolith 结石阻塞.以进食时 ,舌下.颔下或腮部出现肿胀疼痛.进食后症状逐渐减轻或消失为主要表现的口腔病。
+
+--- 第 14 页 ---
+GB/I 42467.9-2023
+7.22 齿衄[病] gum bleeding[disease_ 以牙龈出血为主要表现的牙龈病_ 7.23 牙痛 foothache 以牙齿疼痛为主要表现的牙病 7.24 牙痈 gum abscess; periapical periodontitis 痈肿发生于牙根尖处 ,以牙齿持续性剧痛.跳痛 ,牙龈及牙槽黏膜红肿.溢脓 ,牙齿浮出感.咬合时疼 痛加重为主要表现的牙病 7.25 齿断 teeth grinding; bruxism 以睡眠中 ,上下牙齿自相磨切有声为主要表现的牙病_ 7.26 龋齿 dental caries 以牙体被蛀蚀 ,逐渐毁坏而成龋洞为主要表现的牙病 7.27 齿槽风 jaw wind; maxillary osteomyelitis 以耳前_耳下腮颊间硬肿 ,久则腐溃不愈.或穿腮 ,有腐骨排出 ,伤口难愈为主要表现的牙病 7.28 牙咬痈 acute wisdom tooth pericoronitis 痈肿发生于磨牙后区上下牙龈咬合处 ,以眢齿周围软组织红肿.疼痛 ,积脓,甚则腮颊俱肿 ,张口受 限.甚则「噤不开为主要表现的牙病 7.29 唇菌 lip cancer 茧唇 唇岩 生于口唇部位.以初起下唇为无痛性局限性硬结 ,或似乳头.蕈状突出 ,溃烂后翻花如杨梅为主要表 现的恶性肿瘤 7.30 舌菌 tongue cancer 生于舌部 ,其状如菌的癌 7.31 549 牙岩 rock-like gum gul Cancer 生于牙龈处的癌病 7.32 腮岩 rock-like cheek ; cheek cancer 生于腮部的癌病 _
+
+--- 第 15 页 ---
+GB/T 42467.9-2023
+参 考 文 献
+[1] GB/T 10112- -2019 术语工作 原则与方法 [2] GB/T 15237.1一2000 术语工作 词汇 笫1部分:理论与应用 [3] GB/T 15657一 2021 中医病证分类与代码 [4] GB/T 16751.1一2023 中医临床诊疗术语 笫1部分:疾病 [5] GB/T 16751.2一2021 中医临床诊疗术语 笫2部分:证候 [6] GB/T 16751.3一 2023 中医临床诊疗术语 笫3部分:治法 [7] GB/T 16785- 2012 术语工作 概念和术语的协调 [8] GB/T 20001.1-2001 标准编写规则 笫1部分:术语 [9] ZY /T 001.1-1994 中医内科病证诊断疗效标准 [10] 全国科学技术名词审定委员会中医药学名词审定委员会中医药学名词 [M].北京:科学出 版社,2004. [11] 李经纬 ,区永欣.余瀛鳌 ,等.中医大辞典 [M].北京:人民卫生出版社 ,1995. [12] 中国医学百科全书.中医学编辑委员会.中国医学百科全书:中医学[M].上海:上海科学技 术出版社,1997. [13] 壬德.中医耳鼻喉科学[M].上海:上海科学技术出版社 ,1985. [14] 王士贞.中医耳鼻咽喉科学[M].北京:中国中医药出版社 ,2002. [15] 刘蓬.中医耳鼻咽喉科学[M].北京:中国中医药出版社 ,2021. [16] 壬士贞.中医耳鼻咽喉科临床研究[M].北京:人民卫生出版社 ,2009. [17] 徐治鸿.实用中医日腔病学[M].天津:天津科技翻译出版公司 ,1991. [18] 徐治鸿.中酉医结合[腔黏膜病学[M].北京:人民卫生出版社 ,2008. [19] 世界中医药学会联合会.中医基本名词术语中英对照国际标准[M].北京:人民卫生出版 社 ,2008. [20] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词:外科学 皮肤科学 肛肠科学 眼科学 耳鼻喉科学 骨伤科学[M].北京:科学出版社 ,2014. [21] 朱建平 ,蔡永敏,黄涛 ,等.中医名词考证与规范:1-5卷 [M]. 上海:上海科学技术出版 社,2020. [22] World Health Organization Western Pacific Region. WHO International Standard Termi- nologies on Traditional Medicine in the Western Pacific Region[M]. Manila: World Health Organiza- tion , 2007. [23] WHO ICD-llSupplementary chapter traditional medicine conditions- Module I
+
+--- 第 16 页 ---
+GB/I' 42467.9-2023
+索 引
+汉语拼音索引
+耵耳 兜腮痈 断耳疮
+白喉 暴聋 暴痦 鼻病 鼻疔 鼻疳 鼻槁 鼻疖 鼻菌 鼻瘤 鼻衄 鼻鼾 鼻损伤 鼻痰包 鼻息肉 鼻血瘤 鼻咽癌 鼻异物 鼻渊 鼻痔 鼻窒
+鹅|疮 耳闭 耳病 耳疮 耳带疮 耳疔 耳根毒 耳郭痰包 耳后附骨痈 耳疥 耳菌 耳郭冻疮 耳聋[病_ 耳瘘 耳面瘫 耳鸣[病_ 耳损伤 耳外伤 耳眩晕 耳胀 耳痔
+5.12 6.20 5.17
+缠喉风 齿槽风 齿衄[病 齿猷 重舌 唇风 唇菌 唇岩 唇燥裂 唇肿
+7.27 7.22 7.25 7.17 7.10
+风热牙疳
+7.29 7.29 7.10
+骨鲠
+鼾眠 颌下痈 喉痹 喉风
+大疱性鼓膜炎 12
+
+--- 第 17 页 ---
+GB/I 42467.9-2023
+喉关痈 喉咳 喉息肉 喉癣 喉痦 喉痈 黄耳伤寒 会厌痰包 会厌痈
+脓耳 脓耳娈证 脓耳|眼喁斜 脓耳面瘫 脓耳眩晕
+4.23 4.23.2
+4.23.2 4.23.3
+龋齿 鼾嚏
+急喉痹 急喉风 急喉痦 急乳蛾 茧唇 结舌 紧喉风 久聋 久痦 酒糟鼻
+乳蛾
+腮岩 伤风鼻塞 上腭痈 舌疔 舌蹇[病一 舌菌 舌裂 舌痰包 舌痛 石蛾 锁喉风
+7.13 7.30 7.14 7.15 7.20 6.16
+口臭 口疮[病_ 口糜 口腔白斑 口腔病 口吻疮
+外耳道异物
+里喉痈 连舌 帘珠喉痹 聋哑
+涎石 旋耳疮 雪口
+7.21 4.10 7.4
+牙疳 牙痛 牙宣 牙岩 牙咬痈 牙痈
+慢喉痹 慢喉痦 慢乳蛾 梅核气 木舌
+
+--- 第 18 页 ---
+GB/I 42467.9-2023
+哑瘴喉风 咽喉病 咽喉菌 咽喉瘤 咽喉损伤 杨梅结毒 疫喉
+外耳道异物
+六画
+耳外伤 耳后附骨痈 耳闭 耳疔 耳疖 耳鸭[病一 耳胀 耳带疮 耳面瘫 耳疮 耳根毒 耳损伤 耳眩晕 耳郭痰包 耳病 耳菌 耳聋[病_ 耳痔 耳郭冻疮 耳瘘 舌疔 舌菌 舌裂 舌痛 舌痰包 舌蹇[病 伤风鼻塞 会厌痈 会厌痰包
+4.16 4.23.1 4.21
+中医耳鼻喉科学 子舌 走马喉风 走马[牙]疳
+4.15 4.12 4.23.1 4.16 4.17
+汉语笔画索引
+三画
+大疱性鼓膜炎 上腭痈 口吻疮 口疮[病_ 口臭 口腔白斑 口腔病 口糜 久聋 久痦 子舌
+6.13.2 7.12
+7.3 7.2 7.6 7.1
+4.18 4.26 4.24 7.18 7.30 7.14
+四画
+木舌 牙岩 牙咬痈 牙宣 牙疳 牙痈 牙痛 中医耳鼻喉科学 风热牙疳
+7.16 7.31 7.28 7.9 7.7 7.24
+6.13.4 6.17
+七画
+走马[牙]疳 走马喉风 杨梅结毒 连舌 里喉痈
+五画
+八囤
+石蛾 白喉 14
+耵耳 齿衄[病]
+
+--- 第 19 页 ---
+GB/I 42467.9-2023
+齿槽风 齿猷 乳蛾 帘珠喉痹
+断耳疮
+十二画
+喉风 喉关痈 喉咳 喉息肉 喉痈 喉痹 喉痦 喉癣 锁喉风 鹅口疮 颔下痈
+6.9 6.13.1 6.22
+九画
+茧唇 哑瘴喉风 咽喉损伤 咽喉病 咽喉菌 咽喉瘤 骨鲠 重舌 急乳蛾 急喉风 急喉痹 急喉痦 疫喉 涎石 结舌
+7.17 6.15.1
+十三画
+腮岩 缠喉风
+十四画
+鼻血瘤 鼻异物 鼻疔 鼻疥 鼻咽癌 鼻损伤 鼻息肉 鼻衄 鼻疳 鼻病 鼻菌 鼻痔 鼻渊 鼻窒 鼻痰包 鼻槁 鼻瘤 鼻鼾 慢乳蛾 慢喉痹 慢喉痦
+5.12 5.17 5.2 5.2 6.20 5.8
+十画
+唇风 唇岩 唇肿 唇菌 唇燥裂 紧喉风 脓耳 脓耳口眼喁斜 脓耳娈证 脓耳面瘫 脓耳眩晕 酒糟鼻
+7.10 7.29 7.11
+5.1 5.11 5.9
+4.23 4.23.2 4.23.3 5.4
+5.14 5.15 5.13
+十一画
+黄耳伤寒 梅核气 聋哑 雪口 兜腮痈 旋耳疮
+4.23.4 6.14
+6.15.2 6.8.2
+十五画
+6.13.6 4.10
+暴聋
+
+--- 第 20 页 ---
+GB/I' 42467.9-2023
+暴痦
+十七画
+十六画
+龋齿 鼾眠
+鼾嚏
+英文对应词索引
+acule gangrenous slomalilis
+aCule hoarseness disease
+aCUC nonsuppurative otitis media acute pharyngilis aCule rhinilis
+aCUle throat Obslruclion
+aCule throat wind
+aCule tonsilitis acute wisdom tooth pericoronitis allergic rhinilis ankyloglossia aphthous stomalilis
+beaded throat obstruction bone sticking bruxism bullous myringitis
+Carcinoma Of nose
+Cheek Cancer
+Chronic cheilitis
+Chronic hoarseness disease
+chronic hypertrophic pharyngitis chronic nonsuppurative otitis media chronic pharyngitis Chronic rhinilis Chronic throat Obstruction Chronic tonsilitis coccigenic stomalitis cold-attack due to purulent ear congenital pre-auricular fistula 15
+
+--- 第 21 页 ---
+GB/I 42467.9-2023
+deaf-mulism
+deafnessLdisease /disorder _
+dental Caries deteriorated case 0[ purulent ear diffusion 0[ titis externa diphtheria double tongue
+7.26 4.23 4.12
+CAT disease / disorder
+ear distenlion
+ear [istula
+ear [rostbite
+ear [uruncle
+4.12 4.16 6.13.4
+epiglottic abscess epistaxis
+facial paralysis due to purulent ear fissured tongue g foreign body entering ear foreign body entering nose fulminant throat wind
+4.23.2 7.14
+globus hystericus glossodynia gradual deafness gum abscess gum bleeding_disease gum Cancer gum ga disease
+7.24 7.22 7.31
+
+--- 第 22 页 ---
+GB/I 42467.9-2023
+hematoma 0[ Iose
+hoarseness Uisease
+impacted cerumen
+labial commissure sore laryngeal polypus lichenoid erosion Of throat
+Ip cancer lip wind lockjaw throat wind lockjaw-aphasia throat wind
+7.29 7.10 6.9.3 6.9.5
+maxillary osteomyelitis
+nasal [uruncle
+nasal gan disease nasal Obstruclion disease
+nasal obstruclion due t0 Iild cold
+nasal polyp nasal pseudocyst nasa1 sinusilis
+nasal lraumd
+nasal tumor
+nasa1 Vestibulilits and cczema nasopharyngeal carcinoma 10113
+6.20 7.8 5.6
+10SC bleeding nOse disease /disorder 9 APC
+Oral candidiasis
+Oral disease
+oral leukoplakia Oral soreldisease_
+
+--- 第 23 页 ---
+GB/I 42467.9-2023
+otogenic [acial palsy otogenic intracranial infection otogenic vertigo otorhinolaryngology O[ traditional Chinese medicine
+4.23.4 4.17
+periapical periodontitis periodontal disease peritonsillar abscess pestilent throat pharyngitis phlegmatic mass in tongue phlegmatic nodule Of auricle plum-stone qi postauricular subperiosteal abscess preauricular and parotid abscess pseudocyst O[ auricle pseudocyst O[ epiglottis purulent ear pyogenic auricular perichondritis
+relropharyngeal abscess rock-like Cheek
+6.13.3 7.32 7.31 5.4
+rock-like gum
+salivary gland stone severing auricle sore sialolith snoring sleep stif[ tongue sublingual gland cyst sublingual swollen tongwe submandibular abscess sudden deafness suppurative otitis media swollen lip syphilis Of pharynx
+6.23 7.13 7.15 7.17 6.13.5
+4.22 7.11 6.12
+tangling throat wind
+
+--- 第 24 页 ---
+GB/I 42467.9-2023
+'ICM otorhinolaryngology teeth grinding throat abscess
+throat Cancer
+6.18 6.22 6.1
+throal cough throat disease/ disorder
+throat injury throat Obstruclion
+throat tuberculosis throat tumor
+throal wind
+fhrush tinnitus_disease /disorder_
+tongue cancer tongue pain tongue pustule tongue-tie tonsil hypertrophy tonsillilis foothache traditional Chinese otorhinolaryngology
+7.30 7.20 7.18 7.19 6.16
+ulcerative gingivitis UPper palate abscess
+vertigo due to purulent ear Vocal cord polyp
+T ind-heat Sum gan disease T ind-heat ulcerative gingivilis withered IOSC
+wooden tongue
+zOsler Oticus

@@ -1,0 +1,243 @@
+--- 第 1 页 ---
+ICS 01.040.11 CCS C 10
+中华人民共和国国家标准 GB/T 42467.8--2023
+中医临床名词术语 第8部分:眼科学
+Clinical terminology 0[ traditional Chinese medicinc- Part 8 : Ophthalmology
+2023-03-17 发布
+2023-03-17 实施
+国家市场监督管理总局 发 布 国家标准化管理委员会
+
+--- 第 2 页 ---
+GB/T 42467.8-2023
+目 ^次
+前言 引言 1 范围 2 规范性引用文件 3 总论 4 胞睑病 5 眦病 6 白睛病 1 黑睛病 8 瞳神疾病 9 眼外肌疾病 10 眼眶疾病- 11 眼外伤 12 眼视光学和弱视 13 与全身有关的眼病 参考文献 索引
+
+--- 第 3 页 ---
+GB/T 42467.8-2023
+前 ^言
+本文件按照 GB/I 1.1 2020《标准化工作导则 笫1部分:标准化文件的结构和起草规则》的规定 起草 本文件是 GB/T 42467《中医临床名词术语》第8部分 GB/T 42467己经发布了以下部分: 笫1部分:内科学; 笫2部分:外科学; 笫3部分:皮肤科学; 笫4部分:肛肠科学; 笫5部分:骨伤科学; 第6部分:妇科学; 笫7部分:儿科学; 第8部分:眼科学; 笫9部分:耳鼻喉科学= 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。 本文件由国家中医药管理局提出 本文件由全国中医标雄化技术委员会(SAC/TC 478)归口 本文件起草单位:中国中医科学院中国医史文献研究所 ,全国科学技术名词审定委员会中医药学名 词审定委员会.中华中医药学会 中国中医科学院眼科医院.中日友好医院.中国中医科学院望京医院。 本文件主要起草人:朱建平 ,高新颜 ,洪梅 ,昊文清 ,高健生.蔡景峰 ,苏祥飞,亢泽峰 ,金明 ,刘静, 粱丽娜 ,段笑娇。
+
+--- 第 4 页 ---
+GB/T 42467.8-2023
+引 ^言
+中医药学是我国传统的科学技术中唯一能完整地保留至今并以自身独特的体系仍在继续发展的学 科 ,有很强的生命力。这种生命力来自于它所具有的独特理论体系及确切的临床疗效。中医药独特的 理论是由独特的概念构成的 ,而中医药独特的概念是由中国独特的语言所构成的中医药术语来表述的 。 中医药术语的标准化.是中医药学制定标准.学科规范的基础性工作 ,是一项十分重要的系统工程。 它对于中医药知识的传播 ,国内外医药交流 ,学科与行业间的沟通 ,中医药科技成果的推广使用和生产 技术的发展.中医药书刊和教材的编辑出版 ,特别是对中医药现代化.产业化.国际化.都具有十分重要 而深远的意义。 GB/T 42467《中医临床名词术语 是指导中医教学 医疗.科学研究.管理.生产.经瞢 ,新闻出版及 学术交流中有关"中医临床名词术语"规范使用的基础性和通用性标准。 按照国家中医药管理局中医药 重点学科建设专家委员会中医药学科建设规划指导目录 ,GB/T 42467《中医临床名词术语 》由 9个部分 构成。 笫1部分:内科学。目的在于规范内科疾病名词术语的使用 笫2部分:外科学。 目的在于规范外科疾病名词术语的使用 笫3部分:皮肤科学。 目的在于规范皮肤科疾病名词术语的使用 笫4部分:肛肠科学 = 目的在于规范肛肠科疾病名词术语的使用 笫5部分:骨伤科学。 目的在于规范骨伤科疾病名词术语的使用_ 笫6部分:妇科学= 目的在于规范妇科疾病名词术语的使用 笫7 部分:儿科学 目的在于规范儿科疾病名词术语的使用 笫8部分:眼科学 目的在于规范眼科疾病名词术语的使用 -笫 9部分:耳鼻喉科学。目的在于规范耳鼻喉科疾病名词术语的使用 GB/T 42467《中医临床名词术语 》选词原则:坚持能中不酉 ,切合临床实用.相对的完整性;选词范 围:以中医各专科疾病为主.适当选取部分西医病名且属中医优势病种 ,概念内涵明确(如糖尿病视网膜 病娈 子宫内膜异位症等).中医文献原无记载属新近出现的疾病(如艾滋病等) ,部分古病名(如心衰,肾 衰等) 本文件规范的眼科疾病名词术语是目前本领域专家的长期共识,而临床上出现的新疾病 ,尚未规范 的新病名 ,有待临床发展和学术进步 ,领域专家达到共识后 ,予以补充。
+
+--- 第 5 页 ---
+GB/T 42467.8-2023
+中医临床名词术语 第8部分:眼科学
+1 范围
+本文件界定了中医眼科学总论及胞脸病.眦病 肖睛病 ,黑睛病,瞳神疾病,眼外肌疾病,眼眶疾病 _ 眼外伤.眼视光学和弱视 ,与全身有关的眼病等术语的中文名.英文名.定义。 本文件适用于中医教学医疗.科学研究 ,管理.生产 经营.新闻出版及学术交流等。
+2 规范性引用文件
+本文件没有规范性引用文件
+3 总论
+3.1 中医眼科学 ophthalmology of traditional Chinese medicine; traditional Chinese ophthalmology 'TCM ophthalmology 研究眼与眼的附属器官生理病理和胞脸,卣睛 ,黑睛 _瞳神等眼科疾病诊治与预防的临床中医 学科 =
+4 胞睑病
+针眼 stye 麦粒肿 以眼脸边缘生疖 ,形如麦粒 ,赤肿痒痛.易成脓为主要表现的眼病 注: 相当于脸腺炎。 4.2 胞生痰核 phlegm nodule in eyelid; chalazion 霰粒肿 以胞脸内生核状硬结 ,触之不痛 ,肤色如常 ,推之皮肤可移为主要表现的眼病 注: 相当于脸板腺囊肿 4.3 风赤疮痍 wind red sore 以胞脸皮肤红肿灼痛.起水疱或丘疹 ,溃后糜烂胶黏 ,结痂脱落并遗留瘢痕为主要表现的眼病。 4.4 睑弦赤烂 ulcerous eyelid margin; marginal blepharitis 以胞脸边缘红赤 ,溃烂.痒痛为主要表现的眼病 = 注:相当于脸缘炎。
+
+--- 第 6 页 ---
+GB/T 42467.8-2023
+4.5 胎风赤烂 infantile marginal blepharitis 初生婴儿洗眼不净 ,秽汁浸渍于眼 ,以胞脸红赤湿烂 ,眵黏.多泪为主要表现的眼病 4.6 眼丹 eyelid cellulitis 以眼脸红肿高起.质硬拒按.边界清楚.鲜红如涂丹 ,葚则成脓为主要表现的眼病 注:相当于眼脸蜂窝组织炎。 4.7 上胞下垂 drooping Of upper eyelid; blepharoptosis 上脸下垂 以眼脸上胞拾举乏力或不能提举而影响视瞻为主要表现的眼病 4.8 胞轮振跳 twitching eyelid; blepharospasm 以眼脸不自主牵拽跳动为主要表现的眼病 4.9 椒疮 prickly-ash-like sore; trachoma 沙眼 以眼内生细小红而坚的颗粒.状似花椒 ,有碜涩微痒为主要表现的眼病 _ 4.10 粟疮 millet sore; follicular conjunctivitis 以胞脸内面泡样颗粒丛生 ,色黄而软 ,状如粟米为主要表现的眼病_ 注:相当于滤泡性结膜炎。 4.11 胞肿如桃 peach-like swelling Of eyelid; inflammatory eyelid disorder 以胞睑红赤热痛.高肿如桃.睑闭难睁为主要表现的眼病 4.12 胞虚如球 ball-like edema 0f eyelid; non-inflammatory eyelid disorder 以胞脸肿胀 ,皮色正常 ,虚软如球而按之不痛为主要表现的眼病 4.13 目刳 frequent blinking 以胞脸不自主频频眨动为主要表现的眼病 4.14 S 眼瘤 eye tumor 以脸中生赘.眼生长肉.眼胞菌毒 肿块状如悬胆 ,不痛不痒 ,逐渐长大.不易消散为主要表现的 眼病。 4.15 鱼子石榴 roe-pomegranate-like conjunctiva 以白睛或黑睛上赘生淡红色颗粒 ,密集如鱼子.或如石榴绽露为主要表现的眼病 4.16 鸡冠蚬肉 cockscomb-like ecphyma on eyelid 以胞脸内生红肉赘生物 ,初起于眼脸目眦之内 ,渐渐掩盖自睛和黑睛 ,状若鸡冠,或形如蚌蚬肉为主 要表现的眼病 2
+
+--- 第 7 页 ---
+GB/T 42467.8-2023
+倒睫拳毛 trichiasis and entropion 胞脸筋肉紧束拘挛 ,以眼胞脸弦内卷 ,睫毛倒入 ,内刺眼珠.畏光流泪为主要表现的眼病_ 4.18 蜡目 WaXY eye; eyelid myiasis 以蝇蛆在胞脸内面与白睛皱之间寄生繁殖所致眼痒肿痛为主要表现的眼病 _ 4.19 眼癣 eyelid lichen; eyelid CC7C113 以上下胞脸及眼眶皮肤红赤.痒痛 ,搔之起鳞屑为主要表现的眼病_ 4.20 睑内结石 conjunctival lithiasis 以胞脸内生黄自色小颗粒 ,质硬突起 ,眼部碜涩不适为主要表现的眼病_ 注: 相当于脸结膜结石症。
+5 眦病
+5.1 溢泪 dacryorrhea 以泪液不循常道而溢出脸弦为主要表现的眼病 5.1.1 冷泪 cold Iacrimation 以目无赤痛翳障而经常流泪.泪水清稀且冷为主要表现的眼病 5.1.2 热泪 hot Iacrimation 以目中多泪 ,泪下热感 ,或泪热如汤 ,伴目睛红赤 ,肿痛 ,羞明等为主要表现的眼病 _ 5.2 漏睛 leaking eye; chronic dacryocystitis 以内眦部常有黏液或脓汁自泪窍处溢出的眼病 - 注: 相当于慢性泪囊炎。 5.2.1 大眦漏 internal canthus leaking eye 以内眦部生痈疮.溃后疮日难敛 ,日久成漏 ,常流血水脓汁为主要表现的眼病 5.2.2 小眦漏 external canthus leaking eye 以外眦近眶骨处患流注.溃而成漏.时流脓血为主要表现的眼病 5.3 漏睛疮 leaking eye sore; acute dacryocystitis 以内眦附近.睛明穴下方突然赤热肿痛高起 ,继之溃破出脓为主要表现的眼病 注:相当于急性泪囊炎。 5.4 赤脉传睛 red vessel spreading t0 black 0f eye 以赤脉起自两眦.传向黑睛为主要表现的眼病_
+
+--- 第 8 页 ---
+GB/I 42467.8-2023
+5.5 胬肉攀睛 pterygium 以目中胬肉由眦角长出.横贯自腈 ,攀侵黑腈为主要表现的眼病 5.6 黄油障 pinguecula 以黑睛内外侧白腈表面有淡黄色斑块为主要表现的眼病 注: 相当于睑裂斑。
+白睛病
+6.1 暴风客热 fulminant wind-heat invasion; acute catarrhal conjunctivitis 风热之邪 ,客于自睛 ,以卒然红赤肿胀 ,痒痛不适 ,流泪生眵为主要表现的传染性眼病 6.2 脓漏眼 gonococcal conjunctivitis 以发病急剧 ,胞脸及自睛红赤臃肿.眵多如脓.易引起黑睛生翳溃损为主要表现的眼病_ 注:相当于淋菌性结膜炎。 6.3 天行赤眼 epidemic red eye; epidemic conjunctivitis 感受疫疠之气.以白睛暴发红赤 ,痒涩微痛 ,畏光流泪为主要表现的传染性眼病 6.4 夭行赤眼暴翳 epidemic red eye with acute nebula; epidemic keratoconjunctivitis 天行赤眼后 ,以黑睛星翳簇生.视物模糊.畏光流泪为主要表现的传染性眼病 6.5 风火眼 wind fire eye 以双眼突发红赤疼痛 ,沙涩羞明.眵多泪热为主要表现的眼病 6.6 赤丝虬脉 red tangled vessel 以白腈出现赤丝纵横 ,或赤紫蟠曲.粗细不一,经久不消为主要表现的眼病。 5741e 6.7 时复症 seasonal eye disease 按一定的周期节律 ,及期而发.过期而愈.如花如潮.循环往复的眼病 6.7.1 时复目痒 seasonal eye itching; vernal conjunctivitis 以发病时自睛红赤 ,痒极难忍 ,每年至期而发,过期乃愈,呈周期性反复发作为主要表现的时复症。 注:相当于春季结膜炎。 6.8 金疳 metal gan 以自睛表层发生灰自色形如玉粒小泡 ,周围绕以赤脉为主要表现的眼病 6.9 火疳 fire gan 以白睛里层呈局限性紫红色结节隆起 ,触之疼痛 ,白睛红赤为主要表现的眼病。
+
+--- 第 9 页 ---
+GB/T 42467.8-2023
+6.10 白涩症 dry eyes 以肖睛赤肿不显 ,干涩不爽为主要表现的眼病 6.11 白睛溢血 hemorrhagic white Of the eye; subconjunctival hemorrhage 以肖睛表层下出血鲜红.状如胭脂为主要表现的眼病 注: 相当于结膜下出血 - 6.12 目珠管 follicle On the white 0f the eye 以自睛表面突起透明小泡 ,不红不肿 ,状如晶亮之珠管为主要表现的眼病 6.13 偏漏 fistula 0f bulbar conjunctiva 以肖睛溃陷穿破.流出稠浊自水 ,重则流脓为主要表现的眼病
+7 黑睛病
+聚星障 clustered-star nebula; herpes simplex keratitis 以黑睛骤生多个细小星翳 ,伴有涩痛 _畏光.流泪为主要表现的眼病 注: 相当于单纯疱疹病毒性角膜炎。 7.2 花翳白陷 petaloid nebula with a sunken center; ulcerative keratitis 以黑睛生翳 ,灰自混浊 ,四周高起 ,中闻低陷 ,形如花瓣为主要表现的眼病 7.3 湿翳 fungal keratitis 以黑睛生翳 ,表面微隆起.状如豆腐渣.干而粗糙为主要表现的眼病 注: 相当于真菌性角膜炎。 7.4 凝脂翳 congealed-fat nebula; bacterial keratitis 以黑睛生翳.表面色自或黄.状如凝脂.发病迅速 ,或伴黄液上冲为主要表现的急重眼病 注: 相当于细菌性角膜炎。 7.5 黄液上冲 upward rushing O[ yellow [luid; hypopyon 以黑睛与黄仁之闻的下方积聚黄色脓液 ,黑睛周围抱轮红赤 ,并伴疼痛 ,羞明.流泪等为主要表现的 急重眼病 7.6 黑翳如珠 descemetocele 以黑睛生翳月久.溃陷处突起黑翳 ,形圆如珠状 ,目赤 ,眼痛.热泪如汤为主要表现的眼病。 注:相当于角膜后弹力层膨出。 7.7 蟹睛 crab-eye; corneal perforation and iridoptosis 以黑睛溃破 ,黄仁自溃T绽出 ,黑亮如蟹之眼睛为主要表现的眼病 _
+
+--- 第 10 页 ---
+GB/T 42467.8-2023
+7.8 混睛障 corneal opacity; murky-eye nebula; stromal keratitis 以黑睛深层起灰肖色翳障一片 ,混浊如雾 ,漫掩黑睛.妨碍视力,且羞明流泪 ,眼珠疼痛为主要表现 的眼病= 注:相当于角膜基质炎。 7.9 暴露赤眼生翳 nebula due to exposed cornea; exposure keratitis 以胞脸闭合不全 ,黑睛长期暴露而生翳为主要表现的眼病 注:相当于暴露性角膜炎。 7.10 风轮赤豆 wind-wheel red bean; fascicular keratilis 以黑睛生翳呈颗粒样突起 ,赤脉自白睛深入黑睛.色红如赤豆为主要表现的眼病 7.11 赤膜下垂 drooping pannls ; trachomatous pannls 以赤脉密集似膜.从黑睛上缘向下延伸 ,形似垂帘为主要表现的眼病 _ 7.11.1 血翳包睛 heavy drooping pannts 赤脉从黑睛四周向申央蔓掩似赤膜下垂的重症 7.12 正漏 central corneal fistula with leakage 以黑睛中央或略偏绽开 ,形成漏日 ,有神水不断漏出为主要表现的眼病 7.13 神水将枯 exhaustion Of spirit water 津液亏损 ,泪液极度减少 ,导致目珠干燥失泽 ,黑睛生星翳为主要表现的眼病 7.14 流金凌木 flowing metal invading wood; pseudopterygium 以白腈某处有膜状或索状之物侵入黑腈表面为主要表现的眼病 = 注: 相当于假性翼状胬肉 =
+8 瞳神疾病
+瞳神紧小 contracted pupil; iridocyclitis 以瞳神持续缩小.展缩不灵.多伴有抱轮红赤 ,神水不清.眼痛等为主要表现的眼病 8.2 5249 目赤如鸠眼 red eye as turtle-doves Behcet 's disease 以患眼自睛红赤 ,如鸠鸟之眼.同时伴有口腔.咽喉及前后二阴生疮溃烂为主要表现的眼病 注: 相当于白塞氐综合征。 8.3 瞳神干缺 dry defective pupil; pupillary metamorphosis 以黄仁与晶状体粘着.致瞳神边缘参差不齐 ,呈锯齿状或花瓣状 ,部分或全部失去展缩功能.黄仁色
+
+--- 第 11 页 ---
+GB/T 42467.8-2023
+泽干枯不荣为主要表现的眼病 8.4 五风内障 five wind glaucoma 青风内障.绿风内障 ,黄风内障 ,鸟风内障.黑风内障的总称。 8.4.1 青风内障 blue wind glaucoma 以起病无明显不适 ,瞳色微混如青山笼淡烟之状.视野目渐缩窄 ,终至失明为主要表现的眼病。 注:绿风内障的早期 8.4.2 绿风内障 green wind glaucoma; acute angle-closure glaucoma 以眼珠胀硬 ,瞳神散大 ,瞳色淡绿 ,抱轮赤红 ,头眼剧痛 ,视力骤降为主要表现的急性眼病 注: 相当于急性闭角型青光眼。 8.4.3 黄风内障 yellow wind glaucoma 由绿风内障失治而成 ,以瞳神散大.晶状体混浊呈淡黄色 目盲为主要表现的眼病 8.4.4 乌风内障 dark wind glaucoma 以眼珠胀痛.视物模糊.瞳神气色昏暗.月久变鸟为主要表现的眼病_ 8.4.5 黑风内障 black wind glaucoma C4e 以头眼胀痛 ,眼前时起黑花.视力下降.眼珠胀硬.瞳神散大且气色昏黑为主要表现的眼病 8.5 雷头风 fhunder headache 以目珠胀痛 ,头痛如劈 ,甚则痛极难忍 ,自觉头申轰轰雷鸣 ,视力急剧下降 ,甚至不见三光为主要表 现的眼病 _ 8.6 圆翳内障 round nebular cataract; senile cataract 以晶状体混浊 ,视缓降.渐至失明.在瞳神中出现圆形自色翳障为主要表现的慢性眼病。 注: 相当于老年性自内障。 8.6.1 如银内障 Silver Cataract 晶状体混浊而呈银自色的圆翳内障 8.6.2 自翳黄心内障 silver cataract with yellowish center 以瞳神内的晶状体周边浑浊较轻呈自色 ,中心呈微黄色.隐在黑珠内 ,映出珠外为主要表现的圆翳 内障。 8.6.3 枣花翳内障 date-flower cataract 以瞳神内的晶状体混浊 ,呈参差如锯齿.枣花为主要表现的圆翳内障 = 8.7 惊振内障 traumatic cataract 头眼部外伤.以晶状体混浊娈自 ,视力下降为主要表现的眼病_ 注: 相当于外伤性自内障。
+
+--- 第 12 页 ---
+GB/T 42467.8-2023
+8.8 胎患内障 congenital cataract 以小儿出生后晶状体混浊.影响视力为主要表现的眼病 8.9 金花内障 golden [lower cataract; complicated cataract induced by uveitis 以眼珠红痛或视力下降后 ,出现晶状体混浊 ,并伴瞳神干缺或缩小为主要表现的眼病 _ 8.10 云雾移睛 fog moving before eye; vitreous opacity 以眼外观端好 ,自觉眼前似有蚊蝇或云雾样黑影飞舞飘移.严重时影响视力为主要表现的眼病。 注: 相当于玻璃体混浊 8.11 暴盲 sudden blindness 以眼外观端好 ,而一眼或双眼视力急剧下降至失明为主要表现的眼病 注:包括眼底血管性疾病及视神经疾病.如视网膜动脉阻塞 急性视神经炎.缺血性视神经病变等。 8.12 血灌瞳神 hyphema and vitreous hemorrhage 血不循经.溢于瞳神内外 ,以视力骤降.眼前阴影飘荡为主要表现的眼病 8.13 视瞻昏渺 obscured vision 以眼外观无异常.而视力逐渐减退.至视物模糊不清为主要表现的眼病 8.14 视瞻有色 colored shade before eye 以眼外观正常 ,自视眼前有带色阴影遮隔.视物昏蒙为主要表现的眼病 8.15 视物易形 shape blindness 以眼外观如常 ,自觉视物失去本来形状为主要表现的眼病 8.15.1 视直如曲 straight things seen as crooked; metamorphopsia 以患眼视正直之物如弯曲娈形之状为主要表现的眼病 8.16 视物易色 color confusion 以两眼不能正常辨认物体颜色为主要表现的眼病_ 8.17 视定若动 static thing seen as motional 以眼外观如常 ,自视静止不动的物体似有振动或跳动感为主要表现的眼病。 8.18 视正反斜 straight thing seen as oblique 以眼外观如常 ,视正直物呈歪斜状为主要表现的眼病 8.19 视网膜脱离 retina detachment 视网膜神经上皮层与其色素上皮层之间分离所致视功能障碍的眼病_
+
+--- 第 13 页 ---
+GB/T 42467.8-2023
+8.20 高风雀目 high-wind sparrow eye; high-wind night blindness 眼外观端好.以夜盲和视野月渐缩窄为主要表现的眼病 8.21 肝虚雀目 liver-deficiency sparrow eye; liver-deficiency night blindness 以人暮则视物不清 ,天晓复明.而无视野缩小的表现 ,伴眼干涩羞朗.频频眨动为主要表现的眼病 8.22 青盲 blue blindness ; optic atrophy 以眼外观端好 ,而视力渐降至失明为主要表现的眼病 _
+9 眼外肌疾病
+通睛 crosseye; concomifant esotropia 以双眼同时注视时 ,目珠偏于内侧为主要表现的眼病 9.2 风牵偏视 wind-induced squint; paralytic strabismus 以眼珠突然偏斜.转动受限.视一为二为主要表现的眼病 = 9.3 目偏视 squint; strabismus 以双眼注视前亓时 ,眼珠偏离正位.或内或外 ,或上或下为主要表现的眼病 _
+10 眼眶疾病
+10.1 眉棱骨痛 pain in supraorbital bone; supraorbital neuralgia 以攒竹穴处为主的眉棱骨部疼痛为主要表现的眼病 10.2 突起睛高 sudden eyeball protrusion 以眼珠胀痛 ,转动失灵 ,自睛赤壅.目痛难忍 ,眼珠高高突起为主要表现的急性眼病 = 10.3 鹘眼凝睛 staring falcon eye; exophthalmos 以眼珠突出 ,红赤若鹘鸟之眼 ,呈凝视状为主要表现的眼病 10.4 珠突出眶 eyeball protrusion related to head position 以眼珠突出.与头位改娈有一定关系 ,低头时.轻者合于脸内 ,重者突出眶外为主要表现的眼病。 10.5 膏伤珠陷 sinking 0[ eyeball 以眼珠低陷或向目眶内缩陷为主要表现的眼病 = 10.6 辘轳转关 pulley eye; nystagmts 以两眼不自主地向左右 ,或上下不停地有节奏地往返颤动或旋转为主要表现的眼病
+
+--- 第 14 页 ---
+GB/T 42467.8-2023
+11 眼外伤
+11.1 异物入目 foreign body entering eye 细小异物进入眼部 ,附着或嵌顿于眼珠表层或胞脸内 ,以涩痛眯目不敢睁视为主要表现的眼病。 11.2 撞击伤目 ocular contusion 以眼部受钝力撞击伤而无穿破伤口为主要表现的眼病 11.3 真睛破损 ruptured wound of eyeball 外物伤目 ,以眼珠破损.视力减退.甚至失明为主要表现的眼病 _ 11.4 电光性眼炎 electric ophthalmia 以紫外线照射后双眼沙涩灼热 ,畏光流泪.疼痛剧烈.黑睛星翳为主要表现的眼病_ 11.5 化学性眼外伤 chemical ophthalmic injury 以酸碱等化学物质溃蚀后.眼脸或眼球蚀烂.剧痛 ,视力障碍为主要表现的眼病 11.6 热烧伤目 thermal burns Of eye 以高温物质烧伤或烫伤后 ,眼部红肿剧痛.葚至影响视才为主要表现的眼病 11.7 振胞瘀痛 eyelid contusion 以眼部受钝幂撞伤后 ,胞脸肿胀.瘀血内停.色呈青紫.疼痛难睁为主要表现的眼病
+12 眼视光学和弱视
+12.1 近视 myopia 以视近物清楚.视远物模糊为主要表现的眼病 _ 12.2 远视 hyperopia 以视远物较视近物清楚为主要表现的眼病 _ 12.3 老视 presbyopia 以年过 45 岁.视远物较清晰.视近物模糊为主要表现的眼病 12.4 弱视 amblyopia 以眼部无明显器质性病娈 ,单眼或双眼远视力低于0.9 且不能矫正为主要表现的眼病 _ 12.5 视疲劳 asthenopia; asth 以久视后出现眼胀.头痛 ,头晕 ,眼眶胀痛等自觉症状为主要表现的眼病 = 10 L4e
+
+--- 第 15 页 ---
+GB/T 42467.8-2023
+13 与全身有关的眼病
+糖尿病视网膜病娈 diabetic retinopathy 糖尿病严重并发以视网膜微循环异常为特征的致盲性眼病_ 13.2 疳积上目 infantile malnutrition involving eye; keratomalacia 小儿疳积引发.以早期出现夜育.继而眼珠表面干燥 ,失去光泽 ,黑睛呈灰白色胶冻样混浊 ,葚至糜 烂破损 ,并伴黄液上冲为主要表现的眼病 13.3 痘疹入眼 smallpox involving eye 痘疹期间 ,目赤泪出 ,羞明涩痛 ,眼闭不开 ,或黑睛生翳 ,花翳白陷 ,黄液上冲,甚至蟹睛突起等各种 眼病的统称。 13.4 经期目病 menstrual eye disease 妇女行经期间出现逆经之自睛溢血 ,火疳等眼病的统称 13.5 妊娠目病 gestational eye disease 妇女妊娠期所致眼病的统称 13.6 产后目病 postpartum eye disease 妇女分娩后及哺乳期所致眼病的统称
+
+--- 第 16 页 ---
+GB/T 42467.8-2023
+参 考 文 献
+[1] GB/I 10112一 2019 术语工作 原则与方法 [2] GB/I 15237.1 2000 术语工作 词汇 笫1部分:理论与应用 [3] GB/I 15657-2021 中医病证分类与代码 [4] GB/I 16751.1一2023 中医临床诊疗术语 笫1部分:疾病 [5] GB/I 16751.2一 2021 中医临床诊疗术语 笫2部分:证候 [6] GB/I 16751.3一 2023 中医临床诊疗术语 笫3部分:治法 [7] GB/I 16785-2012 术语工作 概念和术语的协调 [8] GB/T 20001.1一2001 标准编写规则 笫1部分:术语 [9] ZY /T001.1一1994 中医内科病证诊断疗效标准 [10] 李经纬 ,区永欣 ,余瀛鳌 ,等.中医大辞典 [M].北京:人民卫生出版社 ,1995. [11] 中国医学百科全书.中医学编辑委员会.中国医学百科全书:中医学[M].上海:上海科学技 术出版社 ,1997. [12] 廖品正.中医眼科学[U].上海:上海科学技术出版社 ,1986. [13] 曾庆华.中医眼科学[M].北京:中国中医药出版社 ,2007. [14] 彭清华.中医眼科学[M].北京:中国中医药出版社,2021. [15] 王永炎.庄曾渊.今日中医眼科[M].北京:人民卫生出版社.2000. [16] 厝由之,肖国士.中医眼科全书[M].北京:人民卫生出版社 ,1996. [17] 壬明芳 ,谢学军.中医眼科学[M].北京:中国中医药出版社 ,2004. [18] 中医药学名词审定委员会中医药学名词审定委员会.中医药学名词 [M].北京:科学出版 社 ,2005. [19] 中华中医药学会.糖尿病中医防洽指南[M].北京:中国中医药出版社 ,2007. [20] 世界中医药学会联合会.中医基本名词术语中英对照国际标准[M].北京:人民卫生出版 社,2008. [21] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词:外科学 皮肤科学 肛肠科学 眼科学 耳鼻喉科学 骨伤科学[M].北京:科学出版社 ,2014. [22] 朱建平 ,蔡永敏,黄涛 ,等.中医名词考证与规范:1-5 卷 [M]. 上海:上海科学技术出版 社,2020. [23] World Health Organization Western Pacific Region. WHO International Standard Termi- nologies OI Traditional Medicine in the Western Pacific Region [M]. Manila: World Health Organization , 2007. [24] WHO ICD-IlSupplementary chapter traditional medicine conditions- Module I
+
+--- 第 17 页 ---
+GB/I' 42467.8-2023
+索 引
+汉语拼音索引
+白睛溢血 白涩症 自翳黄心内障 胞轮振跳 胞生痰核 胞虚如球 胞肿如桃 暴风客热 暴露赤眼生翳 暴盲
+鹘眼凝睛 黑风内障 黑翳如珠 花翳白陷 化学性眼外伤 黄风内障 黄液上冲 黄油障 混睛障 火疳
+7.2 11.5 8.4.3
+产后目病 赤脉传睛 赤膜下垂 g 赤丝虬脉
+13.6 5.4 7.11 6.6
+鸡冠蚬肉 睑内结石 睑弦赤烂 椒疮 金疳 金花内障 近视 经期目病 惊振内障 聚星障
+4.16 4.20 4.4
+大眦漏 倒睫拳毛 电光性眼炎 痘疹入眼
+风赤疮痍 风火眼 风轮赤豆 风牵偏视
+蜡目 老视 雷头风 冷泪 流金凌木 漏睛 漏睛疮 辘轳转关 绿风内障
+肝虚雀目 疳积上目 高风雀目 膏伤珠陷
+8.21 13.2 8.20 10.5
+麦粒肿
+
+--- 第 18 页 ---
+GB/I' 42467.8-2023
+眉棱骨痛 目赤如鸠眼 目偏视 目刳 目珠管
+胎风赤烂 胎患内障 糖尿病视网膜病娈 天行赤眼 天行赤眼暴翳 通睛 瞳神干缺 瞳神紧小 突起睛高
+凝脂翳 脓漏眼 胬肉攀睛
+偏漏
+乌风内障 五风内障
+青风内障 青盲
+霰粒肿 小眦漏 蟹睛 血灌瞳神 血翳包睛
+热泪 热烧伤目 妊娠目病 如银内障 弱视
+5.1.2 11.6 13.5
+眼丹 眼瘤 眼癣 异物入目 溢泪 鱼子石榴 圆翳内障 远视 云雾移睛
+沙眼 上胞下垂 上脸下垂 神水将枯 湿翳 时复目痒 时复症 视定若动 视疲劳 视网膜脱离 视物易色 视物易形 视瞻昏渺 视瞻有色 视正反斜 视直如曲 粟疮 14
+7.3 6.7.1 6.7
+枣花翳内障 针眼 真睛破损 振胞瘀痛 正漏 中医眼科学 珠突出眶 撞击伤目
+11.7 7.12 3.1
+
+--- 第 19 页 ---
+GB/I' 42467.8-2023
+凹
+麦粒肿 远视 赤丝虬脉 赤脉传睛 赤膜下垂 花翳白陷 时复目痒 时复症 针眼 近视 肝虚雀目 冷泪 沙眼 妊娠目病 鸡冠蚬肉
+汉语笔画索引
+大眦漏 上胞下垂 上脸下垂 小眦漏
+四 画
+夭行赤眼 天行赤眼暴翳 云雾移睛 五风内障 中医眼科学 化学性眼外伤 风火眼 风赤疮痍 风轮赤豆 风牵偏视 乌风内障 火疳
+画
+青风内障 青盲 枣花翳内障 金花内障 金疳 鱼子石榴 视正反斜 视网膜脱离 视直如曲 视物易色 视物易形 视定若动 视疲劳 视瞻有色 视瞻昏渺 经期目病
+7.10 9.2 8.4.4
+五 画
+正漏 目赤如鸠眼 目珠管 目偏视 目刳 电光性眼炎 白涩症 白睛溢血 白翳黄心内障
+8.19 8.15.1
+六 画
+九 画
+老视 血翳包睛 血灌瞳神 产后目病 异物入目 如银内障
+12.3 7.11.1 8.12 13.6 11.1
+胞生痰核 胞轮振跳 胞肿如桃 胞虚如球 胎风赤烂 胎患内障
+
+--- 第 20 页 ---
+GB/I' 42467.8-2023
+突起睛高 神水将枯 眉棱骨痛
+10.2 7.13 10.1
+黑风内障 黑翳如珠 痘疹入眼 湿翳
+8.4.5 7.6 13.3
+十三画
+珠突出眶 真睛破损 振胞瘀痛 热泪 热烧伤目 圆翳内障 倒睫拳毛 脓漏眼 高风雀目 疳积上目 流金凌木 弱视 通睛
+雷头风 溢泪
+十四画
+聚星障 蜡目 鹘眼凝睛 膏伤珠陷 漏睛 漏睛疮
+十五画
+撞击伤目 辘轳转关 暴风客热 暴盲 暴露赤眼生翳
+十一画
+黄风内障 黄油障 黄液上冲 眼丹 眼瘤 眼癣 偏漏 惊振内障 混睛障 胬肉攀睛 绿风内障
+十六画
+凝脂翳 糖尿病视网膜病娈
+十七画
+瞳神千缺 瞳神紧小
+十二画
+十九画
+椒疮 粟疮 睑内结石 睑弦赤烂
+蟹睛
+二十画
+霰粒肿
+
+--- 第 21 页 ---
+GB/I' 42467.8-2023
+英文对应词索引
+acute angle-closure glaucoma acute catarrhal conjunctivitis acute dacryocystitis amblyopia asth
+bacterial keratilis
+ball-like edema O[ eyelid Behcet ' s disease black wind glaucoma blepharoptosis blepharospasm blue blindness blue wind glaucoma
+Cenlral Corneal [islula with leakage Chalazion chemical ophthalmic injury chronic dacryocystitis Clustere-star nebula cockscomb-like ecphyma On eyelid Cold lacrimation
+Color confusion
+colored shade before eye
+complicated cataract induced by uveitis concomilant esotropia congealed-fat nebula congenital cataract conjunctival lithiasis contracted pupil corneal opacily Corneal perforation and iridoptosis crab-eye
+
+--- 第 22 页 ---
+GB/I' 42467.8-2023
+Cacryorrhea
+dark wind glaucoma Cale-[IoWeI Calaract
+Cescemetocele
+diabetic retinopathy drooping O[ upper eyelid drooping pannts dry defective pupil dry eyes
+electric ophthalmia epidemic conjunclivitis epidemic keratoconjunctivitis epidemic red eye epidemic red eye with acute nebula exhaustion Of spirit water exophthalmos exposure keratitis Cxlernal Canthus leaking eye eye tumor eyeball protrusion related to head position eyelid cellulitis eyelid contusion eyelid CCZCIA eyelid lichen eyelid myiasis
+fascicular keratilis
+fire gan fisfula 0f bulbar conjuncliva
+five wind glaucoma [Iow ing metal invading wood [og moving before eye follicle On the while Of the eye [ollicular conjunctivitis foreign body entering eye 18
+
+--- 第 23 页 ---
+GB/I' 42467.8-2023
+frequent blink ig fulminant wind-heat invasion fungal keratitis
+gestational eye disease golden [lower cataract gonococcal conjunctivitis green wind glaucoma
+heavy drooping pannus hemorrhagic white Of the eye herpes simplex keratitis high-wind night blindness high-wind sparrow eye hot lacrimalion
+hyperopia hyphema and vitreous hemorrhage hypopyon
+infantile malnutrition involving eye infantile marginal blepharitis inflammatory eyelid disorder internal canthts leaking eye iridocyclilis
+keralomalacia
+leaking eye leaking eye sore liver-deficiency night blindness liver-deficiency sparrow eye
+marginal blepharitis menstrual eye disease metal gan
+
+--- 第 24 页 ---
+GB/I' 42467.8-2023
+melamorphopsia Iillet sore
+murky-eye nebula myopia
+nebula due to exposed cornea non-inflammatory eyelid disorder nystagmlIs
+Obscured vision
+OCular Conlusion
+ophthalmology O[ traditional Chinese medicine optic atrophy
+pain in supraorbital bone paralytic strabismus peach-like swelling O[ eyelid petaloid nebula with a sunken center phlegm nodule in eyelid pinguecula postpartum eye disease presbyopia prickly-ash-like sore pseudopterygium pterygium pulley eye pupillary melamorphosis
+redl eye as furlle-doves
+red tangled vessel red vessel spreading t0 black O[ eye relina detachment
+roc-pomegranate-like conjunctiva round nCbular Cataract ruptured wound of eyeball
+seasonal eye disease 20
+
+--- 第 25 页 ---
+GB/I' 42467.8-2023
+seasonal eye ilching senile Calaract
+shape blindness Silver Calaract
+Silver Calaract with yellowish center sinking 0[ eyeball smallpox involving eye squint staring [alcon eye stalic thing seen as molional Slrabismus straight thing seen as oblique straight things seen as crooked stromal keratilis
+sIye subconjunclival hemorrhage Sudden blindness sudden eyeball protrusion supraorbital neuralgia
+'TCM ophthalmology thermal burns Of eye thunder headache trachoma
+frachomalous DalltS
+traditional Chinese ophthalmology fraumalic Cataract
+trichiasis and entropion twitching eyelid
+ulceralive keralilis ulcerous eyelid margin uward rushing 0[ yellow fluid
+vernal conjunctivitis vitreous opacily
+
+--- 第 26 页 ---
+GB/I 42467.8-2023
+wind fire eye wind red sore
+wind-induced squint wind-wheel red bean
+yellow wind glaucoma

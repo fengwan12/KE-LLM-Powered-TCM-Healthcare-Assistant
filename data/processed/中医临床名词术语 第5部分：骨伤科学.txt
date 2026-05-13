@@ -1,0 +1,328 @@
+--- 第 1 页 ---
+ICS 01.040.11 CCS C 10
+中华人民共和国国家标准 GB/T  42467.5--2023
+中医临床名词术语 笫5部分:骨伤科学
+Clinical terminology 0[ traditional Chinese medicinc- Part 5:Orthopaedlics and traumatology
+2023-03-17 发布
+2023-03-17 实施
+国家市场监督管理总局 发 布 国家标准化管理委员会
+
+--- 第 2 页 ---
+GB/T 42467.5-2023
+目^次
+前言 引言 1 范围 2 规范性引用文件 3 总论 4 骨折
+5 脱位 6 筋伤 7 骨病: 参考文献 索引
+
+--- 第 3 页 ---
+GB/T 42467.5-2023
+前 ^言
+本文件按照 GB/T 1.1一2020《标准化工作导则 笫1部分:标准化文件的结构和起草规则》的规定 起草。 本文件是 GB/I 42467《中医临床名词术语》笫5部分。 GB/I 42467己经发布了以下部分: 笫1部分:内科学; 第2部分:外科学; 笫3部分:皮肤科学; 笫4部分:肛肠科学; 笫5部分:骨伤科学; 笫6部分:妇科学; CZ 笫7部分:儿科学; 笫8部分:眼科学; 笫9部分:耳鼻喉科学= 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。 本文件由国家中医药管理局提出 _ 本文件由全国中医标准化技术委员会(SAC/TC 478)归廿 本文件起草单位:中国中医科学院眼科医院.中国中医科学院中医药数据中心中国中医科学院望 京医院 ,全国科学技术名词审定委员会中医药学名词审定委员会.中华中医药学会.首都医科大学附属 北京中医医院.北京市昌平区中酉医结合医院 ,北京市丰盛中医骨伤专科医院.北京中医药大学第三附 属医院.广东省笫二中医院.广州中医药大学第三附属医院.浙江省中医药研究院贵州中医药大学笫一 附属医院。 本文件主要起草人:高云.张兴平 ,朱建平.朱立国 ,魏戌.赵勇 ,孔庆哉.杨山 ,陈祥铠.周洪伟.张宽 苏祥飞.陈卫衡.刘军.何伟 ,江凌圳 ,张开伟 ,刘鹏伟=
+
+--- 第 4 页 ---
+GB/T 42467.5-2023
+引^言
+中医药学是我国传统的科学技术中唯一能完整地保留至今并以自身独特的体系仍在继续发展的学 科 ,有很强的生命力。这种生命力来自于它所具有的独特理论体系及确切的临床疗效。中医药独特的 理论是由独特的概念构成的 ,而申医药独特的概念是由中国独特的语言所构成的中医药术语来表述的 中医药术语的标准化,是中医药学制定标准.学科规范的基础性工作,是一项十分重要的系统工程。 它对于中医药知识的传播 ,国内外医药交流.学科与行业间的沟通 ,中医药科技成果的推广使用和生产 技术的发展 ,中医药书刊和教材的编辑出版.特别是对中医药现代化.产业化 国际化 ,都具有十分重要 而深远的意义. GB/T 42467《中医临床名词术语 》是指导中医教学 _医疗.科学研究.管理.生产 经营.新闻出版及 学术交流中有关"中医临床名词术语"规范使用的基础性和通用性标准。按照国家中医药管理局中医药 重点学科建设专家委员会中医药学科建设规划指导目录,GB/T 42467《中医临床名词术语》由 9个部分 构成。 笫1部分:内科学。目的在于规范内科疾病名词术语的使用 笫2部分:外科学。 目的在于规范外科疾病名词术语的使用 笫3部分:皮肤科学 目的在于规范皮肤科疾病名词术语的使用_ 笫4部分:肛肠科学 目的在于规范肛肠科疾病名词术语的使用 目的在于规范骨伤科疾病名词术语的使用 -笫 $都分;婿5鹨学 6部分:妇科学。 目的在于规范妇科疾病名词术语的使用 笫7部分:儿科学= 目的在于规范儿科疾病名词术语的使用 笫8部分:眼科学。 目的在于规范眼科疾病名词术语的使用 笫9部分:耳鼻喉科学。 目的在于规范耳鼻喉科疾病名词术语的使用 GB/T 42467《中医临床名词术语 》选词原则:坚持能中不酉 _切合临床实用.相对的完整性;选词范 围:以中医各专科疾病为主 ,适当选取部分西医病名且属中医优势病种 ,概念内涵明确(如糖尿病视网膜 病娈 子宫内膜异位症等).中医文献原无记载属新近出现的疾病(如艾滋病等).部分古病名(如心衰 肾 衰等)= 本文件规范的骨伤科学疾病名词术语是目前本领域专家的长期共识,而临床上出现的新疾病 ,尚未 规范的新病名 ,有待临床发展和学术进步 ,领域专家达到共识后 ,予以补充
+
+--- 第 5 页 ---
+GB/T 42467.5-2023
+中医临床名词术语 第5部分:骨伤科学
+范围
+本文件界定了中医骨伤科学总论.骨折.脱位.筋伤.骨病等术语的中文名 ,英文名.定义。 本文件适用于中医骨伤科学教学 ,医疗.科学研究.管理 ,出版及学术交流等。
+2 规范性引用文件
+本文件没有规范性引用文件
+3 总论
+3.1 TS 中医骨伤科学 orthopaedics and traumatology 0[ traditional Chinese medicine 以中医药学为基础.结合现代科学技术.研究人体骨.关节及软组织损伤和疾病的临床学科。
+4 骨折
+4.1 骨折 fracture 以骨的连续性和完整性发生中断为主要表现的疾病 4.2 新鲜骨折 fresh fracture 成人伤后 2周以内的骨折 4.3 陈旧骨折 Old fracture 成人伤后超过 2周的骨折 4.4 病理性骨折 pathological fracture 骨骼原巳存在疾患 ,使其强度减弱 ,受到较小负荷即可发生的骨折 = 4.5 闭合性骨折 Closed fraclure 骨折处皮肤或黏膜完整.骨折端与外界不相通的骨折 4.6 开放性骨折 Open fracture 骨折处皮肤或黏膜破裂 ,骨折端与外界相通的骨折 4.7 不完全骨折 incomplete fracture 骨的完整性和连续性部分中断的骨折
+
+--- 第 6 页 ---
+GB/I 42467.5-2023
+4.8 裂缝骨折 fissured fracture 骨质发生裂隙.无移位的骨折 4.9 青枝骨折 greenstick fracture 儿童长骨的不完全骨折 4.10 完全骨折 complete fracture 骨的完整性和连续性完全中断的骨折 4.11 横形骨折 fransverse [racture 骨折线与骨干纵轴垂直或接近垂直的骨折 4.12 斜形骨折 Oblique fracture 骨折线与骨干纵轴斜交呈锐角的骨折 4.13 螺旋形骨折 Spiral fracture 骨折线呈螺旋形的骨折 4.14 粉碎性骨折 comminuted fracture 同一骨骼骨折块呈三块或三块以上的骨折 _ 4.15 嵌插骨折 impacted fracture 发生在干骺端密质骨嵌插在松质骨内的骨折 4.16 压缩性骨折 compression fracture 松质骨因压缩而娈形的骨折 4.17 凹陷性骨折 depressed fracture 骨折块呈局部下陷状的骨折 4.18 骨骺损伤 epiphyseal injury 以骨骺和骺软骨板的损伤为主要表现的疾病 4.19 骨骺分离 epiphyseal separation 发生在骺板部位 ,骨骺与骨干呈分离状的骨骺损伤 4.20 稳定骨折 stable fracture 骨折端不易移位或复位后不易再发生移位的骨折 = 4.21 不稳定骨折 unstable fracture 骨折端易移位或复位后易再发生移位的骨折 2
+
+--- 第 7 页 ---
+GB/T 42467.5-2023
+4.22 疲劳骨折 stress fracture 应力骨折 正常骨骼受到反复的 ,低于抗拉强度极限的负荷作用.造成骨结构破坏而发生的骨折 。 4.23 骨折延迟愈合 delayed union 0f fracture 超过同类骨折正常愈合的期限 ,骨折断端仍未出现骨连接的状态 4.24 骨折畸形愈合 malunion Of fracture 骨折断端位置未达到功能复位的要求.存在成角 _旋转或重叠等畸形.并影响功能活动的骨折愈合 4.25 骨折不愈合 nonunion 0f fracture 骨不连 骨折延迟愈合经再度延长治疗肘间仍未连接.骨愈合功能停止的状态。 4.26 锁骨骨折 Clavicle fracture 发生于锁骨的骨折 4.27 肩胛骨骨折 scapula fracture 4g 发生于肩胛骨的骨折 = 4.28 肱骨外科颈骨折 humeral surgical neck fracture 发生于肱骨外科颈的骨折 4.29 肱骨千骨折 humeral shaft fracture 发生于肱骨干的骨折 4.30 肱骨髁上骨折 humeral supracondylar fracture 发生于肱骨干与肱骨髁的交界处的骨折 4.31 肱骨髁间骨折 humeral intercondylar fracture 发生于肱骨内髁.外髁间的骨折 4.32 肱骨外髁骨折 humeral lateral condyle fracture 发生于肱骨外髁的骨折 _ 4.33 肱骨内上髁骨折 humeral medial epicondyle fracture 发生于肱骨内上髁的骨折 4.34 桡骨头骨折 radius head fracture 发生于桡骨头的骨折 4.35 尺骨鹰嘴骨折 ulna Olecranon fracture 发生于尺骨鹰嘴的骨折
+
+--- 第 8 页 ---
+GB/I 42467.5-2023
+4.36 桡骨干骨折 radial shafl fracture 发生于桡骨干的骨折 4.37 尺骨干骨折 ulna shaff fracture 发生于尺骨干的骨折 4.38 尺桡骨干双骨折 ulnoradial shafl fraclures 尺骨干和桡骨干同肘发生的骨折 4.39 尺骨上1/3骨折合并桡骨头脱位 fracture 0f upper end of ulna complicated with dislocation O[ ra- dial head 孟氐骨折 发生于尺骨上1/3的骨折.同时伴有上尺桡关节脱位。 4.40 桡骨中下1/3骨折合并下尺桡关节脱位 fracture 0[ lower end 0[ radius complicated with distal ra- dioulnar dislocation 盖氏骨折 发生于桡骨申下1/3的骨折.同肘伴有下尺桡关节脱位。 4.41 桡骨远端骨折 distal fracture Of radius 发生于桡骨远端 3 cm 范围内的骨折= 4.42 腕舟骨骨折 scaphoid fracture 发生于腕舟骨的骨折 4.43 掌骨骨折 metacarpal [racture 发生于掌骨的骨折 4.44 指骨骨折 phalanx fracture 0[ hand 发生于指骨的骨折 4.45 股骨颈骨折 [emoral neck fracture 发生于股骨颈的骨折 4.46 股骨转子间骨折 femoral intertrochanteric fraclure 发生于股骨颈基底部至小转子水平的骨折 4.47 股骨千骨折 [emoral shaft fracture 发生于股骨干的骨折 _ 4.48 股骨髁上骨折 femoral supracondylar fracture 发生于股骨髁和股骨干交界部位的骨折 Ug
+
+--- 第 9 页 ---
+GB/T 42467.5-2023
+4.49 股骨髁间骨折 intercondylar fracture 0[ femur 发生于股骨远端内髁 ,外髁间的骨折 4.50 髌骨骨折 patella fracture 发生于髌骨的骨折 4.51 胫骨髁骨折 tibia condyle fracture 发生于胫骨内髁.外髁处的骨折 4.52 胫腓骨千双骨折 tibiofibular shaft fractures 胫腓骨双骨折 胫骨干和腓骨干同时发生的骨折 4.53 腓骨干骨折 fibula shaff fracture 发生于腓骨干的骨折 4.54 胫骨干骨折 fibia shaft fracture 发生于胫骨干的骨折 4.55 内踝骨折 fracture Of medial malleolus 发生于内踝的骨折 4.56 外踝骨折 [racture Of external malleolus 发生于外踝的骨折 4.57 双踝骨折 bimalleolar fracture 内踝.外踝同时发生的骨折 4.58 三踝骨折 trimalleolar fracture Urg 内踝.外踝.后踝同时发生的骨折 4.59 距骨骨折 falus fracture 发生于距骨的骨折 4.60 跟骨骨折 Calcaneous fracture 发生于跟骨的骨折 4.61 足舟骨骨折 navicular fracture 发生于足舟骨的骨折 4.62 跖骨骨折 mefatarsus fraclure 发生于跖骨的骨折
+
+--- 第 10 页 ---
+GB/I 42467.5-2023
+4.63 趾骨骨折 phalanx fracture 0f toe 发生于趾骨的骨折 4.64 胸骨骨折 sternal fracture 发生于胸骨的骨折 4.65 肋骨骨折 rib fracture 发生于肋骨的骨折 4.66 颈椎骨折 cervical fraclure 发生于颈椎的骨折 4.67 胸腰椎椎体骨折 thoracolumbar fracture 发生于胸腰椎椎体的骨折 4.68 骶骨骨折 sacrum fracture 发生于骶骨的骨折 4.69 尾骨骨折 CocCyX fracture 发生于尾骨的骨折 _ 4.70 骨盆骨折 pelvic fracture 发生于骨盆的骨折
+5 脱位
+脱位 dislocaion 构成关节的骨端关节齑脱离正常位置 ,导致关节功能障碍的疾病 5.2 半脱位 subdislocation 构成关节的骨端关节面部分脱离正常位置.导致关节功能障碍的疾病 _ 5.3 新鲜脱位 fresh dislocation 伤后 2周以内的脱位 5.4 陈旧性脱位 Old dislocation 伤后超过 2周的脱位 5.5 习惯性脱位 recurrent dislocation 2次或2次以上反复发生于同一部位的脱位。
+
+--- 第 11 页 ---
+GB/T 42467.5-2023
+5.6 外伤性脱位 traumatic dislocation 正常关节遭受外来暴力发生的脱位。 5.7 病理性脱位 pathological dislocation 关节结构被病娈破坏而发生的脱位。 5.8 颞颌关节脱位 temporomandibular dislocation 发生于颞颔关节的脱位= 5.9 颈椎脱位 cervical dislocation 发生于颈椎关节的脱位 5.10 寰枢关节脱位 allanloaxial dislocalion 发生于寰枢关节的脱位。 5.11 胸锁关节脱位 sternoclavicular dislocation 发生于胸锁关节的脱位 5.12 肩锁关节脱位 acromioclavicular dislocation 发生于肩锁关节的脱位 5.13 肩关节脱位 shoulder dislocalion 发生于肩关节的脱位。 5.14 肘关节脱位 lbow dislocation 发生于肘关节的脱位 5.15 月骨脱位 lunate dislocation 发生于桡月关节 ,或伴有月骨与周围骨骼组成关节的脱位= 5.16 掌指关节脱位 metacarpophalangeal dislocation 发生于掌指关节的脱位 5.17 指间关节脱位 interphalangeal dislocation 发生于指间关节的脱位 5.18 髋关节脱位 hip dislocation 机枢错努 发生于髋关节的脱位= 5.19 先天性髋关节脱位 congenital hip dislocation 髋关节先天发育异常所致的脱位
+
+--- 第 12 页 ---
+GB/I 42467.5-2023
+5.20 膝关节脱位 Knee dislocation 发生于股胫关节的脱位= 5.21 髌骨脱位 patella dislocation 发生于髌股关节的脱位 5.22 距骨脱位 talus dislocation 距骨与胫骨 跟骨.舟骨的位置发生改娈,而引起功能障碍的脱位 5.23 跖趾关节脱位 metatarsophalangeal dislocation 发生于跖趾关节的脱位 5.24 趾间关节脱位 interphalangeal dislocation 0f foot 发生于趾间关节的脱位
+6 筋伤
+6.1 筋伤 injury Of tendons 各种暴力或慢性劳损等原因导致筋受损伤的疾病 6.2 筋断 tendon ruptured 外伤致筋全部或部分断裂的疾病 _ 6.3 腱鞘炎 tenosynovitis 发生于腱鞘的慢性无菌性炎症 ,以疼痛 ,功能障碍为主要临床表现的疾病 6.4 狭窄性腱鞘炎 tenosynovitis stenosans 腱鞘的慢性无菌性炎症而致鞘壁增厚.粘连和狭窄.伴有活动障碍的疾病 6.5 骨化性肌炎 ossificans myositis 肌肉组织骨化.以关节运动障碍为主要临床表现的疾病 6.6 冈上肌腱炎 tendonitis Of supraspinatus muscle L749 冈上肌腱综合征 发生于肩胛冈上肌腱的慢性无菌性炎症 ,以肩部疼痛.肩外展活动受限为主要临床表现的疾病 6.7 肩袖损伤 shoulder rotator cuff injury 发生于肩袖的损伤性疾病 = 6.8 肩袖断裂 shoulder rotator cuff rupture 构成肩袖的组织发生断裂的疾病
+
+--- 第 13 页 ---
+GB/T 42467.5-2023
+6.9 肩峰下滑囊炎 subacromial bursitis 发生于肩峰下滑囊内的无菌性炎症.以肩部疼痛 ,活动受限和局限性压痛为主要临床表现的疾病 6.10 肩关节周围炎 periarthritis 0[ shoulder 肩关节周围肌肉.肌腱.韧带.滑液囊及关节囊等软组织的无菌性炎症 ,以肩关节疼痛.功能活动受 限为主要临床表现的疾病 = 6.11 肱二头肌长头肌腱炎 tenovaginitis Of long head Of brachial biceps 发生于肱二头肌长头肌腱的慢性无菌性炎症 ,以肱骨结节间沟部疼痛.肩关节活动受限为主要临床 表现的疾病 6.12 肱二头肌长头肌腱断裂 rupture Of long head of brachial biceps 肱二头肌长头肌腱部分或全部断裂的疾病 6.13 肱二头肌长头肌腱滑脱 dislocation 0f long head tendon 0f brachial biceps 肱二头肌长头肌腱脱位 肱二头肌长头肌腱滑脔结节间沟 ,导致肩前外侧疼痛 ,功能障碍的疾病 6.14 肱骨外上髁炎 humeral external epicondylitis 发生于肱骨外上髁及周围软组织的无菌性炎症 ,以肘外侧疼痛为主要临床表现的疾病 6.15 肱骨内上髁炎 humeral internal epicondylitis 发生于肱骨内上髁及周围软组织的无菌性炎症 ,以肘内侧疼痛为主要临床表现的疾病= 6.16 尺骨鹰嘴滑囊炎 bursifis Of olecranon 发生于尺骨鹰嘴滑囊内的无菌性炎症,以局部疼痛 ,活动受限和局限性压痛为主要临床表现的 疾病 Sg 6.17 桡骨头半脱位 radial head subluxation 外力作用下,桡骨头部分脱离其正常位置.出现以肘部疼痛.功能障碍为主要临床表现的疾病。 6.18 肘管综合征 cubital tunnel syndrome 迟发性尺神经炎 尺神经在肘部尺神经沟内的慢性损伤 ,以疼痛 ,手尺侧麻木.无力为主要临床表现的症候群 = 6.19 旋后肌综合征 supinator syndrome 桡神经深支在旋后肌腱弓周围被卡压 ,导致以前臂伸肌功能障碍为主要临床表现的症候群 = 6.20 旋前圆肌综合征 pronator syndrome 正中神经和骨闻掌侧神经在前臂旋前圆肌部位受压后.导致以该神经支配肌肉运动功能障碍为主 要临床表现的症候群
+
+--- 第 14 页 ---
+GB/I 42467.5-2023
+6.21 腕管综合征 carpal tunnel syndrome 腕管内容积减少或压力增高.使正中神经在腕管内受压而引起以手指疼痛 ,麻木 ,无力为主要临床 表现的症候群 6.22 腕三角纤维软骨损伤 injury 0f triquetral fibrocartilage 腕三角纤维软骨因受直接暴力或闻接暴力作用引起损伤 ,以伤后腕部肿痛,活动肘有弹响 ,旋转受 限等为主要临床表现的疾病 6.23 梨状肌综合征 piriformis syndrome 梨状肌损伤.炎症 ,刺激或压迫坐骨神经.引起以臀及下肢疼痛.麻木为主要临床表现的症候群 6.24 弹晌髋 snapping hip 髋关节在做某些动作时出现弹响的髋部疾病 6.25 暂时性髋关节滑膜炎 transient synovitis of hip joint 发生于儿童髋关节滑膜的非特异性炎症 ,是一种短暂的 以急性髋关节疼痛.肿胀.跛行为主要表现 的疾病 6.26 膝关节半月板损伤 meniscus injury Of knee 外力致膝关节半月板的损伤,以膝关节疼痛 ,打软腿或关节交锁为主要临床表现的疾病 6.27 髌下脂肪垫损伤 infrapatellar fat-pad injury 外力致髌下脂肪垫的急性损伤或慢性劳损.以膝部酸痛 ,无才.伸直时加重为主要临床表现的疾病_ 6.28 髌骨软骨软化症 chondromalacia patellae 髌股关节软骨面的一种退行性病娈.以膝部疼痛.膝软上下楼梯或蹲下站起加重为主要临床表现 的疾病。 6.29 髌前滑囊炎 prepatellar bursitis 发生于髌前滑囊内的无菌性炎症 ,以膝前部疼痛 ,活动受限和局限性压痛为主要临床表现的疾病。 6.30 踝关节扭伤 sprain 0f ankle joint 外才致踝部扭转的急性软组织损伤 ,以踝部疼痛.肿胀及活动障碍为主要临床表现的疾病。 6.31 跟腱断裂 rupture 0f the Achilles tendon 跟腱部分或全部断裂的疾病 6.32 跟腱炎 calcaneal tendonitis 发生于跟腱及周围腱膜的无菌性炎症 ,以跟腱周围肿胀.疼痛 _踝关节背伸疼痛加重为主要临床表 现的疾病 10
+
+--- 第 15 页 ---
+GB/T 42467.5-2023
+6.33 踝管综合征 farsal tunnel syndrome 踝管内容积减少或压力增高.使胫后神经在踝管内受压而引起以内踝后疼痛不适.足底和跟部内侧 感觉异常为主要临床表现的症候群 6.34 跟痛症 heel pain 跟骨及周围软组织的无菌性炎症 ,以局部疼痛 ,压痛.行走困难为主要临床表现的一类疾病。 6.35 跖痛症 metatarsal pain 跖骨头挤压足底神经所引起的足底部疼痛为主要临床表现的疾病_ 6.36 平足症 flat foot 先天性或姿态性等原因导致足弓低平或消失.患足外翻 ,足弓塌陷 ,负重时出现足部疲乏或疼痛为 主要临床表现的疾病 = 6.37 蹰趾滑囊炎 bunion 发生于蹰趾滑囊内的无菌性炎症 ,以局部红肿 ,疼痛 ,压痛及浯动受限为主要临床表现的疾病 6.38 跖筋膜炎 plantar fascitis 发生于足底跖筋膜的无菌性炎症.以疼痛和负重时加重为主要临床表现的疾病 6.39 落枕 sliff neck 睡眠后 ,颈部出现以酸痛 ,活动不利等为主要临床表现的疾病 6.40 颈椎病 cervical spondylosis 颈椎间盘及其继发性椎间关节退行性娈所致脊髓.神经 ,血管损害而出现相应症状和体征的疾病 6.41 项背肌筋膜炎 dorsonuchal myofascitis 发生于项背部肌肉.筋膜的无菌性炎症 ,以局部疼痛.僵硬 ,活动受限为主要临床表现的疾病。 6.42 胸椎小关节紊乱症 fhoracal facet joinf disturbance 在外力的作用下.胸椎小关节发生错移 ,出现以局部疼痛 ,功能障碍为主要临床表现的疾病 6.43 急性腰扭伤 acute lumbar sprain 间接暴力引起腰部的急性软组织损伤 ,以僵硬.疼痛.活动受限为主要临床表现的疾病 = 6.44 腰肌劳损 lumbar muscle strain 腰部肌肉及其附着点的积累性损伤,引起局部慢性无菌性炎症.以腰部隐痛.反复发作.劳累后加重 为主要临床表现的疾病 6.45 579 腰椎间盘突出症 lumbar intervertebral disc prolapse 椎间盘退娈 ,纤维环破裂.髓核突出刺激或压迫神经 ,以腰腿痛为主要临床表现的疾病。 11
+
+--- 第 16 页 ---
+GB/I 42467.5-2023
+6.46 腰椎椎管狭窄症 lumbar spinal canal stenosis 腰椎椎管.神经根管及椎间孔的骨性或纤维性结构娈形或狭窄 ,而引起神经根或马尾神经受压 ,并 产生相应的临床症状的疾病 6.47 腰椎滑脱症 lumbar spondylolisthesis 腰椎相邻椎体闻发生滑移 ,导致神经根或马尾神经受压 ,出现以腰痛或下肢麻木.疼痛为主要表现 的疾病 = 6.48 笫三腰椎横突综合征 the third lumbar transverse process syndrome 笫三腰椎横突周围组织的慢性劳损.以慢性腰痛 局限性压痛为主要临床表现的症候群 = 6.49 腰背部肌筋膜炎 lumbodorsal myofascitis 腰背部纤维织炎 发生于腰背部肌肉.筋膜的无菌性炎症 ,以局部疼痛 _僵硬 ,活动受限为主要临床表现的疾病 = 6.50 骶髂关节损伤 sacroiliac joint injury 外力所致骶髂关节及其韧带损伤.以骶髂部疼痛和功能障碍为主要临床表现的疾病- 6.51 尾痛症 coccygodynia 尾骨部 骶骨下部及周围软组织的慢性疼痛性疾病 6.52 耻骨联合分离 separation Of the pubic symphysis 外力作用下.耻骨联合发生错移 ,出现以局部疼痛 ,功能障碍为主要临床表现的疾病。 6.53 臀肌筋膜炎 gluteus myofascitis 发生于臀部肌肉.筋膜的无菌性炎症 ,以局部疼痛 ,僵硬.活动受限为主要临床表现的疾病。 6.54 腱鞘囊肿 thecal CySI 发生于关节附近腱鞘的囊性肿物.以内含胶冻样黏液为特点的疾病 6.55 筋出槽 tendon Off-position 因闻接暴力或慢性积累性外力作用下引起筋的形态结构 ,功能状态和位置关系发生异常 ,以患处局 部疼痛.活动不利 ,可触及结节 ,条索样改娈为特征的疾病 6.56 骨错缝 mild malposition Of bone and joint 外力作用下.关节产生微细解剖位置改娈 ,以患处局部疼痛.活动不利为主要表现的疾病。
+7 骨病
+7.1 骨病 osteopathy 各种原因导致骨.关节及相关组织发生病娈的一类疾病_ 12
+
+--- 第 17 页 ---
+GB/T 42467.5-2023
+7.2 成骨不全 osteogenesis imperfecta 脆骨病 结缔组织紊乱即胶原形成障碍引起.以骨质脆弱.蓝巩膜.耳聋.关节松弛等为主要临床表现的先天 性遗传性疾病 _ 7.3 软骨发育不全 achondroplasia 软骨发育不全综合征 软骨内骨化缺陷而引起的先天性发育异常.以四肢短小.躯干近于正常而不成比例为主要临床表现 的疾病_ 7.4 石骨症 osteopetrosis 先天性骨发育障碍 ,以骨形态正常 ,骨密度增加 骨硬化广泛.骨质娈脆为特征的遗传性疾病 = 7.5 先夭性肌性斜颈 congenital torticollis 先天性单侧胸锁乳突肌挛缩.以头和颈的不对称畸形为特征的疾病 7.6 脊柱侧凸症 scoliosis 脊柱的某一段持久地偏离身体中线 ,脊柱向侧方凸出 ,呈弧形或"$"形的疾病 7.7 先天性胫骨假关节 congenital tibia pseudoarthrosis 发生在胫骨中下1/3交界处的节段性发育异常 ,无正常骨形成,以胫骨向前成角畸形.病理性骨折 和不连接为特征的先天性疾病 7.8 先夭性髋内翻 congenital coax vara 发育性髋内翻 幼儿时发生的颈干角进行性减小的髋关节畸形性疾病 7.9 膝内翻 genu Varun '0"形腿 两下肢自然伸直或站立时 ,两足内踝相接触 ,而两膝内缘不能并拢的膝部畸形性疾病 7.10 膝外翻 genu valgum "X"形腿 两下肢自然伸直或站立时 ,两膝内缘相触 ,而两足内踝不能靠拢的膝部畸形性疾病 = 7.11 蹰趾外翻 hallux valgus 笫一跖骨呈内翻 ,蹰趾呈外翻状的足部畸形性疾病。 7.12 先天性马蹄内翻足 congenital equinovarus 足下垂.内翻 ,内收畸形综合而成的先天性足部畸形性疾病_ 7.13 59 骨髓炎 Osteomyelitis 由细菌等病原体侵入骨组织引起的感染性疾病 _ 13
+
+--- 第 18 页 ---
+GB/I 42467.5-2023
+7.14 急性化脓性骨髓炎 aCute suppurative osteomyelitis 附骨痈 由细菌引起的骨髓腔.骨和骨膜的急性化脓性炎症性疾病 7.15 慢性骨髓炎 chronic suppurative osteomyelitis 附骨疽 由细菌引起的骨髓腔.骨和骨膜的慢性化脓性炎症性疾病 7.16 化脓性关节炎 suppurative arthritis 关节内的化脓性感染 ,以关节的红.肿 ,热.痛 ,功能障碍为主要临床表现的疾病 7.17 骨关节结核 Osteoarticular tuberculosis 骨痨 结核杆菌侵人骨和 /或关节而引起的慢性感染性疾病 7.18 脊柱结核 spinal tuberculosis 脊柱痨 结核杆菌侵入脊柱而引起的慢性感染性疾病 7.19 骨性关节炎 osteoarthritis 关节软骨进行性退娈.骨质增生 ,以关节疼痛 _肿胀.局部压痛.活动受限为主要临床表现的疾病 7.20 膝骨性关节炎 osteoarthritis Of the knee 发生于膝关节的骨性关节炎 7.21 类风湿性关节炎 rheumatoid arthritis 结缔组织广泛性非感染性炎症病娈.以肢体关节对称性疼痛.畸形为主要临床表现的慢性全身性自 身免疫性疾病 7.22 强直性脊柱炎 ankylosing spondylitis 发生于脊柱.中轴骨骼和四肢大关节 ,并以椎间盘纤维环及其附近结缔组织纤维化和骨化.关节强 直为病娈特点的慢性自身免疫性疾病 7.23 痛风性关节炎 gouty arthrilis 嘌呤代谢紊乱致使尿酸盐沉积在关节及其周围组织而引起的关节无菌性炎症 ,以局部红.肿 ,热, 痛 ,功能障碍为主要临床表现的疾病 _ 7.24 创伤性关节炎 traumatic arthritis 创伤造成关节面不平整或承重失衡 ,关节软骨发生退行性改娈,以关节疼痛 ,功能障碍为主要临床 表现的慢性炎症性疾病 = 7.25 创伤性滑膜炎 traumatic synovitis 关节损伤后出现的滑膜非感染性炎症反应性疾病 = 14
+
+--- 第 19 页 ---
+GB/T 42467.5-2023
+7.26 骨筋膜室综合征 osteofascial compartment syndrome 骨筋膜室内压力增加.循环受阻.造成室内肌肉和神经急性缺血 ,缺氧而产生的一系列症候群 7.27 缺血性肌挛缩 ischemic contracture 因骨-筋膜室综合征引起的肌肉娈性.坏死 ,形成瘢痕.挛缩而影响其功能的疾病 7.28 股骨头坏死 femoral head osteonecrosis 股骨头缺血性坏死 股骨头血循环障碍 ,局部骨小粱断裂或股骨头囊娈.塌陷.以患侧髋关节疼痛 ,活动受限为主要临床 表现的疾病 _ 7.29 代谢性骨病 metabolic bone diseases 骨矿物质或骨基础代谢紊乱,而致骨组织生物化学和形态学娈化 ,引起 一 系列临床表现的疾病 总称c 7.30 佝偻病 rachilis 婴幼儿维生素 D 及其活性代谢物缺乏而引起的钙 ,磷代谢紊乱 ,以骨质娈软.骨骺发育障碍.畸形 为主要表现的疾病_ 7.31 骨质疏松症 osteoporosis 骨痿 以骨量减少.骨的微观结构退化为特征的 ,致使骨的脆性增加以及易于发生骨折的一种全身性骨骼 疾病 529 7.32 骨肿瘤 tumours Of bone 发生在骨内或起源于骨组织肿瘤的疾病统称 7.33 软骨瘤 Chondroma 以透明软骨为主要病理娈化的良性骨肿瘤 7.34 骨软骨瘤 osteochondroma 骨疣 发生于长管状骨干骺端.带有软骨帽盖的外生性软骨源性良性骨胂瘤 7.35 骨巨细胞瘤 giant cell tumor Of bone 起源于骨髓结缔组织闻充质细胞.以基质细胞和巨细胞为主要结构的潸在恶性骨肿瘤 7.36 骨肉瘤 Osteosarcoma 成骨肉瘤 起源于成骨组织.由肿瘤性成骨细胞.骨样组织所组成的恶性骨肿瘤 7.37 软骨肉瘤 Chondrosarcoma 起源于软骨细胞的恶性骨肿瘤 15
+
+--- 第 20 页 ---
+GB/I 42467.5-2023
+7.38 骨纤维肉瘤 bone [ibrosarcoma 起源于髓腔或骨膜纤维组织的恶性骨肿瘤 7.39 骨髓瘤 myeloma 骨髓瘤病 起源于骨髓组织.以异常浆细胞为主的恶性骨肿瘤 7.40 转移性骨肿瘤 metastatic tumours Of bone 原发于骨外器官或组织的恶性肿瘤 ,经血行或淋巴转移至骨骼并继续生长 ,形成的骨肿瘤。 7.41 骨瘤 bone tumor 骨的膜内成骨过程发生异常 ,引起骨组织过度增殖丽形成的良性骨肿瘤_ 7.42 骨样骨瘤 osteoid osteoma 骨的孤立的小圆形或卵圆形病娈,以持续性疼痛为主要表现的良性骨肿瘤 _ 7.43 骨囊肿 bone Cyst 发生于骨内的囊肿样的局限性瘤样病损的疾病- 7.44 骨纤维异样增殖症 osteofibrous dysplasia 骨纤维结构不良 骨骼发育障碍 ,骨组织逐渐被增生的纤维组织所替代的疾病
+
+--- 第 21 页 ---
+GB/T 42467.5-2023
+参 考 文 献
+[1] GB/T 10112一2019 术语工作 原则与方法 [2] GB/T 20001.1一2001 标|编写规则 第1部分:术语 [3] 王和鸣.中医骨伤科学基础[M].北京:中国申医药出版社 ,2010. [4] 张安桢.中医骨伤学[M].上海:上海科学技术出版社,2009. [5] 詹红生 ,冷向阴.中医骨伤科学[M]. 北京:人民卫生出版社.2015. [6] 丁继华.中医骨伤科基础[M].北京:人民卫生出版社 ,2006. [7] 方家选 ,金晓东.中医伤科学[M].北京:人民卫生出版社 ,2010. [8] 石印玉.中西医结合骨伤科学[M].北京:中国中医药出版社 ,2007. [9] 黄桂成.中医筋伤学[M].北京:中国中医药出版社.2016. [10] 涂国卿.中医筋伤内伤学[M].北京:人民卫生出版社 ,2005. [11] 张俐.中医骨病学[M].北京:人民卫生出版社,2012. [12] 徐展望 ,何伟.中医骨病学[M].北京:中国中医药出版社 ,2018. [13] 黄桂成.壬庆普.中医正骨学[M].北京:人民卫生出版社,2012. [14] 昌明.推拿学[M].北京:中国医药科技出版社,2016. [15] 昊在德.外科学[M].北京:人民卫生出版社 ,2013. [16] 郭应禄 ,祝学光.外科学[M].北京:北京大学医学出版社 ,2003. [17] 侯德才.骨科手术学[M].北京:中国中医药出版社,2016. [18] 尚天裕.中国接骨学[M].天津:天津科学技术出版社 ,1995. [19] 丁继华.伤科集成[M].北京:人民卫生出版社 ,1999. [20] 蒋位庄.骨伤科手册[M].北京:中医古籍出版社 ,2001. [21] 邓晋丰 ,钟广玲.骨伤专科中医临床诊治:第二版[M].北京:人民卫生出版社 ,2000. [22] 王键.中医基础理论[M].北京:中国中医药出版社,2016. [23] 谢宁 ,张国霞.中医学基础[M].北京:中国中医药出版社 ,2016. [24] 冯志伟.现代术语学引论[M].北京:商务印书馆.2011. [25] 邱贵兴.骨科学[M].北京:人民卫生出版社 ,2006. [26] 孙材江 ,彭力平.实用骨内科学[M].北京:人民军医出版社 ,2008. [27] 北京协和医院.骨科诊疗常规:笫二版[M].北京:人民卫生出版社,2014. [28] 韦以宗.中国骨伤科学辞典[M].北京:中国中医药出版社 ,2001. [29] 李振吉.中医药常用名词术语辞典[M].北京:中国中医药出版社 ,2001. [30] 夏征农.大辞海:医药科学卷 [M].上海:上海辞书出版社 ,2003. [31] 李经纬 ,区永欣 ,等.中医大辞典:笫二版[M].北京:人民卫生出版社 ,2005. [32] 李经纬 ,余瀛鳌.等.中医名词术语精华辞典[M].天津:天津科学技术出版社,1996. [33] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词[M].北京:科学出 版社 ,2005. [34] 帅学忠编译.常用中医名词术语[杠].湖南:湖南科学技术出版社.2006. [35] 吕龙 ,徐永胜.骨科英汊词汇[M].北京:清华大学出版社 ,2007. [36] 谢启文.于洪昭.实用医学词典[M].北京:人民卫生出版社 ,2008. [37] 林昭庚.中西医病名对照大辞典[V].北京:人民卫生出版社 ,2002. [38] 世界中医药学会联合会.中医基本名词术语中英对照国际标准[M].北京:人民卫生出版 社 ,2008. 17
+
+--- 第 22 页 ---
+GB/T 42467.5-2023
+[39] 李照国.中医基本名词术语英译国际标准化研究:理论研究.实践总结 ,方法探索[M].上海: 上海科学技术出版社.2008. [40] 郭霞.英汉汊英骨科词汇[M].北京:人民卫生出版社 ,2003. [41] 张英泽.英目汊骨科常用词汇[M].北京:中国社会出版社,1992. [42] 蒋协远 ,壬大伟.骨科临床疗效评价标准[M].北京:人民卫生出版社 ,2005. [43] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词:外科学 皮肤科学 肛肠科学 眼科学 耳鼻喉科学 骨伤科学[M].北京:科学出版社 ,2014. [44] World Health Organization Western Pacific Region. WHO International Standard Termi- nologies 0n Traditional Medicine in the Western Pacific Region [ M]. Manila: World Health Organization , 2007.
+
+--- 第 23 页 ---
+GB/I 42467.5-2023
+索 引
+汉语拼音索引
+凹陷性骨折
+发育性髋内翻 腓骨千骨折 g 粉碎性骨折 附骨疽 附骨痈
+半脱位 闭合性骨折 髌骨骨折 髌骨软骨软化症 髌骨脱位 髌前滑囊炎 髌下脂肪垫损伤 病理性骨折 病理性脱位 不完全骨折 不稳定骨折
+4.50 6.28 5.21 6.29 6.27 4.4
+盖氏骨折 冈上肌腱炎 冈上肌腱综合征 跟骨骨折 跟腱断裂 跟腱炎 跟痛症 肱二头肌长头肌腱断裂 肱二头肌长头肌腱滑脱 肱二头肌长头肌腱脱位 肱二头肌长头肌腱炎 肱骨千骨折 肱骨髁间骨折 肱骨髁上骨折 肱骨内上髁骨折 肱骨内上髁炎 肱骨外科颈骨折 肱骨外髁骨折 肱骨外上髁炎 佝偻病 股骨千骨折 股骨颈骨折 股骨髁间骨折 股骨髁上骨折 股骨头坏死 股骨头缺血性坏死 股骨转子间骨折 骨病 骨不连
+6.34 6.12 6.13 6.13
+陈旧骨折 陈旧性脱位 成骨不全 成骨肉瘤 迟发性尺神经炎 尺骨干骨折 尺骨上1/3骨折合并桡骨头脱位 尺骨鹰嘴骨折 尺骨鹰嘴滑囊炎 尺桡骨干双骨折 耻骨联合分离 创伤性关节炎 创伤性滑膜炎 脆骨病
+5.4 7.2 7.36
+4.29 4.31 4.30
+6.16 4.38 6.52 7.24 7.25 7.2
+6.14 7.30 4.47
+7.28 7.28 4.46
+代谢性骨病 骶骨骨折 骶髂关节损伤 笫三腰椎横突综合征
+7.29 4.68 6.50 6.48
+
+--- 第 24 页 ---
+GB/I' 42467.5-2023
+骨错缝 骨关节结核 骨骺分离 骨骺损伤 骨化性肌炎 骨筋膜室综合征 骨巨细胞瘤 骨痨 骨瘤 骨囊肿 骨盆骨折 骨肉瘤 骨软骨瘤 骨髓瘤 骨髓瘤病 骨髓炎 骨瘘 骨纤维结构不良 骨纤维肉瘤 骨纤维异样增殖症 g 骨性关节炎 骨样骨瘤 骨疣 骨折 骨折不愈合 骨折畸形愈合 骨折延迟愈合 骨质疏松症 骨肿瘤
+脊柱痨 肩峰下滑囊炎 肩关节脱位 肩关节周围炎 肩胛骨骨折 肩锁关节脱位 肩袖断裂 肩袖损伤 腱鞘囊肿 腱鞘炎 筋出槽 筋断 筋伤 颈椎病 颈椎骨折 颈椎脱位 胫腓骨干双骨折 胫腓骨双骨折 胫骨千骨折 胫骨髁骨折 距骨骨折 距骨脱位
+7.26 7.35 7.17
+7.39 7.39 7.13 7.31 7.44
+7.38 7.44 7.19 7.42 7.34
+4.25 4.24 4.23 7.31
+开放性骨折 髋关节脱位
+落枕 肋骨骨折 类风湿性关节炎 梨状肌综合征 裂缝骨折 螺旋形骨折
+横形骨折 化脓性关节炎 踝关节扭伤 踝管综合征 寰枢关节脱位
+4.11 7.16 6.30 6.33 5.10
+慢性骨髓炎 孟氏骨折 c趾滑囊炎 蹰趾外翻
+机枢错努 急性化脓性骨髓炎 急性腰扭伤 脊柱侧凸症 脊柱结核 20
+内踝骨折
+
+--- 第 25 页 ---
+GB/I 42467.5-2023
+颞颌关节脱位
+尾痛症 稳定骨折
+疲劳骨折 平足症
+膝骨性关节炎 膝关节半月板损伤 膝关节脱位 膝内翻 膝外翻 习惯性脱位 狭窄性腱鞘炎 先夭性肌性斜颈 先天性胫骨假关节 先夭性髋关节脱位 先天性髋内翻 先夭性马蹄内翻足 项背肌筋膜炎 斜形骨折 新鲜骨折 新鲜脱位 胸骨骨折 胸锁关节脱位 胸腰椎椎体骨折 胸椎小关节紊乱症 旋后肌综合征 旋前圆肌综合征
+嵌插骨折 强直性脊柱炎 青枝骨折 缺血性肌挛缩
+桡骨干骨折 桡骨头半脱位 桡骨头骨折 桡骨远端骨折 桡骨中下1/3骨折合并下尺桡关节脱位 软骨发育不全 软骨发育不全综合征 软骨瘤 软骨肉瘤
+5.19 7.8 7.12 6.41
+4.67 4.62 6.19
+三踝骨折 石骨症 双踝骨折 锁骨骨折
+4.58 7.4 4.57 4.26
+压缩性骨折 腰背部肌筋膜炎 腰背部纤维织炎 腰肌劳损 腰椎滑脱症 腰椎间盘突出症 腰椎椎管狭窄症 应力骨折 月骨脱位
+4.16 6.49 6.49
+弹响髋 痛风性关节炎 臀肌筋膜炎 脱位
+6.24 7.23 6.53 5.1
+外踝骨折 外伤性脱位 完全骨折 腕管综合征 腕三角纤维软骨损伤 腕舟骨骨折 尾骨骨折
+4.10 6.21 6.22
+暂时性髋关节滑膜炎 掌骨骨折 掌指关节脱位 跖骨骨折
+6.25 4.43 5.16 4.62
+
+--- 第 26 页 ---
+GB/I' 42467.5-2023
+跖筋膜炎 跖痛症 跖趾关节脱位 指骨骨折 指间关节脱位 趾骨骨折 趾间关节脱位 中医骨伤科学
+肘关节脱位 肘管综合征 转移性骨肿瘤 足舟骨骨折
+'0"形腿 X'形腿
+汊语笔画索引
+发育性髋内翻
+三画
+六画
+三踝骨折 习惯性脱位
+机枢错努 压缩性骨折 成骨不全 成骨肉瘤 先天性马蹄内翻足 先夭性肌性斜颈 先天性胫骨假关节 先夭性髋内翻 先夭性髋关节脱位 创伤性关节炎 创伤性滑膜炎 肋骨骨折 闭合性骨折
+四画
+开放性骨折 不完全骨折 不稳定骨折 中医骨伤科学 内踝骨折 冈上肌腱炎 冈上肌腱综合征 化脓性关节炎 月骨脱位 尺骨干骨折 尺骨上1/3 骨折合并桡骨头脱位 尺骨鹰嘴骨折 尺骨鹰嘴滑囊炎 尺桡骨干双骨折 双踝骨折
+七画
+足舟骨骨折 佝偻病 肘关节脱位 肘管综合征 应力骨折 完全骨折 尾骨骨折 尾痛症 迟发性尺神经炎 陈旧性脱位 陈旧骨折 附骨疽
+五画
+石骨症 平足症 凹陷性骨折 代谢性骨病 外伤性脱位 外踝骨折 半脱位 22
+
+--- 第 27 页 ---
+GB/I' 42467.5-2023
+附骨痈
+骨化性肌炎 骨肉瘤 骨关节结核 骨纤维肉瘤 骨纤维异样增殖症 骨纤维结构不良 骨折 骨折不愈合 骨折延迟愈合 骨折畸形愈合 骨软骨瘤 骨质疏松症 骨肿瘤 骨性关节炎 骨盆骨折 骨疣 骨样骨瘤 骨病 骨筋膜室综合征 骨痨 骨错缝 骨痿 骨骺分离 骨骺损伤 骨瘤 骨髓炎 骨髓瘤 骨髓瘤病 骨囊肿 胫骨干骨折 胫骨髁骨折 胫腓骨干双骨折 胫腓骨双骨折 狭窄性腱鞘炎 急性化脓性骨髓炎 急性腰扭伤 类风湿性关节炎
+八画
+青枝骨折 转移性骨肿瘤 软骨发育不全 软骨发育不全综合征 软骨肉瘤 软骨瘤 肱二头肌长头肌腱炎 肱二头肌长头肌腱脱位 肱二头肌长头肌腱断裂 肱二头肌长头肌腱滑脱 肱骨干骨折 肱骨内上髁炎 肱骨内上髁骨折 肱骨外上髁炎 肱骨外科颈骨折 肱骨外髁骨折 肱骨髁上骨折 肱骨髁间骨折 股骨干骨折 股骨头坏死 股骨头缺血性坏死 股骨转子间骨折 股骨颈骨折 股骨髁上骨折 股骨髁间骨折 肩关节周围炎 肩关节脱位 肩胛骨骨折 肩峰下滑囊炎 肩袖损伤 肩袖断裂 肩锁关节脱位 孟氏骨折
+7.3 7.3 7.37
+4.25 4.23 4.24
+6.13 6.12 6.13
+7.34 7.31 7.32
+4.29 6.15 4.33 6.14
+7.19 4.70 7.34 7.42 7.1
+6.56 7.31 4.19 4.18
+7.28 7.28 4.46
+7.41 7.13 7.39 7.39
+九画
+十画
+项背肌筋膜炎 指间关节脱位 指骨骨折 骨不连 骨巨细胞瘤
+耻骨联合分离 桡骨干骨折 桡骨中下1/3骨折合并下尺桡关节脱位 桡骨头半脱位
+6.52 4.36 4.40
+
+--- 第 28 页 ---
+GB/I 42467.5-2023
+桡骨头骨折 桡骨远端骨折 缺血性肌挛缩 脆骨病 胸骨骨折 胸椎小关节紊乱症 胸锁关节脱位 胸腰椎椎体骨折 病理性骨折 病理性脱位 疲劳骨折 脊柱侧凸症 脊柱结核 脊柱痨 粉碎性骨折
+跖筋膜炎 跖痛症 蹰趾外翻 蹰趾滑囊炎 嵌插骨折 锁骨骨折 筋出槽 筋伤 筋断 - 腓骨干骨折 腕三角纤维软骨损伤 腕舟骨骨折 腕管综合征 腱鞘炎 腱鞘囊肿 痛风性关节炎 强直性脊柱炎
+十一画
+距骨骨折 距骨脱位 趾间关节脱位 趾骨骨折 梨状肌综合征 第三腰椎横突综合征 斜形骨折 脱位 旋后肌综合征 旋前圆肌综合征 盖氐骨折 弹响髋 颈椎骨折 颈椎病 颈椎脱位
+十三画
+跟骨骨折 跟腱炎 跟腱断裂 跟痛症 腰肌劳损 腰背部肌筋膜炎 腰背部纤维织炎 腰椎间盘突出症 腰椎椎管狭窄症 腰椎滑脱症 新鲜骨折 新鲜脱位
+十四画
+十二画
+骶骨骨折 骶髂关节损伤 稳定骨折 慢性骨髓炎
+落枕 裂缝骨折 暂时性髋关节滑膜炎 掌指关节脱位 掌骨骨折 跖骨骨折 跖趾关节脱位 24
+十五画
+横形骨折 踝关节扭伤
+
+--- 第 29 页 ---
+GB/I 42467.5-2023
+踝管综合征 膝内翻 膝外翻 膝关节半月板损伤 膝关节脱位 膝骨性关节炎
+臀肌筋膜炎
+十九画
+6.26 5.20 7.20
+髋关节脱位 髌下脂肪垫损伤 髌骨软骨软化症 髌骨骨折 髌骨脱位 髌前滑囊炎
+5.18 6.27 6.28
+4.50 5.21 6.29
+十六画
+颞颌关节脱位 寰枢关节脱位
+'0'形腿 'X"形腿
+十七画
+螺旋形骨折
+英文对应词索引
+achondroplasia aCromioclavicular dislocation acute lumbar sprain acute suppurative osteomyelitis ankylosing spondylitis allanloaxial Cislocalion
+6.43 7.14 7.22 5.10
+bimalleolar [raclure
+bone CySt bone fibrosarcoma
+bursilis O[ olecranon
+Calcaneal tendonilis
+CalcaneOus [raclure
+carpal tunnel syndrome cervical dislocation
+cervical [racture
+cervical spondylosis Chondroma chondromalacia patellae Chondrosarcoma
+
+--- 第 30 页 ---
+GB/I' 42467.5-2023
+chronic suppurative osteomyelitis Clavicle fraclure
+Closed [racture
+coccygodynia cOCCYX fraclure comminuled fraclure
+6.51 4.69 4.14
+complete fraclure compression [racture congenital coax vara congenital cquinovarus congenital hip dislocation congenital tibia pseudoarthrosis congenital torticollis cubital tunnel syndrome
+7.8 7.12 5.19
+delayed union O[ [racture depressed fracture dislocation dislocation 0[ Iong head tendon 0[ brachial biceps distal [raclure Of radius dorsonuchal myofascitis
+elbow dislocalion epiphyseal injury epiphyseal separation
+femoral head Osteonccrosis
+7.28 4.46 4.45
+femoral iterlrochanteric fracture
+femoral neck fraclure femoral shaft fraclure [emoral supracondylar [racture [iula shaft fraclure
+[issured [raclure
+fracture O[ external malleolus fraclure O[ Iower encl O[ radlius complicated with distal radioulnar dislocation fraclure O[ medial malleolus [racture O[ upper end Of ulna complicated with dislocation 0[ radial head fresh cislocalion 26
+4.40 4.55 4.39 5.3
+
+--- 第 31 页 ---
+GB/I' 42467.5-2023
+fresh fracture
+genu valgum
+7.10 7.9 7.35 6.53 7.23 4.9
+gCnu Varum giant cell tumor 0[ bone gluteus myofascitis gouty arthritis greenstick fracture
+hallux valgls heel pain hip dislocalion humeral external epicondylilis humeral intercondylar fracture humeral internal epicondylitis humeral lateral condyle fracture humeral medial epicondyle [racture humeral shaft fracture humeral supracondylar [racture humeral surgical Ieck fraclure
+ipacted fraclure incomplete [racture infrapatellar fat-pad injury injury O[ tendons injury 0[ triquetral [ibrocartilage intercondylar fracture 0[ [emur interphalangeal dislocation interphalangeal dislocation O[ foot ischemic contracture
+knec dislocation
+lumbar intervertebral disc prolapse lumbar muscle strain
+lumbar spinal canal stenosis lumbar spondylolisthesis lumbodorsal myofascitis
+
+--- 第 32 页 ---
+GB/I' 42467.5-2023
+lunate dislocation
+malunion O[ fracture
+4.24 6.26 7.29 4.43
+meniscus injury O[ knee melabolic bone diseases
+melacarpal fraclure
+metacarpophalangeal dislocation Detaslalic tuIOUIS O[ bone
+Ielala1sa1 pain melatarsophalangeal dislocation Ielalarsus fraclure mild malposition o[ bone and joint myeloma
+5.23 4.62 6.56
+navicular [raclure
+nonunion O[ fraclure
+oblique fracture Old dislocation
+Old fraclure Open fracture orthopaedics and traumatology 0[ traditional Chinese medicine Ossificans myositis Osteoarthrilis
+Osteoarthritis 0[ the KneC
+Osteoarticular tuberculosis
+Osteochondroma osteofascial compartment syndrome osteofibrous dysplasia osteogenesis imperfecta Osteoid Osteoma Osteomyelitis Osteopathy Osleopelrosis osteoporosis OStCOSaICOma
+7.2 7.42 7.13
+patella dislocation patella fracture 28
+
+--- 第 33 页 ---
+GB/I 42467.5-2023
+pathological dislocation pathological [racture pelvic fracture periarthritis 0[ shoulder phalanx [racture 0[ hand phalanx [racture 0[ toe piriformis syndrome plantar [ascitis prepatellar bursitis pronator syndrome
+4.63 6.23 6.38
+radial head subluxalion
+radial shafl fraclure radius head fraclure
+recurrent dislocation rheumatoid arthrilis
+ri [raclure
+ruplure O[ Iong head o[ brachial biceps ruplure O[ the Achilles tendon
+sacroiliac joint injury Sacrum fraclure scaphoid fracture scapula fracture g scOliosis separation 0[ the pubic symphysis shoulder dislocalion
+6.50 4.68 4.42
+shoulder rolalor Cuff injury shoulder rolator Cuff rupture snapping hip Spinal fuberculosis spiral fraclure sprain O[ ankle joint slable [raclure
+slernal fracture
+sternoclavicular dislocation stiff neck
+stress [raclure
+Subacromial bursilis
+subdislocation
+
+--- 第 34 页 ---
+GB/I' 42467.5-2023
+supinator syndrome suppurative arthritis
+falus dislocalion
+5.22 4.59 6.33 5.8
+falus raclure
+tarsal tunnel syndrome temporomandibular dislocation tendon O[[-position tendon ruptured tendonitis Of supraspinatus muscle tenosynovitis tenosynovitis stenosans tenovaginitis O[ Iong head o[ brachial biceps the third Iumbar transverse process syndrome thecal CVSt thoracal facet joint disturbance thoracolumhar fracture tibia condyle fraclure fibia shaft fraclure tibiofibular shaft [ractures transient synovitis O[ hip joint fralsverse fracture traumalic arthrilis traumatic dislocalion l1aumalic synovitis trimalleolar [raclure fuMOUIS O[ bone
+6.54 6.42 4.67
+7.24 5.6 7.25 4.58 7.32
+ulna Olecranon fracture
+ulna shaft fracture
+ulnoradial shaff fractures unstable [racture

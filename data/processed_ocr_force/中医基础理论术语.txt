@@ -1,0 +1,1499 @@
+--- 第 1 页 ---
+ICS' 01.040.11 C 05
+冒 中华人民共和囤囤家标 依 GB/'' 20348--2006
+中医基础理论术语
+Basic theory nomenclature 0f traditional Chinese medicine
+2006-05-25发布
+2006-10-01实施
+巾笛裂职寨:蹩黧缕赞1 发 布
+
+--- 第 2 页 ---
+GB/I 20348-2006
+目 ^次
+前言 引言 | 范围 2 规范性引用文件 3 总论 4 阴阴类 5 五行类 6 脏象类 气血津液精类 8 经络类: 9 体质类: 10 病因类 11 病机类 12 养生预防类 13 洽则类 14 五运六气类 参考文献 汉语拼音索引 汊字笔画顺序索引 - 英文对应词索引.
+
+--- 第 3 页 ---
+GB/T 20348-2006
+前^言
+本标雀由国家中医药管理局提出并归日= 本标准起草单位:辽宁中医药大学= 本标准主要起草人:李德新_郑洪新 王彩霞.易杰_崔家鹏 张庆荣 吕爱平王佾庆 修宗昌 金红姝 ,谢竹藩.方廷锤 ,壬奎 宣文。
+
+--- 第 4 页 ---
+GB/I 20348-2006
+引^言
+中医药学是我国人民在长期的劳动.实践和与疾病斗争的经验积累中逐步形成的独特而系统的科 学理论和诊疗方法 ,凝聚着中华民族的眢慧 ,是中华民族的优秀传统文化 ,是我国卫生事业的特色和优 势。科学技术现代化是当今世界的一个基本特征。要树立科学的发展观 ,坚持中医药学的继承创新 ,努 力推进中医药现代化 ,加强中医药标准化.规范化研究 ,以标准化促进现代化 中医学的理论体系是以中国古代哲学阴阴五行学说为哲学基础 ,以整体观念为指导思想 ,以脏腑经 络的生理和病理为核心 ,以辨证论治为诊疗特点的医学理论体系。 中医学理论是由中医学的概念,原理和逻辑结论等要素构成的 ,经过实践检验的 ,系统化了的科学 知识体系。中医学的基本概念是构建中医学理论的最基本的知识要素。中医学的概念是通过中医学的 科学术语而概括 ,表达和传递的 _ 中医学的科学术语也是与时俱进而不断发展和娈化的 ,反映出鲜明的 时代特征。 中医学科学术语的标雄化是中医学学术建设的基础性工作。为了继承和发扬申医学术 ,为人类健 康服务 ,满足申医教学 ,科学研究.医疗.管理及对外交流的需要 ,应遵循申医学理论体系 ,建立科学 ,统 一的中医基础理论术语标准。
+
+--- 第 5 页 ---
+GB/r 20348-2006
+中医基础理论术语
+1 范围
+本标准界定了中医基础理论中阴阳 ,五行 脏象.气血精津液 经络 体质 病因病机 ,养生 预防_ 治则 ,五运六气等的术语。 本标准适用于中医教学.医疗.科学研究.管理.出版及国内学术交流。
+2 规范性引用文件
+下列文件中的条款通过本标准的引用而成为本标准的条款。凡注日期的引用文件,其随后所有修 改单(不包括勘误的内容)或修订版均不适用于本标|。然而.鼓励根据本标准达成协议的各方研究是 否可使用这些文件的最新版本。凡不注日期的引用文件 ,其最新版本适用于本标准。 GB/I 16751一1997(所有部分) 中医临床诊疗术语 GB/I 15657一1995(所有部分) 中医病证分类与代码 'ZY /T 001-1994(所有部分) 中医病证诊断疗效标准
+总论 general
+中医学 traditional Chinese medicine (TCM) 以中医药理论为指导.研究人的生命.健康及疾病的预防.诊断.治疗.康复的医学科学。 3。1.1 中医基础理论 fundamental theory of traditional Chinese medicine 中医学的基本概念.基本知识 ,基本原理和基本规律的科学知识体系。 3。1.1.1 整体观念 concept of holism 中医学认识人体自身以及人与环境之间联系性和统一性的学术思想 3。1。1.2 天人相应 correspondence between human and environment 天人相参 人与自然密切关联的学术思想 3。1.1.3 辨证论治 treatment upon syndrome differentiation 中医学诊治疾病的基本理论与思维方法 根据中医理论分析四诊获得的临床资料.明确病娈的本 质 ,拟定治则治法 3。1.1.4 证候 Clinical manifestalion 证的外候。疾病过程中机体综合反应出的症状与体征 3。1.1.5 理法方药 theory , principle , prescription and medicinal 诊治疾病过程的基本步骤。根据中医学理论 ,明确病因病机 ,确定治则洽法 ,进行组方遣药 =
+
+--- 第 6 页 ---
+GB/I 20348-2006
+阴阳类 yin and yang
+4.1 阴阳学说 yin-yang theory 中国古代哲学理论范畴。阴阴的对立统一是天地万物运动娈化的根本规律= 中医学以阴阴的对 立_互根.消长和转化规律 ,认识和说明生命.健康和疾病 < 4.2 阴阳 yin and yang 事物或事物之闻相互对立的两种基本属性。 4.2.1 阴 yin Cc 与阴对称。具有内里的 ,向下的 ,暗晦的.抑制的 ,重浊的.形质的等属性的事物及其运动属于阴 4.2.2 阳 Yang 与阴对称。具有外表的.向上的 ,明亮的 ,亢盛的.轻清的 ,功能的等属性的事物及其运动属于阴 4.2.3 阴气 yin qi 与阴气对称。气之属于阴者 ,具有凝聚.滋润.抑制等作用 4.2.4 阳气 yang qi 与阴气对称。气之属于阴者.具有温煦.推动 ,兴奋等作用 _ 4.2.5 阳化气 yang forming qi 阴主化气的功能.与""阴成形"'相对_ 阴主动而散 ,散则无形而化气。 4.2.6 阴成形 yin forming substance 阴主成形的功能 ,与"阴化气"相对 阴主静而凝.聚则有形而成形 4.3 阴阳交感 interaction Of yin and yang 阴阴相错 阴阴之闻的对立 互根.消长.转化的相互作用 4.3.1 阴阳对立 opposition between yin and yang 阴阴之间相互排斥 ,相互制约 4.3.2 阴阳互根 interdependence Of yin and yang 阴阴之闻相互依存 ,相互为用 4.3.3 阴阳消长 waxing-waning befween yin and yang 阴阻之间互为增减盛衰的运动 4.3.4 阴阳转化 inter - transformation Of yin and yang 阴阴之闻在:'极"或"重"的条件下.向相反方面娈化
+
+--- 第 7 页 ---
+GB/r 20348-2006
+4.3.4.1 重阴必阳 extreme yin transforming into yang 阴极反阴 阴重复积累至极必转化为阴 4.3.4.2 重阳必阴 extreme yang transforming into yin 阴极反阴 阴重复积累至极必转化为阴 4.4 阴平阳秘 sound yin and firm yang 阴气平和 ,阴气固秘.相互为用 ,协调平衡 4.5 阴阳平衡 equilibrium between yin and yang 阴阴匀平 阴阳之间和谐.均衡.相对稳定 4.6 阴阳自和 natural harmony Of yin-yang 人体正气自身调节使阴阳恢复平衡 4.7 阴阳离决 separation between yin and yang 阴阴之间不相维系而分离决裂 4.7.1 弧阳不生 solitary yang failing t0 rise 无阴则阴无以生 4.7.2 独阴不长 solitary yin failing to increase 无阴则阴无以长 4.8 阴中之阴 yin within yin 阴阴之中复有阴阴。阴中再分阴阴之属于阴者 4.9 阴中之阳 yang within yin 阴阴申复有阴阴.阴中再分阴阴之属于阴者 4.10 阳中之阴 yin within yang 阴阴申复有阴阴.阴中再分阴阴之属于阴者 4.11 阳中之阳 yang within yang 阴阴中复有阴阴 ,阴中再分阴阳之属于阴者 4.12 阳生阴长 growth Of yang and generafion Of yin 阴阴相互为用.阴气生化正常 ,阴气才能不断滋长。
+
+--- 第 8 页 ---
+GB/I 20348-2006
+4.13 阳杀阴藏 decline 0f yang and safekeeping 0f yin 阴气肃杀收束.阴气封蛰闭藏 4.14 生之本 origin Of life 阴阴 阴阴为生命的源泉与根本规律。
+5 五行类 five elements
+5。1 五行学说 five-element theory 中国古代哲学理论范畴。木 ,火 ,土.金 ,水的生克制化是宁宙间各种事物普遍联系 ,协调平衡的基 本规律。中医学用以说明人体自身及其与外界环境的统一性 ,以系统的观点阐明生命.健康和疾病 5.2 五行 five elements 木.火.土.金 ,水五种基本物质及其运动娈化 5.3 五时 five periods 0f year 春.夏.长夏.秋.冬五季 5.4 五气 five qi 风,暑 ,湿 ,燥 ,寒五种气候。 <运气>木 火土.金.水五运之气。 5.5 五化 five changes 生.长.化收.藏五个生化阶段。 5.6 五色 five colors 青 赤 黄.卣 黑五种颜色 5.7 五味 five flavors 酸 苦 甘.辛.咸五种滋味。 5.8 五音 five notes 角 _征 _宫 商_羽五个音阶 5.9 五声 five sounds 呼.笑 歌.哭 呻五种声音 5.10 五官 five sense organs 目舌 口(唇) ,鼻 ,耳五个器官。 5。11 五方(宫) five directions 东 南 中西 北五个方位。
+
+--- 第 9 页 ---
+GB/r 20348-2006
+5.12 五行相生 generation among five elements 木.火 ,土.金.水之间的递相资生.助长和促进 其规律是木生火 ,火生土 ,土生金 ,金生水.水生木。 任何一行都具有生我(母) ,我生(子)两方面的关系 = 5.12.1 母气 mother elemenf qi 五行相生中的生我之气。 5.12.2 子气 child element qi 五行相生中的我生之气。 5。12.3 木生火 wood generating fire 在五行相生中.木资生 _助长火的作用。用以说明肝对心的资助作用_ 5.12.4 火生土 fire generating earth 在五行相生中 ,火资生.助长土的作用 用以说明心对脾的资助作用 5.12.5 土生金 earth generating metal 在五行相生中 ,土资生_助长金的作用。 用以说明脾对肺的资助作用 5.12.6 金生水 metal generating water G 在五行相生中.金资生 _助长水的作用 用以说明肺对肾的资助作用 5.12.7 水生木 wafer generating wood 在五行相生中.水资生.助长木的作用。用以说明肾对肝的资助作用 5.13 五行相克 restriction among five elements 木 火.土.金 ,水之闻的递相制胜 其规律是木克士.土克水.水克火.火克金.金克木。任何一行都 有我克(所胜) ,克我(所不胜)两方面的关系。 5。13.1 所胜 restricted object 五行相克中之我所克制的一方= 5.13.2 所不胜 ull-restricted object 五行相克中之克制于我的一方。 5.13.3 木克土 wood restricting earth 在五行相克中.木制约土的作用_ 用以说明肝对脾的制约作用_ 5。13.4 土克水 earth restricting water 在五行相克中 ,土制约水的作用 用以说明脾对肾的制约作用 5。13.5 水克火 waler restricting fire
+
+--- 第 10 页 ---
+GB/I 20348-2006
+在五行相克中 ,水制约火的作用 用以说明肾对心的制约作用 5。13.6 火克金 fire restricting metal 在五行相克中.火制约金的作用 _ 用以说明心对肺的制约作用_ 5.13.7 金克木 metal restricting wood 在五行相克中.金制约木的作用_ 用以说明肺对肝的制约作用。 5.14 五行相乘 over-restriction among five elements 在五行相克中 ,一行对其所胜一行的过度制约 = 其顺序与五行相克相同= 5。14.1 木乘土 wood over-restricting earth 在五行相乘中.木过度克土的作用_ 用以说明肝对脾的过度制约作用 5.14.2 土乘水 earth over-restricting water 在五行相乘中 ,土过度克水的作用 用以说明脾对肾的过度制约关系。 5。14.3 水乘火 water over-restricting fire 在五行相乘中 ,水过度克火的作用 用以说明肾对心的过度制约作用。 5。14.4 火乘金 fire over-restricting metal 在五行相乘中 ,火过度克金的作用 用以说明心对肺的过度制约作用。 5.14.5 金乘木 metal over-restricting wood 在五行相乘中.金过度克木的作用 用以说明肺对肝的过度制约作用 5.15 五行相侮 counter-restriction among five elements 在五行相克中 一行对其所不胜一行的反向克制 其顺序与五行相克反向 5。15。1 木侮金 wood counter-restricting metal 在五行相侮中 ,木对金的反克_ 用以说明肝对肺的克制作用 5。15.2 金侮火 metal counter-restricting fire 在五行相侮中 ,金对火的反克 _ 用以说明肺对心的克制作用 5.15.3 火侮水 fire counter-restricting water 在五行相侮中.火对水的反克 用以说明心对肾的克制作用 5.15.4 水侮土 waler counter-restricting earth 在五行相侮中 ,水对土的反克 用以说明肾对脾的克制作用 5。15.5 土侮木 earth counter-restricting wood 在五行相侮中.土对木的反克 用以说明脾对肝的克制作用
+
+--- 第 11 页 ---
+GB/r 20348-2006
+5。16 五行生克 generation and restriction among five elements 五行相生与五行相克的合称_ 5。17 五行乘侮 over-restriction and counter-restriction among five elements 五行相乘与五行相侮的合称 5。18 五行制化 restriction and generation among five elements 制化 五行相生与五行相克.相互为用 ,生申有克.克中有生 ,平衡协调 5。19 五行胜复 alternate preponderance among five elements 五行相胜相制中的克制与反克制 其-般规律是:凡先有胜 ,后必有复 ,以报其胜 5.20 亢害承制 harmful hyperactivity checked for harmony 五行之间的盛极必制 一行相胜至极 ,另一行必从而制之,以维持其平衡=
+6 脏象类 visceral manifestation
+6.1 脏象学说 theory Of visceral manifestation 研究人体脏腑结构.生理功能及其相互关系的理论 6.2 脏象 visceral manifestation 人体内在脏腑功能活动表现于外的征象。 6.3 脏腑 7ang-fu viscera 人体内脏的总称。包括五脏.六腑和奇恒之腑 6.3.1 形脏 substance contained zang viscus 藏有形之物的胃 ,小肠 ,大肠和膀胱四个内脏的总称。 6.3.2 神脏 mentality housed zang Viscus 藏无形之神的肝,心 脾 _肺 _肾五脏的总称 6.3.3 弧脏 unique zang viscus 脾脏 6.3.4 弧腑 unique fu viscus 三焦。六腑中三焦与五脏无相合关系 = 6.4 脏腑相合 zang and fu viscera i pair 脏腑之间的阴阴表里相输.相应.相匹配 包括心合小肠.肺合大肠.脾合胃.肝合胆.肾合膀胱.心 包络合三焦 LN
+
+--- 第 12 页 ---
+GB/I 20348-2006
+6.4.1 脏行气于腑 zang viscera moving qi to fu viscera 脏腑相合理论 五脏输送精气,充养六腑以传导化物 6.4.2 腑输精于脏 fu viscera transporting essence t0 zalg Viscera 脏腑相合理论。六腑消化水谷 ,吸收.转输水谷精气至五脏 6.5 五脏 five zang viscera 肝.心.脾.肺 _肾五个内脏的总称 6.5.1 五脏所藏 those housed i five zang viscera 心藏神 ,肺藏魄 ,肝藏魂 ,脾藏意 ,肾藏志的总称 6.5.2 五脏所主 those dominated by five zang viscera 心主脉.肺主皮 ,脾主肉 ,肝主筋 ,肾主骨的总称 6.5.3 五脏化液 liquids transformed by five zang viscera 心为汗 ,肺为涕 ,脾为涎.肝为泪 ,肾为唾的总称 6.5.4 五脏外华 manifestations Of five zang viscera 心华在面 ,肺华在毛 ,脾华在唇 ,肝华在爪 ,肾华在发的总称 _ 6.5.5 五脏所恶 those intolerafed by five zang viscera 心恶热 ,肺恶寒 ,脾恶湿 ,肝恶风,肾恶燥的总称 6.5.6 藏精气而不泻 house 0f essence-qi without leakage 五脏生理特点 五脏贮藏精气 ,勿使妄泄。 6.5.7 心 heart 属五脏。居胸腔之内.膈膜之上.心包卫护其外 主神明 ,血脉 ,为五脏六腑之大主。 6.5.7.1 心气 heart qi 心藏之气.与心血对称。心脏生理活动的物质基础及其动力来源。 6.5.7.2 心血 heart blood 心藏之血 ,与心气对称 = 心脏生理活动的物质基础 6.5.7.3 心阴 heart yin 心之阴精 ,与心阴对称 具有宁静 内守_濡润的作用 6.5.7.4 心阳 hearf yang 心之阴气,与心阴对称。具有振奋.推动 温煦的作用
+
+--- 第 13 页 ---
+GB/r 20348-2006
+6.5.7.5 心系 heart system 心与小肠.脉 面_舌等构成的由心联络的系统。 <经络 >心与其他脏幂相联系的脉络 = 6.5.7.6 心藏神 heart housing mind 心主神明 心主神志 心主宰人体生命活动和进行精神意识思维活动的功能。 6.5.7.6。1 心志喜 joy as heart emotion 心主精神情志之喜。 6.5.7.6.2 心主言 heart dominating speech 言为心声 心神主宰和控制表达思维意识的语言 6.5.7.7 心主血脉 heart dominafing blood and vessel 心主持全身的血液和脉管.推动血液循行于脉中的功能 6.5.7.7.1 心主血 heart dominating blood 心主持血液循行的功能 6.5.7.7.2 心主脉 heart dominating vessel 心与脉相连.使脉道通利丽血行脉中的功能 6.5.7.8 心华在面 heart manifesting in complexion 面容色泽是心脏功能的反映 6.5.7.9 心主舌 heart dominating tongue 心的气血荣于舌而主司舌的功能 6.5.7.9.1 心开窍于舌 tongue being Window Of heart 舌为心的官窍 6.5.7.9.2 舌为心之苗 tongue reflecting sign 0f heart 心的生理病理可从舌反映出来。 6.5.7.10 心主汗 heart dominating perspiration 心与汗液密切相关。 6.5.7.10.1 汗为心之液 perspiration being liquid of heart 五液之汗属于心
+
+--- 第 14 页 ---
+GB/I 20348-2006
+6.5.7.11 心恶热 heart intolerating heat 心本属火.易被火热所伤,过热则病 6.5.7.12 心合小肠 hearf and small intestine in pair 心与小肠的经脉相互络属 ,构成阴阳表里配合关系 6.5.7.13 心包络 pericardium 心脏外围的包膜。具有保护心脏的作用 6.5.7.14 心肾相交 coordinafion between heart and kidney 水火既济 心与肾或心火与肾水之闻上下 升降.水火 _阴阴之闻的协调平衡 6.5.8 肺 Iung 属五脏 主气 ,司呼吸 ,主一身之气,通调水道 ,宣发卫气.朝百脉而助心行血 6.5.8。1 肺气 lung qi 肺藏之气。肺脏生理活动的物质基础及其动力来源。 6.5.8.2 肺阴 lung yin 肺之阴精 ,与肺阴相对。具有滋润 ,宁静 ,内守作用_ 6.5.8.3 肺阳 Iung yang 肺之阴气,与肺阴相对 具有温煦.推动 ,振奋作用= 6.5.8.4 肺系 lung system 肺与大肠 ,皮.毛 鼻等构成的由肺联络的系统 6.5.8.5 肺主气 lung dominating qi 肺主呼吸之气和一身之气的功能 6.5.8.5.1 肺司呼吸 lung controlling respiration 肺主呼吸运动.吸入自然界清气,呼出体内浊气.进行气体交换的功能 6.5.8.5.2 Cio 肺主声 lung dominating voice 肺气鼓动声带而发声的功能 6.5.8.6 肺主宣发 lung dominating dispersion and ascent 肺气宣通与布散的功能 ,与肺主肃降相对 具有排出浊气,宣散卫气.敷布津液和气血的功能 = 6.5.8.7 肺主肃降 lung dominating purification and descent 肺气清肃与下降的功能 ,与肺主宣发相对 _ 具有吸入清气.下输津液.清洁肺脏 ,下降气机的功能_ 10
+
+--- 第 15 页 ---
+GB/r 20348-2006
+6.5.8.8 肺主行水 lung dominating water movement 肺气通过宣发与肃降而调节人体水液代谢的功能 6.5.8.8。1 肺为水之上源 lung as upper source 0f water 肺居上焦而调节人体的水液代谢 = 6.5.8.8.2 肺主通调水道 lung dominating regulation 0f water passage 肺气疏通 ,调节水液代谢通道的功能 6.5.8.8.3 肺为贮痰之器 lung as container Of phlegm 痰饮随气升降.无处不到而主要停聚于肺 6.5.8.9 肺朝百脉 lung linking with al1 vessels 肺助心行血于周身血脉的功能 6.5.8。10 肺主治节 lung dominating management and regulation 肺通过调控气血 ,津液而洽理调节全身生理活动的功能 6.5.8。11 五脏之长 top Of five zang viscera 五脏之中 ,肺位最高,主气而行气于脏腑_ 6.5.8.12 肺为华盖 lung as Canopy 肺在脏腑中位居最高而有覆盖诸脏的功能 6.5.8。13 肺为娇脏 Iung as delicate zang viscus 肺为清虚之体.不耐寒热.易受邪侵的特性 6.5.8。14 肺主皮毛 lung dominating skin and hair 肺合皮毛 肺温养皮毛 ,调节汗孔开合和护卫肌表的功能 6.5.8。15 肺华在毛 lung manifesting in hair 皮毛的色泽是肺脏的生理功能的反映。 6.5.8.16 肺主鼻 lung dominating nose 肺司呼吸而调节鼻的通气和嗅觉功能 6.5.8.16.1 肺开窍于鼻 nOSC being window Of Iung 鼻为肺窍。肺通过呼吸道最上端的鼻与自然界相通以呼吸。 6.5.8。17 肺藏魄 lung housing corporeal soul LS 肺主持本能的感觉和支配动作的功能_
+
+--- 第 16 页 ---
+GB/I 20348-2006
+6.5.8。17.1 肺志悲 grief as lung emotion 肺主精神情志之悲_ 6.5.8.18 肺主涕 lung dominating snivel 肺主润泽鼻腔的涕液 6.5.8。19 肺恶寒 lung intolerating cold 肺本属寒 ,易被寒邪所伤 ,过寒则病 6.5.8.20 肺合大肠 lung and Iarge intestine in pair 肺与大肠的经脉相互络属 ,构成阴阴表里配合关系。 6.5.8.21 肺肾相生 mufual promotion between lung and kidney 金水相生 肺肾或肺肾阴液之闻的相互资生= 6.5.9 脾 spleen 属五脏。主运化 ,升清.统血 ,为后天之本 ,气血生化之源 _ 6.5.9。1 脾气 spleen qi 脾藏之气。脾脏生理活动的物质基础及其动力来源。 6.5.9.2 脾阴 spleen yin 脾之阴精 ,与脾阴相对 _ 具有宁静.内守 ,濡养作用 = L4 6.5.9.3 脾阳 spleen yang 脾之阴气,与脾阴相对。具有振奋.推动 ,温煦作用 6.5.9.4 脾系 spleen system 脾与胃.肉.唇 口等构成的由脾联络的系统。 6.5.9.5 脾主运化 spleen dominating transportation and transformation 脾运化水谷和运化水液功能的总称。消化水谷.吸收.转输精微和调节水液代谢 6.5.9.5。1 脾主后天 spleen dominating acquirement 脾运化的水谷精微是人出生后生命物质的重要源泉。 6.5.9.5.2 脾(胃)为气血生化之源 spleen as source Of qi-blood formation 脾(胃)消化吸收的水谷精微是化生气血的主要'物质来源 6.5.9.5.3 脾为生痰之源 spleen as source Of phlegm 脾运化水液功能失常聚湿而成痰饮。 12
+
+--- 第 17 页 ---
+GB/r 20348-2006
+6.5.9.5.4 脾藏营 spleen housing nutrient 脾藏纳由水谷精微化生的菅血的功能 6.5.9.6 脾主统血 spleen dominating blood control 脾气统摄或控制血液使之运行于脉中的功能 6.5.9.7 脾主升清 spleen dominating rise 0f the clear 脾的功能特点。 与胃主降浊相对。脾气上输精微于心肺而化生气血和维持内脏位置相对恒定的 功能。 6.5.9.8 脾不主时 spleen having non-dominant season 脾脏在四季之末各主十八日 6.5.9.9 脾旺不受邪 strong spleen being pafhogen resistant 脾气健旺 ,正气充足.四时邪气难以侵袭 6.5.9。10 脾主四肢 spleen dominating limbs 脾运输水谷精微至四肢以维持其正常的生理活动 6.5.9。11 脾主肌肉 spleen dominating muscle 脾化生的水谷精微充养肌肉而维持其正常生理活动 6.5.9。12 脾华在唇 spleen manifesting in lips 唇的色泽是脾脏生理功能的反映 6.5.9。13 脾主口 spleen dominating mouth 脾运化的水谷精微营养于T 6.5.9。14 脾开窍于口 mouth as window 0f spleen 口为脾窍。脾通过口接纳水谷以司运化 6.5.9。15 脾藏意 spleen housing thought P 脾具有思维 ,记忆.意念的功能 6.5.9。15。1 脾志思 pensiveness as emotion 0f spleen 脾主精神情志之思虑 6.5.9。16 脾为涎 spleen producing thin saliva 脾主保护和润泽1腔的涎液 6.5.9。17 脾恶湿 spleen intolerating dampness 脾喜燥恶湿 13
+
+--- 第 18 页 ---
+GB/I 20348-2006
+脾为太阴湿土之脏 ,运化水湿 ,水湿过盛则易伤脾 6.5.9。18 脾合胃 spleen and stomach in pair 脾与胃的经络相互络属 ,构成阴阴表里关系 = 6.5。10 肝 liver 属五脏 主疏泄和藏血。 6.5。10.1 肝气 liver qi 肝藏之气 ,与肝血相对。肝脏生理活动的物质基础及其动力来源。 6.5。10.2 肝血 liver blood 肝藏之血 ,与肝气相对。肝脏生理活动的物质基础 6.5. 10.3 肝阴 liver yin 肝之阴精 ,具有滋养.宁静 ,柔润作用= 6.5。10.4 肝阳 liver yang 肝的阴气,具有温煦.升发 疏泄作用 6.5。10.5 肝系 liver system 肝的系带或肝与胆.筋.爪.目等构成的由肝联络的系统 6.5。10.6 肝主疏泄 liver dominating free [low and rise Of qi 肝脏维持全身气机疏通畅达的功能 6.5.10.6。1 肝主谋虑 liver dominating design 0f strategy 肝参与考虑谋划的思维活动 6.5.10.6.2 肝藏魂 liver housing soul 肝主随心神而作出反应的意识和梦幻活动 6.5。10.6.3 肝志怒 anger as liver emotion 肝主精神情志之怒_ 6.5。10.7 肝藏血 liver storing blood 肝贮藏血液和调节血量的功能 6.5。10.8 肝主升发 liver dominating rise and dispersion 肝升生阴气,条达舒畅 ,生机不息的特性 = 6.5。10.9 肝为刚脏 liver being firm-characterized zang viscus 肝喜条达.阴气用事.其气易上亢逆乱的特性 14
+
+--- 第 19 页 ---
+GB/r 20348-2006
+6.5。10。10 肝体阴用阳 liver being yin in substance and yang in function 肝脏本体与功能(特性)的关系。肝主藏血 ,以血为体.血属阴;肝主疏泄,以气为用.气属阴 肝体 阴柔.其用阴刚 ,阴阴和调.刚柔相济 6.5.10.11 肝主筋 liver dominating tendon 肝的精血具有滋养全身筋膜而主屈伸的功能 6.5.10.12 肝华在爪 liver manifesting in nail 爪甲的色泽形态是肝脏功能的反映。 6.5。10。13 肝主目 liver dominating eyes 肝的精气上荣于目以维持目的功能 6.5。10。13.1 肝开窍于目 eyes as window Of liver 目为肝窍 ,赖肝的精气濡养而能视 6.5。10.14 肝为泪 liver producing tear 目为肝窍 ,泪出于目而为肝液所化 6.5。10。15 肝恶风 liver intolerating wind 肝主风.风胜则病 6.5.10.16 肝合胆 liver and gallbladder in pair 肝与胆经络相互络属.构成阴阴表里关系 _ 6.5.10.17 肝肾同源 liver and kidney from same source 乙癸同源 肝肾之间肾水涵养肝木或精血的相互滋生。 6.5.11 肾 kidney 属五脏。主藏精.纳气和水液.为先天之本。 6.5。11.1 肾精 kidney essence 肾藏之精。来源于先天.充养于后天 ,肾脏生理活动的物质基础 6.5。11.2 肾气 kidney qi 肾精所化之气。肾脏生理活动的物质基础及其动力来源 _ 6.5。11.3 肾阴 kidney yin 肾之阴液 ,与肾阴相对 = 具有宁静 ,滋润和濡养作用 6.5。11.4 肾阳 kidney yang 15
+
+--- 第 20 页 ---
+GB/I 20348-2006
+肾之阴气,与肾阴相对 = 具有温煦.推动 ,振奋作用 6.5。11.5 肾藏精 kidney storing essence 肾贮存 ,封藏人身之精的功能 6.5.11.5。1 肾主先夭 kidney dominating innateness 肾精主持胚胎形成和生殖发育的功能 6.5。11.5.2 肾主生殖 kidney dominating reproduction 肾中精气促进生殖#官成熟.维持繁衍生殖的功能_ 6.5。11.5.2.1 天癸 reproduction-stimulating essence 肾精充盈而化生的促进生殖幂官成熟 ,维持生殖功能的精微物质 L 6.5。11.5.2.2 精室 semen Chamber 男性生殖系统中 ,具有生成.贮藏精液的器官 6.5.11.6 肾主纳气 kidney dominating reception 0[ qi 肾摄纳肺吸入的清气而维持正常呼吸的功能 6.5。11.7 肾主水液 kidney dominating water metabolism 肾主持和调节人体水液代谢的功能 6.5。11.8 肾主封藏 kidney dominating storage 肾固密.贮藏脏腑之精的特性 6.5。11.9 肾主骨 kidney dominating bone 肾精生髓而充养骨骼的功能 6.5。11.10 肾生骨髓 kidney producing bone marrow 肾精化生骨髓的功能 6.5.11.11 肾华在发 kidney manifesting in hair 发之色泽荣枯是肾脏功能的反映 6.5.11.12 肾主技巧 kidney dominating agility 肾使人动作轻劲灵敏的功能 6.5。11.13 肾主耳 kidney dominating ears 肾精濡养于耳而维持听觉功能 6.5。11.13.1 肾开窍于耳 ears as window Of kidney 耳为肾之外窍.赖肾精充养而司听觉 16
+
+--- 第 21 页 ---
+GB/r 20348-2006
+6.5。11.14 肾开窍于二阴 urino-genitals and anus as window Of kidney 前后二阴为肾之外窍。肾主封藏 ,固摄下元而主司二阴 6.5.11.15 肾藏志 kidney housing will 肾主意志和记忆的功能 6.5.11.15.1 肾志恐 fear as emotion 0f kidney 肾主精神情志之恐 6.5.11.16 肾为唾 kidney producing thick saliva 肾主管保护和润泽I腔的唾液 _ 6.5.11.17 肾恶燥 kidney intolerating dryness 肾为水脏 ,易燥伤阴液为病 6.5。11.18 肾合膀胱 kidney and bladder i pair 肾与膀胱经脉相互络属.构成阴阴表里配合关系 6.5.11.19 命门 life gate 人体生命的根本.气化的本源 ,与肾的功能密切相关。 6.6 六腑 six fu Viscera 胆.胃.小肠 ,大肠 _膀胱.三焦的合称 6.6.1 六腑以通为用 six fu Viscera unobstructed in function 六腑气机通畅则传化物而不藏的特性 6.6.2 六腑以降为顺 six fu viscera descended in function 六腑气机下降.传导化物 ,泻而不藏的特性 = 6.6.3 传化之腑 fu viscera in transportation 0f transformed products 胃.小肠.大肠 ,三焦 膀胱五个传导化物之腑的统称 6.6.3。1 传化物而不藏 transportation 0[ transformed products without storing them 六腑的生理特点。受纳和传化水谷.排泄糟粕 6.6.4 胆 gallbladder 属六腑和奇恒之腑 胆附于肝 _ 贮存.排泄胆汁.助肝气之疏泄 6.6.4。1 胆气 gallbladder qi 胆之精气。具有分泌与排泄胆汁及主决断的功能
+
+--- 第 22 页 ---
+GB/I 20348-2006
+6.6.4.2 胆汁 bile 肝之余气化生而贮藏于胆的精汁 6.6.4.3 胆主决断 gallbladder dominating decision 中正之官 胆 ,具有助心判断事物 ,作出决定的功能 6.6.5 胃 stomach 属六腑 _ 上口为贲门.下口为幽门。受纳和腐熟水谷= 6.6.5。1 太仓 granary 胃。水谷之海 6.6.5.2 五脏六腑之海 reservoir f five zang and six fu viscera 胃。受纳腐熟水谷.五脏六腑皆禀气于胃 6.6.5.3 胃脘 stomach cavily 胃腔的统称。其上部为上脘 ,包括贲门;下部为下脘.包括幽门;上下脘之闻为中脘。 6.6.5.4 胃气 sfomach qi 胃或脾胃之气。 胃或脾的生理功能 6.6.5.5 胃阳 stomach yang 胃之阴气,与胃阴相对= 具有温煦和推动作用 6.6.5.6 胃阴 stomach yin 胃之阴液 ,与胃阴相对 具有滋润和濡养作用。 6.6.5.6。1 胃津 stomach fluid 胃的津液 CN 6.6.5.7 胃主受纳 stomach dominating reception 胃接受和容纳水谷的功能 6.6.5.8 胃主腐熟 stomach dominating decomposition 胃初步消化水谷 ,形成食糜的功能 6.6.5.9 胃主通降 stomach dominating descent 胃以降为顺 胃的气机通畅下降.使初步消化的食糜向下传送至肠道 _ 6.6.5.9.1 胃主降浊 stomach dominating residue descent 18
+
+--- 第 23 页 ---
+GB/r 20348-2006
+与脾主升清相对 胃气通降使腐熟后的水谷下传至肠道 ,并将糟粕排出体外.保持胃肠虚实更替 状态。 6.6.5。10 胃喜柔润 stomach preferring softness and moisture 胃喜润恶燥 胃为阴明燥土之腑 ,赖阴液的滋润以维持正常的生理功能 6.6.5。11 仓廪之本 source Of granary supply 脾.胃.大肠.小肠 ,三焦.膀胱等出纳.转输 ,传化水谷的功能_ 6.6.6 小肠 small intestine 属六腑。受盛化物 ,泌别清浊 6.6.6。1 小肠主受盛 small intestine dominating reception 0[ residue as container 受盛之官 小肠接受和容纳胃腐熟之水谷(食糜)的功能 6.6.6.2 小肠主化物 small intestine dominating digestion 小肠消化水谷.吸收精微的功能 6.6.6.3 小肠主液 small intestine dominating liquid 小肠在泌别清浊过程中 ,吸收津液 ,下输水液的功能 6.6.6.4 泌别清浊 separation 0f the refined from residue 小肠消化水谷.吸收精微和津液.输送食物残渣和剩余水分至大肠的功能 6.6.7 大肠 Iarge infestine 属六腑。传导糟粕.吸收水分 6.6.7.1 大肠主传导 Iarge intestine dominating conveyance 传导之官 大肠吸收水分.形成糟粕.排泄粪便的功能 6.6.7.2 大肠主津 large intestine dominating fluid 大肠吸收水分而调节水液代谢的功能 6.6.8 膀胱 bladder 属六腑。贮存和排泄尿液_ 6.6.8.1 膀胱主藏津液 bladder dominating fluid storage 津液之腑 州都之官 膀胱赖肾的气化而贮存尿液的功能 19
+
+--- 第 24 页 ---
+GB/I 20348-2006
+6.6.8.2 膀胱气化 qi transformation in bladder 膀胱赖肾的气化而贮存和排泄小便的功能 6.6.9 三焦 triple energizer 属六腑 上焦.中焦和下焦的总称。 6.6.9。1 上焦 upper energizer 属三焦 ,位于膈上 ,包括心 肺等。 6.6.9.1.1 上焦如雾 upper energizer as a sprayer 上焦宣发 ,布散气血津液.充养机体的功能_ 6.6.9。1.2 上焦主纳 upper energizer dominating reception 上焦摄纳清气和水谷精微的功能 6.6.9.2 中焦 middle energizer 属三焦 位于膈下脐上。包括脾 ,胃 _肝_胆等 6.6.9.2.1 中焦如沤 middle energizer as a macerater 中焦腐熟水谷.吸收精微的功能 6.6.9.2.2 中焦主化 middle energizer dominating transformation 中焦消化水谷.吸收精微.化生瞢血的功能 6.6.9.3 下焦 lower energizer 属三焦 _ 位于脐下。 包括大肠 ,小肠 _肾.膀胱等 6.6.9.3.1 下焦如渎 lower energizer as sewer 下焦渗泄水液 ,排泄二便的功能 6.6.9.3.2 下焦主出 lower energizer dominating discharge 下焦排泄二便的功能 6.6.9.4 决渎之官 organ 0f drainage a 三焦。水液升降出入的道路 6.7 奇恒之腑 extraordinary fu viscera 脑.髓 ,骨.脉.胆 ,女子胞的总称。形态似腑 ,功能类脏 6.7.1 脑 brain 髓海 属奇恒之腑 居颅内 ,髓聚而成。元神之腑 20
+
+--- 第 25 页 ---
+GB/r 20348-2006
+6.7.1.1 脑户 back of head 头的后方 ,枕骨部位 = 6.7.1.2 囟门 fontanel 颅囟 婴儿颅顶各骨之闻的间隙.由头皮所封闭。有前囟 ,后囟之分 6.7.1.3 脑为髓海 brain as sea 0f marrow 诸髓皆汇聚于脑。 6.7.1.4 元神之府 house of original mentality 脑。神志活动的本原之处 _ 6.7.1.5 精明之府 residence Of intelligence 头。神气精髓皆上聚于头(脑 6.7.1.5.1 头 head 颈部以上部位的总称。外为头面 ,内为脑髓。诸阴之会 ,人神之所 6.7.2 髓 IarrOW 属奇恒之腑。脊髓和骨髓的统称 肾精所化生的精髓.与脑相通 6.7.2.1 脑髓 brain marrow 脑与脊髓的合称或藏于脑之(精)髓 6.7.2.2 脊髓 spine marrow 藏于脊椎管内之(精)髓 6.7.2.3 骨髓 bone marrow 藏于骨腔内的(精)髓= 6.7.3 骨 bone 髓之府 属奇恒之腑。人体的骨骼。贮藏骨髓.支撑形体 ,保护内脏 ,进行运动 6.7.3。1 百骸 skeleton 全身骨骼的统称。 6.7.3.2 头颅骨 Skull 头部覆盖脑实质的骨骼 = 由左右顶骨和部分额.枕骨构成 6.7.3.3 枕骨 occipital bone
+
+--- 第 26 页 ---
+GB/I 20348-2006
+玉枕骨 位于颅的后下部 6.7.3.4 完骨 mastoid process 耳后乳突部位。 6.7.3.5 曲牙 mandibular angle 下颔骨角或曲颊 = 6.7.3.6 眉棱骨 supra-orbital bone 眼眶上缘之骨 额骨构成的眼眶部分 6.7.3.7 颈骨 Cervical vertebra 天柱骨 颈椎的总称。 6.7.3.8 上横骨 manubrium 0f sternum 胸骨柄_ 6.7.3.9 腰骨 lumbar bone 髂骨 第三四 ,五腰椎骨 6.7.3。10 髋骨 hip bone 箭骨 髁骨 由髂骨.坐骨和耻骨组成 6.7.3。11 辅骨 fibula and radius; condyles at knee 辅助主干骨的骨骼.腓骨或桡骨或挟膝两侧之骨 6.7.3。12 交骨 pubic bone 耻骨或骶骨关节部。 6.7.3。13 尾闾骨 COCCyX 尾骨。尾椎融合而称 6.7.3。14 尾骶骨 sacrum and cocCyX 尻骨 骶骨和尾骨的合称。 6.7.3。15 手骨 hand bone 掌骨和指骨的总称= 22
+
+--- 第 27 页 ---
+GB/r 20348-2006
+6.7.3。15。1 跖 metatarsus 脚掌 6.7.3.16 合骨 medial malleolus 足内踝。 6.7.3.17 骨为千 bones as body frame LG 人体支撑形体 ,保护内脏的支架= 6.7.3。18 骨度 bone measurement 以骨节为标志而定出度数 ,以测量人体各部长短和大小 6.7.3。19 骨空 interosseous space ; marrow cavity ;articular cavily 骨间隙或骨髓腔或关节腔。 6.7.3.20 骨解 joint 关节 6.7.3.21 脊 spine 脊椎 6.7.4 脉 VeSseI 属奇恒之腑。脉管 气血运行的通道 6.7.4。1 脉为血府 Vessel as house Of blood 血液汇集 循行的居处 6.7.4.2 脉舍神 spirit adhering t0 vessel 心藏神 ,主血脉 ,脉为血府 ,神寓其中 6.7.5 胞宫 uterus with its appendages 女子胞 属奇恒之腑。女性内生殖幂官的总称 = 6.7.5。1 子宫 ulerus 属女性内生殖#官。 主持月经.分泌自带.育胎分娩 6.7.5。1.1 胞脉 uterine Vessel 分布于胞宫而属于心的脉络 6.7.5。1.2 胞络 uterine collateral 分布于胞宫而系于肾的脉络 _
+
+--- 第 28 页 ---
+GB/I 20348-2006
+6.7.5。1.3 胞门 ostium 0f uterus 子门 子宫口 6.7.5.2 阴道 vagina L 连接子宫和阴户的肌性管道_ 导入精液.排出月经和娩出胎儿的通路 6.7.5.2.1 阴户 vaginal orifice 玉门 女性外生殖器的总称。 6.7.5.3 月经 menstruation 育龄妇女周期性 ,规律性的子宫出血 6.7.5.3。1 血室 blood chamber 胞宫或肝脏。 <经络 >冲脉。 6.7.5.4 胎孕 gestation 妊娠 6.7.5.4.1 胎 fetus 孕而未出生的幼体 6.7.5.4。1.1 胎气 fefus qi 妊娠期闻母体养胎之气。 6.7.5.4。1.2 胎元 embryo 母体中培育胎儿的元气或胎盘 = 6.7.5.4。1.3 胞衣 placenta 胎衣 胎盘和胎膜的总称 < 6.7.5.5 孕 pregnancy 怀胎 6.8 形体 physique 躯体。人体一切有形质的组织器官的统称 = 包括头颈 躯干 肢体 脏腑等 6.8.1 五体 five body constituents 皮 脉_筋 _骨.肉的总称 24
+
+--- 第 29 页 ---
+GB/r 20348-2006
+6.8。1.1 皮毛 skin and hair 皮肤与毫毛的合称。 6.8.1.1.1 皮肤 skin 被覆人体表面.直接与外界环境相接触的组织= 有保护机体 ,防御外邪 ,排泄汗液 ,辅助呼吸的作用 6.8.1.1.2 毫毛 dOWI 人体皮肤上的汗毛或人体最浅(表)部位。 6.8.1.1.3 玄府 mysterious house 气门 汗孔 皮肤上发泄卫气的孔道 6.8.2 肌肉 muscle 身体肌肉组织和皮下脂肪组织的泛称或司全身运动的肌组织 6.8.2。1 腠理 striae 皮肤 肌肉.脏腑的纹理及皮肤.肌肉间隙交接处的组织。 6.8.2.2 肌腠 muscular striae 肌肉的纹理。 Ci 6.8.2.3 溪谷 muscle interspace 肌肉之闻相互接触的缝隙或凹陷部位 <经络>经穴的泛称 6.8.3 筋 tendons and ligaments 肌腱和韧带 <经络 >经筋 6.8.3.1 宗筋 a11 tendons; penis and testes 诸筋的总汇或阴茎或睾丸= 6.8.3.2 宗筋之会 confluence of tendons 肌腱的集合处 6.8.3.3 筋为刚 tendon making strength 约束骨骼之筋具有刚劲坚韧的性质。 6.8.3.4 筋之府 house 0f tendon 膝。 25
+
+--- 第 30 页 ---
+GB/I 20348-2006
+6.8.3.5 筋之余 Surplus 0f tendon 爪。 6.8.4 胸中之府 back 0f chest 人体背部 6.8.4。1 背 back 躯体后面 ,颈下腰上部位 6.8.4.2 膈 diaphragm 膈肌。 6.8.4.3 膏肓 cardio-diaphragmatic region 心下膈上的部位。 6.8.4.4 膜原 pleuro-diaphragmatic space 胸膜与膈肌之间的部位或半表半里之处 6.8.4.5 胁肋 lateral thorax 侧胸部.腋下至十二肋骨下缘部位的统称 _ 6.8.5 腹 abdomen 胸下膈肌与骨盆之闻的部位 6.8.5。1 脐腹 periumbilical region 脐周围腹部。 6.8.5.2 大腹 Whole abdomen 整个腹部 6.8.5.3 小腹 middle lower abdomen 下腹申部 ,脐下至耻骨毛际处 6.8.5.4 少腹 lateral lower abdomen 下腹两侧 ,小腹两旁 L 6.8.6 腰 lumbar region 背部笫十二肋骨以下至髂嵴以上的软组织 6.8.6。1 肾之府 house Of kidney 腰 26
+
+--- 第 31 页 ---
+GB/r 20348-2006
+6.8.7 膝 Knee 大腿与小腿交接部分.内有股骨和胫骨连结而成膝关节.前有膑骨.后有胭窝 6.8.8 齿 [oofh 牙齿 属口腔结构。 与肾相关。 6.8.8。1 骨之余 surplus 0f bone 齿。 6.8.8.2 真牙 wisdom tooth 智齿 6.8.8.3 龈 gum 牙龈。牙床上之肉 = 分上龈.下龈。 6.8.9 血之余 surplus 0f blood 发 6.9 官窍 sense organs and orifices 五官和九窍的统称。 6.9。1 五官 five sense organs 目 舌 日(唇) ,鼻.耳的统称 _ 6.9.2 七窍 seven Orifices 两目 两耳.两鼻孔及口的统称= 6.9.3 九窍 nine orifices 七窍与前阴.后阴的统称。 6.9.4 耳 Car 五官中主听觉和位觉的器官,为肾之窍。 6.9.4。1 Ci 耳郭 auricle 外耳道以外的整个耳壳。包括全部外耳.其上有耳穴分布 6.9.5
+目 eye 眼睛 为肝所主。 6.9.5。1 目系 eye connector 眼球内连于脑的脉络 _
+
+--- 第 32 页 ---
+GB/I 20348-2006
+眦 Canthus
+目眦 眼角 上下眼脸连结的部位 6.9.5.2。1 目内眦 iner canthus 内眼角_ 6.9.5.2.2 目外眦 outer canthus 目锐眦 外眼角 = 6.9.5.3 目窠 eye socket 眼的凹陷处。包括眼眶.上下眼胞 6.9.5.4 目眶 orbit Ll 眼眶 眼窝四周的骨骼。 6.9.5.5 眼带 ocular muscle 眼外肌。支配眼球运动 _ 6.9.5.6 眼睑 eyelid 眼胞 目胞 眼睛最外部的皮肤皱襞.包括上脸和下脸 ,申有眼裂。 6.9.5.7 睑弦 palpebral margin 目弦 眼脸的游离缘 ,包括目上弦和目下弦= 6.9.5.7.1 目上弦 upper palpebral margin 上眼脸 _ 6.9.5.7.2 目下弦 lower palpebral margin 下眼脸 6.9.5.8 目纲 palpebral musculature 上.下目胞的两脸边缘。 6.9.5.8。1 目上纲 uper palpebral musculature 目上网 足太阴经筋网维于目上胞的细小分支。 28
+
+--- 第 33 页 ---
+GB/r 20348-2006
+目下纲 lower palpebral musculature 目下网 足阴明经筋网维于目下胞的细小分支。 6.9.5.9 泪窍 Iacrimal passage 泪道。排泄泪液的管道 包括泪点和泪小管 6.9.5.9。1 泪点 lacrimal orifice 上.下眼弦鼻侧端的小孔窍 ,泪小管的开口_ 6.9.5。10 自睛 white Of eye 球结膜和巩膜部分 内应于肺 6.9.5。11 黑睛 black Of eye 角膜部分。内应于肝。 6.9.5。12 瞳神 pupil 瞳孔或瞳孔及眼内组织 _ 6.9.5。13 神水 aqueous humor 眼内之津液。包括房水和泪液 _ 6.9.5。14 视衣 retina 视网膜和脉络膜的统称 6.9.5。15 五轮八廓 five orbiculi and eight regions 五轮与八廓的合称_ 6.9.5。15。1 五轮 five orbiculi 肉轮 ,血轮 ,气轮 ,风轮和水轮的合称。为眼睛由外而内划分的与五脏相应的五个部位= 6.9.5。15。1.1 肉轮 flesh orbiculus 上下眼睑部位 ,属脾 6.9.5.15。1.2 血轮 blood orbiculus 目之两眦部位的血络 ,属心 _ 6.9.5。15。1.3 气轮 qi orbiculus 球结膜和巩膜部位 ,属肺 C 6.9.5。15。1.4 风轮 wind orbiculus 角膜部位 ,属肝 =
+
+--- 第 34 页 ---
+GB/I 20348-2006
+6.9.5。15。1.5 水轮 water orbiculus 瞳孔部位 ,属肾 6.9.5.15.2 八廓 eight regions 天廓(乾).地廓(坤) ,风廓(巽).雷廓(离) ,泽廓(兑) ,山廓(艮) ,火廓(离)和水廓(坎)的合称。为以 八卦命名的外眼的八个部位= 6.9.5。16 神膏 Corpus vitreum 玻璃体_ 6.9.6 鼻 D0Se 呼吸出入的门户和主嗅觉的器官.为肺之窍 = 6.9.6。1 印堂 glabella 阙 阙中 两眉中间的部位< 6.9.6.2 山根 root Of nose 鼻根。两目内眦闻的鼻茎部分 _ 6.9.6.3 鼻柱 IOSC bridge = nasal septum 鼻茎(背).鼻中央隆起部分.包括鼻中隔_ 6.9.6.4 鼻准 tip Of nose 鼻尖部位 = 6.9.6.4。1 明堂 nose ; tip Of nose 鼻或鼻准。 6.9.6.5 鼻翼 wing 0f nose 鼻准两旁圆形隆起部分_ 6.9.6.6 鼻隧 LuG nasal cavity 鼻孔内的鼻前庭部分及鼻腔内通道= 6.9.6.7 畜门 nostril 鼻孔 6.9.7
+口
+T 腔。摄食之门 ,音声之扇 ,为脾之窍= 30
+
+--- 第 35 页 ---
+GB/r 20348-2006
+6.9.7.1 人中 philtrum 鼻下方 ,唇上方的皮肤纵沟 6.9.7.2 承浆 depression under lower lip 下唇中央下部的凹陷处= <俞穴>承浆穴。 6.9.8 舌 tongue 位于I腔底的随意运动的器官。为心之窍。 6.9.8。1 舌根 tongue roof 舌之根部。舌的后1/3部分_ 6.9.8.2 舌本 tongue base 舌根或舌体 6.9.8.3 舌体 fongue body 舌质 舌的肌肉脉络组织。舌的前1/3部分 6.9.8.4 舌面 surface Of tongue 被覆于舌的淡红色的上下两面 6.9.8.4。1 舌背 upper surface Of tongue 舌的上面= 6.9.8.4.2 舌腹 lower surface of tongue 舌的下面 6.9.8.4.2.1 Gi 舌系 frenulum 0f tongue 舌下面正中线处的一黏膜皱襞= 6.9.9 咽喉 pharynx and Iarynx 咽和喉或口咽部 6.9.9。1 pharynx 消化管上端漏斗形肌性管道= 分鼻咽 ,T咽 ,喉咽三部分 通利水谷 ,为胃之系 6.9.9.2 喉 Iarynx 主呼吸和声音.为肺之系 6.9.9.2.1 喉核 fonsils
+
+--- 第 36 页 ---
+GB/I 20348-2006
+扁桃体。咽前柱(舌腭弓)和咽后柱(咽腭弓 )之间的突出核体。 6.9.9.2.2 喉关 isthmus of fauces 咽峡部。由喉核(扁桃体)与悬壅垂和舌根组成。喉以内为关内 ,有喉底(咽后壁) ,会厌。喉关以外 为关外.有上腭.面颊内侧和齿.龈等。 6.9.9.3 颇颡 nasopharynx 鼻咽部。咽后壁上的下鼻道 呼吸出入和排泄涕液 6.9.9.4 会厌 epiglottis 会厌软骨。 舌部及舌骨之后的软骨_ 为音声之户 6.9.9.5 嗌 pharynx ; throaf 咽或咽以下的部位或咽喉的泛称 6.9.9.6 悬壅垂 uVula 腭垂。1腔内软腭游离缘向下悬垂的突出 为音声之关。 6.9.9.7 咽为胃系 pharynx pertaining to stomach system 咽与胃相联属而通利水谷 6.9.9.8 喉为肺系 Iarynx pertaining to lung system 喉与肺相联属而呼吸出人 = 6.9。10 毛际 suprapubic region 阴毛丛生处。前阴上方阴毛丛生的皮肤边缘部位。 6.9.11 前阴 external genitalia 男女外生殖器和尿道的总称 _ 6.9。11.1 外肾 male external genitalia 男性外生殖幂 包括阴囊和睾丸。 6.9。11.1.1 茎 penis 阴茎。 6.9。11.1.2 精窍 seminal orifice 男性尿道日 排泄精液之处 6.9。11.1.3 睾 festicle 睾丸。属男性的内生殖器官 ,位于阴囊内 ,精液产生之处 6.9。11.2 子户 Cervical Orifice 32
+
+--- 第 37 页 ---
+GB/r 20348-2006
+子宫颈廿 属女性内生殖器官 = 排出月经和娩出胎儿。 6.9.11.2.1 会阴 perineum 外生殖幂与肛门之闻的部位= 6.9.12 后阴 ah1S 魄门 肛门
+气血津液精类 qi, blood. fluid and liquid , and essence
+7.1 气一元论 theory Of qi 简称气论。中国古代哲学理论范畴。气是构成天地万物的本原 ,气的运动是物质世界存在的基本 形式 中医学用以说明自然 _生命 _健康和疾病 7.2 气 qi 构成人体和维持生命活动的基本物质.是物质与功能的统一 7.2.1 夭气 universe qi 自然界的清阴之气,与地气相对 L <运气>司天之气。 7.2.2 地气 earth qi 自然界的浊阴之气。与天气相对 <运气>在泉之气。 7.3 气化 qi transformation 气的运动所产生的各种娈化_ 由气化生万物 ,与形化对称 7.3.1 形化 substance transformation 万物由气化生以后的形体遗传 ,与气化对称 7.4 气机 qi movement 气的运动 7.4.1 升降出入 rising, falling, exiting and entering 气运动的上升 ,下降.外出 ,内入四种形式 7.5 形气 substance and qi 形 ,形体;气.脏腑的功能 形体与功能相互协调 7.5.1 形气相得 equilibrium between physique and qi 病人形体的盛衰与正气的强弱相称 33
+
+--- 第 38 页 ---
+GB/I 20348-2006
+7.5.2 形气相失 imbalance between physique and qi 病人形体的盛衰与正气强弱相悖 7.5.3 形气转化 mutual change between substance and qi 形气之间形化为气和气化为形的娈化 7.6 形与神俱 intact physique-mind 形体与神气健全和谐 7.7 真气 genuine qi 人体之气的统称。先夭元气和后天水谷精气所化生.包括先天之气和后天之气。 7.7.1 先夭之气 innate qi 受于父母 ,贮藏于肾之气。 7.7.2 后夭之气 acquired qi 后天获得 ,水谷精气和呼吸清气化生之气。 7.7.3 元气 original qi 原气 以先天精气为基础.赖后天精气以充养 ,而根源于肾之气。包括元阴之气 元阴之气。 7.7.4 宗气 pectoral qi 由呼吸清气与水谷精气所化生而聚于胸申之气。 7.7.4.1 营气 nutrient qi 由水谷精微所化生而行于脉中之清气。 7.7.4。1.1 营出中焦 nutrient qi derived from middle energizer 瞢气生成于中焦.其运行始于起自中焦的手太阴肺经 7.7.4。1.2 营行脉中 nutrient qi moving in vessels 营气与卫气相对而言 ,菅为阴 ,其性柔顺 ,运行于经脉之中 7.7.4.2 卫气 defense qi 由水谷精微所化生而行于脉外的悍气。 7.7.4.2.1 卫出上焦 defense qi coming from upper energizer 卫气由上焦肺气宣发而出 ,以熏肤充身泽毛 7.7.4.2.2 卫出中焦 defense qi coming from middle energizer 卫气生成于中焦,为脾胃水谷精微所化 34
+
+--- 第 39 页 ---
+GB/r 20348-2006
+7.7.4.2.3 卫出下焦 defense qi coming from lower energizer 卫气昼行于阴二十五周.自足太阳膀胱经始;夜行于阴二十五周.自足少阴肾经始 肾与膀胱皆属 下焦 7.7.4.2.4 卫行脉外 defense qi moving outside vessels 卫气与营气相对而言 ,卫为阳 ,其性刚悍 ,运行经脉之外 _ 7.7.5 脏腑之气 zang-fu visceral qi 构成脏腑 ,藏于脏腑 ,并维持其生命活动的真气。 7.7.5。1 中气 middle qi 脾胃之气或脾气。 <运气>中见之气。 7.7.6 气主煦之 qi dominating warmth 气化生热 ,温暖机体 7.7.7 君火 monarchic fire 心火。与相火相对 <运气>少阴君火。 7.7.8 相火 ministerial fire Gi 寄于肝.胆.肾 ,三焦之火.与君火相对 <运气>少阴相火。 7.7.9 少火 moderate fire 正常的具有生气的火.维持人体生命活动的阴气。 7.8 血 blood 运行脉中而环流全身的具有营养和滋润作用的红色液体.是构成人体和维持生命活动的基本物质= 7.8.1 血主濡之 blood dominating body nourishment 血营养 ,滋润机体 7.9 津液 fluid and liquid 津与液的总称。人体的正常水液.构成人体和维持生命活动的基本物质= 7.9.1 津 fluid 性质清稀 ,流动性大的津液。布散于皮肤.肌肉 ,孔窍 ,渗入血脉 ,具有滋润作用 7.9.2 液 liquid 性质稠厚 ,流动性小的津液 ,灌注于骨节 脏腑.脑.髓等,具有濡养润滑作用 35
+
+--- 第 40 页 ---
+GB/I 20348-2006
+7.9.3 五液 five secretions 五脏所化生的汗,涕 ,泪 ,涎 唾或水谷所化生的汗_溺 ,唾,泪 髓的总称。 7.10 精 essence ; semen 气血 ,津液.水谷精微等人体一切有形的精微物质或肾精 7.10.1 先夭之精 inate essence 生命的本原物质。受之父母.先身而生 ,形成胚胎 ,繁衍后代 7.10.2 后天之精 acquired essence 出生之后 ,从外界摄取经脏腑气化而生成的精微物质 _ 7.10.3 精气 essenlial qi 精与气的总称或气。构成人体和维持生命活动的基本物质及其功能 7.10.3。1 身之本 origin Of body 精(气) 。构成人体与维持生命活动的根本。 7.11 气为血帅 qi as commander 0f blood 气对血的推动.统摄和化生作用 _ 7.11.1 气能生血 qi generating blood 气化生血液的作用 7.11.2 气能行血 qi moving blood Sae 气推动血液运行的作用 _ 7.11.3 气能摄血 qi controlling blood 气统摄血液于脉中而循行的作用。 7.12 血为气母 blood as mother Of qi 血化气和载气的作用 7.13 气能生津 qi generating fluid 气化生津液的作用 7.14 气能行津 qi moving fluid 气推动津液运行的作用 7.15 气能摄津 qi controlling fluid 气固摄津液于水道而环流的作用 36
+
+--- 第 41 页 ---
+GB/r 20348-2006
+7.16 津能载气 fluid conveying qi 津化气和载气的作用 7.17 津血同源 fluid and blood from same source 津液和血液 ,源于水谷精微 ,相互滋生 ,相互转化 G 7.18 精血同源 essence and blood from same source 精气和血液,源于水谷精微.相互滋生.相互转化_ 7.19 血汗同源 blood and sweat from same source 血为津化 ,津化为汗 ,血汗均赖津液所化_
+8 经络类 meridian; Channel
+8。1 经络学说 meridian theory 研究人体经络系统的循行分布.生理功能.病理娈化及其与脏腑相互关系的理论 8。1.1 经络 meridian and collaferal 经脉和络脉的总称 ,为人体运行气血.联络脏腑 ,沟通内外.贯穿上下的径路。经.路径之义.为直行 主干;络 ,网络之义,为经脉所分出的小支。 8.1.1.1 经脉 meridian 经络系统中的直行主干 ,为全身气血运行的主要通道 包括十二经脉 ,奇经八脉以及附属于十二经 脉的经别 ,经筋 ,皮部。 8。1.1.2 络脉 Collateral 从经脉中分出丽遍布全身的细小分支。包括十五络脉 ,浮络和孙络等= 8.1.1.3 十四经 [ourteen meridians 十二经脉与任脉,督脉的总称_ 8.2 经气 meridian qi 脉气 运行于经脉中之气。由先后天的精气化生而成 = 8.3 经隧 meridian passage 潜布于体表之下运行气血的经络通路 8.4 关阖枢 bar, door, and pivot 经络学说中三阴三阳各经气机娈化的特点。太阳为关阳明为阖.少阳为枢 ,太阴为关 厥阴为阖, 少阴为枢 = 37
+
+--- 第 42 页 ---
+GB/I 20348-2006
+8.5 根结 starting and terminal points 0f meridian 经气的所起与所归。根 ,根本.开始 ,经气根于四末端的井穴;结 ,结聚 归结 ,即头.胸 ,腹部。 8.6 气街 qi pathway 经气聚集通行的道路。包括头.胸.腹.胫。 <俞穴>气冲穴。 8.7 四海 four reservoirs 髓海 ,血海 ,气海.水谷之海的总称。脑为髓海 ,冲脉为血海 膻中为气海 ,胃为水谷之海 _ 8.8 经络现象 meridian phenomenon 沿经络循行路线显现出的各种生理 ,病理征象。 8.9 循经感传 sensation transmission along meridians 刺激人体穴位而产生的酸.麻.胀.重等感觉沿经络循行路线传导的现象。 8。10 十二经脉 twelve meridians 手三阴经 ,手三阴经 ,足三阴经 ,足三阴经的总称 8。10.1 手三阴经 three yin meridians Of hand 手太阴肺经 ,手少阴心经和手厥阴心包经的总称 = 其循行方向均由胸部内脏经上肢屈侧走向手部。 8。10.1.1 手太阴肺经 lung meridian 0f hand taiyin 属十二经脉。起于中焦.属于肺脏.联络大肠 ,止于拇指桡侧端_ 8.10。1.2 手厥阴心包经 pericardium meridian of hand jueyin L 属十二经脉。起于胸申.属心包络.联络三焦,止于中指末端 8.10.1.3 手少阴心经 heart meridian 0[ hand shaoyin 属十二经脉。起于心中 ,属于心系 ,联络小肠 ,止于小指桡侧端 8。10.2 手三阳经 three yang meridians 0f hand 手阴明大肠经 ,手太阴小肠经和手少阴三焦经的总称 其循行方向均由手部经上肢伸侧走向头部。 8.10.2。1 手阳明大肠经 large intestine meridian 0f hand yangming 属十二经脉。起于食指桡侧端 ,属于大肠.联络肺脏.止于鼻孔两侧 8.10.2.2 手少阳三焦经 triple energizer(jiao) meridian of hand shaoyang 属十二经脉。起于无名指尺侧端.属于三焦 ,络于心包.止于目外眦 8。10.2.3 手太阳小肠经 small intestine meridian 0f hand taiyang 属十二经脉。起于手小指尺侧端.属于小肠.联络心脏 ,止于目内眦_ 38
+
+--- 第 43 页 ---
+GB/r 20348-2006
+足三阳经 three yin meridians 0f foof 足阴明胃经 ,足少阴胆经和足太阴膀胱经的总称 其循行方向均由头部经项背及下肢抵达足部 8。10.3.1 足阳明胃经 stomach meridian 0f foot yangming 属十二经脉。起于鼻翼两侧 ,属于胃 ,联络脾脏 ,止于中趾外侧 8。10.3.2 足少阳胆经 gallbladder meridian of foot shaoyang 属十二经脉。起于目外眦 ,属于胆.联络肝.止于四趾外侧端 8.10.3.3 足太阳膀胱经 bladder meridian 0f foot taiyang 属十二经脉。起于内眼角 ,属于膀胱 ,联络肾脏.止于小趾外侧端 _ 8。10.4 足三阴经 three yin meridians Of foot 足太阴脾经 ,足少阴肾经和足厥阴肝经的总称 其循行方向均由足部经下肢及腹部而抵达胸部 = 8.10.4.1 足太阴脾经 spleen meridian 0f foot taiyin 属十二经脉。起于足大趾内侧端 ,属于脾脏,联络于胃.止于舌根.散布舌下。 8.10.4.2 足厥阴肝经 liver meridian Of foot jueyin 属十二经脉。起于足大趾背毫毛处 ,属于肝 ,络于胆 ,连目系 ,止于巅 8.10.4.3 足少阴肾经 kidney meridian 0f foot shaoyin 属十二经脉。起于足小趾踱侧 ,属于肾 ,联络膀胱,止于舌根两侧 8。11 十二经别 twelve divergent meridians 经别 十二经脉别行而离入出合 ,深入体腔的支脉= 8.12 十二经筋 tendons along twelve meridians 经筋 十二经脉之气濡养筋肉骨节的体系.附属于十二经的筋膜系统 8.13 十二皮部 twelve skin regions 皮部 十二经脉功能活动反映于体表的部位。 CN 8。14 奇经八脉 eight extra meridians 十二经脉以外别道奇行的经脉 ,包括督脉.任脉 ,冲脉 ,带脉 阴维脉 ,阴维脉.阴跷脉和阴跷脉。 8。14.1 督脉 governor vessel 属奇经八脉。起于胞中 ,下出会阴 ,向后行于脊内 ,入脑 ,上巅顶.止于唇= 39
+
+--- 第 44 页 ---
+GB/I 20348-2006
+8。14。1.1 阳脉之海 reservoir Of yang meridians 督脉。有统率阴经和调节一身阴气的作用 8。14.2 任脉 conception vessel 属奇经八脉。起于胞中 ,下出会阴.沿腹上达咽喉 ,环绕口唇 止于目下= 8.14.2.1 阴脉之海 reservoir Of yin meridians 任脉。有总调一身阴气的作用 8。14.3 冲脉 thoroughfare vessel 属奇经八脉。起于胞中 ,下出会阴 ,上行脊内 ,沿腹两侧.上达咽喉.环绕口唇而终 = 8。14.3。1 十二经之海 reservoir Of twelve meridians 经脉之海 冲脉。容纳十二经脉的气血 8。15 带脉 belt vessel 属奇经八脉。起于季胁部 ,斜向横行 ,绕身一周。 8.16 阴维脉 yin link vessel 属奇经八脉。起于小腿内侧 ,沿大腿内侧上行至腹部 ,与足太阴经相合,过胸部与任脉会于颈部。 8。17 阳维脉 yang link vessel 属奇经八脉。起于足跟外侧 ,上经外踝 ,沿足少阴经上行髋关节 ,经胁肋后侧.从腋后上肩.至前额 _ 达项后 ,合于督脉。 8。18 阴跷脉 yin heel vessel 属奇经八脉。起于足舟骨后方 ,直上沿大腿内侧 ,过阴部 ,沿腹.胸内侧人锁骨上窝.经人迎.过鼻旁 至内眼角 _ G 8.19 阳跷脉 yang heel vessel 属奇经八脉。起于足跟外侧.沿股外侧和胁后上肩.过颈挟口角 ,入内眼角再上行至额 8.20 十五络脉 fifteen collaterals 十五别络 十二经脉和任.督二脉各自别出之络与脾之大络的总称_ 分别以其所发处腧穴命名 8.20.1 浮络 superficial collateral 位于皮部的浅浮络脉。 8.20.2 孙络 tertiary collateral 络脉的分支。 40
+
+--- 第 45 页 ---
+GB/T 20348-2006
+9 体质类 cConstifution
+9。1 体质学说 constitution theory 研究人体体质的形成.特征 ,类型及其与疾病的发生.病机 _诊断 ,预防和治疗关系的理论 9.2 体质 constilution 人体在先天禀赋和后天调养基础上所形成的形态结构和生理功能上相对稳定的特性 9.2。1 阴阳平和质 balanced yin-yang constifution 阴阴和谐 ,形神合一的体质。形体健壮 ,精力充沛 ,性格随和 ,面色明润含蓄 9.2.2 偏阳质 preponderated yang constitution 具有兴奋 刚强.好动 ,火热特性的体质。形体健壮而瘦.精力充沛 ,性格外向 ,急躁易动 ,面色偏红。 9.2.3 偏阴质 preponderated yin constitution 具有抑制.柔弱 ,喜静.阴寒特性的体质。形体健壮而胖.易于疲劳 ,性格内向 ,喜静少动 ,面自少华 9.2.4 阴阳二十五人 twenty-five yin-yang constitutions 根据阴阳五行学说和五音的阴阳属性以及左右上下 ,把人体分为二十五种体质。 9.2.4.1 木形之人 Wood-featured person 具有木行属性体质的人。皮肤色苍.头小 ,肩背宽大 ,身直 ,手足小;有才智 ,好劳心 ,少力 ,多忧劳于 事;耐受春夏.秋冬易感邪而病 其大角之人谦让和蔼 ,左(少)角之人随和顺从 ,钛角之人勇于上进,判 角之人刚直不阿 = 9.2.4.2 火形之人 fire-featured person 具有火行属性体质的人。皮肤色赤 ,脊背宽.面瘦.头小 ,肩背髀腹发育良好 ,行不安地而肩摇 ;思维 敏捷 ,有气魄 ,轻财 ,少信多虑 ,善于观察和分析 ,爱美性急;耐受春夏.秋冬易感邪而病。少寿易卒死。 其质徵之人识见肤浅.少徵之人多疑 ,右徵之人不甘落后 ,质判之人恰然自得。 9.2.4.3 土形之人 earth-featured person 具有土行属性体质的人。皮肤色黄,面圆头大 ,体形健壮,步履稳重 ,小手足.喜静 ,团结助人 ,不争 权势 耐受秋冬 ,春夏易感邪而病 _ 其太宫之人平和柔顺 ,加宫之人喜悦端庄 ,少宫之人事故圆滑 ,左宫 之人专致志 ,不怕困难。 9.2.4.4 金形之人 metal-featured person 具有金行属性体质的人。皮肤色自,面方头小 ,小肩背.小手足.足跟坚壮 ,行动轻快.为人清廉 ,性 情急躁 ,能动能静 ,动之则悍 _ 耐秋冬.春夏易感邪而病.其钛商之人廉洁自守 ,右商之人潇洒自如 ,大商 之人是非分明.少商之人威严庄重。 9.2.4.5 CC 水形之人 water-featured person 具有水行属性体质的人。皮肤色黑 ,面多皱纹 ,大头 ,广颐 ,肩小腹大 ,走路摇身摆体 ,脊背骶长 ,对 41
+
+--- 第 46 页 ---
+GB/I 20348-2006
+人不敬不惧 耐受秋冬 ,春夏易感邪而病 其大羽之人洋洋自得 ,少羽之人生性屈曲 ,众羽之人清纯文 静 ,桎羽之人心境安定 ,品德高尚 9.2.5 阴阳五态人 five yin-yang constitutions 五态之人 根据人的阴阴多少偏盛而分为太阴之人.少阴之人.太阴之人.少阴之人阴阴和平人五种体质 类型。 9.2.5。1 太阴之人 person 0f taiyin 多阴无阴体质的人 ,贪而不仁 ,貌似谦恭 ,内心险恶 ,好内恶出 ,喜怒不形于色 ,不识时务 ,只知利已- 后发制人 9.2.5.2 少阴之人 person Of shaoyin LI 多阴少阴体质的人 ,小贪贼心 ,幸灾乐祸 ,心怀嫉妒 9.2.5.3 太阳之人 person of taiyang 多阳少阴体质的人 ,得意自足 ,言过其实.好高鹜远 ,草率行事 ,不顾是非 ,意气用事 ,自以为是 ,事虽 败而常无悔 _ 9.2.5.4 少阳之人 person Of shaoyang 多阳少阴体质的人 ,堤谛自贵 ,善于交际 ,不愿默默无闸 ,稍有成就便高傲自得 ,立则好仰.行则 好摇。 9.2.5.5 阴阳和平之人 balanced yin-yang constitution 阴阴协调体质的人 ,血脉和顺 ,安静自处 ,不计名利 ,心安而无所畏惧.寡欲而无过分之喜 ,顺从事物 的发展规律 ,适应形势的娈化 ,位高而谦逊 ,以理服人= 9.2.6 肥膏肉人 plump. faf, and stout people 根据皮肉气血将人的肥胖体质分为肥人.膏人和肉人三种类型 9.2.6。1 肥人 plump person 脂人 属肥胖体质。胭肉坚厚.皮下丰满.肉虽坚而身形小 9.2.6.2 膏人 fat person 属肥胖体质。皮肤宽纵驰缓 ,腹肌纵缓下垂 9.2.6.3 肉人 stouf person 属肥胖体质。皮肉结实 ,体型宽大。 9.3 禀赋 natural endowment 禀受于父母的天资或体质= 42
+
+--- 第 47 页 ---
+GB/T 20348-2006
+9.4 稚阴稚阳 immature yin and yang 小儿脏腑娇嫩.形气(神)未充 ,阴精和阴气稚小柔弱 9.4.1 稚阴 immafure yin 稚阴未长 小儿脏腑娇嫩 ,形气(神)未充 ,阴精稚小柔弱 9.4.2 CN 稚阳 immature yang 稚阴未充 小儿脏腑娇嫩.形气(神)未充 ,阴气稚小柔弱 。 9.5 娈蒸 growth feverish perspirafion 婴幼儿形神生长发育阶段性娈化的生理现象。 包括 10 次小蒸.3次大蒸.计576 天变蒸完毕 9.6 病理体质 pathological diathesis 机体阴阴气血的娈化超出正常体质的范围而出现阴阴失调 ,气血失和特征的体质 = 9.6.1 阳热质 yang-heat diathesis 阴热偏盛的病理体质 形气俱盛,面红目赤 ,口渴喜冷饮 ,恶热喜冷 ,小便短赤 ,大便千燥 ,舌红苔 黄 ,脉数。 9.6.2 阴寒质 yin-cold diathesis 阴 寒偏盛的病理体质。形体白胖 ,畏寒喜暖 ,面色无华.四肢倦怠.大便秘结或溏.小便清长.舌淡 自 ,脉沉迟 9.6.3 血瘀质 blood stasis diathesis 具有瘀血特征的病理体质。肤色晦滞 ,口唇紫绀 ,眼眶黧黑 ,肌肤甲错 ,舌青紫或瘀点瘀斑 ,脉涩。 9.6.4 痰湿质 phlegm-damp diathesis 具有痰湿的病理体质。形体肥胖 ,身重如裹,斤干不饮 ,舌苔腻,脉滑 9.6.5 阴虚质 yin deficiency diathesis 具有阴虚特征的病理体质。形体消瘦 ,面颊潮红 ,口燥咽干 ,五心烦热 ,舌红少津 ,脉细数。 9.6.6 阳虚质 yang deficiency diathesis 具有阴虚特征的病理体质= 形寒肢泠 ,面色觥自 ,神疲乏力 ,大便溏薄 ,小便清长 ,舌淡自.脉沉迟 无力。 9.6.7 气血两虚质 qi-blood deficiency diathesis 具有气血两虚特征的病理体质。面色淡自 ,气短乏力 ,心悸健忘 ,唇舌爪甲淡白.脉沉细无力 43
+
+--- 第 48 页 ---
+GB/I 20348-2006
+10 病因类 disease Cause
+10。1 病因学说 disease cause theory 研究病因分类和各种病因的性质.致病途径.致病特点以及探求病因方法的理论 10。1.1 辨证求因 seeking disease cause from syndrome differentiation 在中医基础理论的指导下,以临床表现为依据 ,通过分析.综合.推求疾病的病因.病机.为治疗提供 依据。 10.1.2 病起过用 disease caused by hyperactivity 六气七情.饮食.劳逸超过维持人体正常生命活动的限度 ,便成为引起疾病的因素 10。1.3 三因学说 theory Of three categories Of disease cause 宋代陈无择关于中医病因分类的理论。六淫为外因;七情为内因;饮食所伤.劳倦过度.外伤.虫兽 伤.溺水等为不内外因 10。1.3.1 三因 three categories Of disease cause 三因学说中内因 ,外因和不内外因三类病因的合称 10。1.3.1。1 内因 endogenous cause 内伤病因。七情.饮食.劳倦等伤及人体脏气而发病的致病因素的总称 10。1.3。1.2 外因 CXOgenOUS Cause 各种外来致病因素的总称_ 10。1.3.1.3 不内外因 non-endo-exogenous cause 三因学说中饮食所伤.劳倦过度.外伤.虫兽伤以及溺水等病因的总称。 10。1.4 病因 pathogenic factors 破坏人体阴阴相对平衡而引起疾病的原因 10。1.4.1 外感病因 cause Of exogenols contraction 源于自然界 ,通过肌表斤鼻侵入人体而发病的致病因素 _ 包括六淫 ,疠气等 10。1.4.2 内伤病因 cause Of endogenous injury 情志或行为不循常度.直接伤及脏腑丽发病的致病因素 包括七情过极 ,过劳 ,过逸.饮食失宜等 10。1.4.3 病理产物 pathological product 在初始病因作用下,机体气化功能失调所产生并引起新的病理娈化的致病因素。包括痰饮.瘀血 结石。 10。1.5 邪气 pathogenic qi 与正气相对 各种致病因素的总称。 44 C4
+
+--- 第 49 页 ---
+GB/r 20348-2006
+10。1.5。1 阳邪 yang pathogen 具有阴属性或侵犯阴分的邪气。 〈六淫风〉暑 ,火.热等四种邪气。 10。1.5.2 阴邪 yin pathogen 具有阴属性或侵犯阴分的邪气。 <六淫 >寒.湿之邪 10。1.6 五邪 five categories 0f pathogen Co 邪在肺 ,肝 ,脾胃.肾 ,心五脏的总称 病机>虚邪 ,实邪.贼邪 ,微邪 ,正邪的总称 10。1.6。1 虚邪 pathogen attack in deficiency condifion 乘人体之虚而入的外界致病因素的泛称 病机 >从母脏传子脏的邪气。 10。1.6.2 实邪 OXCESS pathogen 亢盛的邪气。 病机 >从子脏传向母脏的邪气。 10。1.6.3 贼邪 stealthy pathogen 四时不正之气。 病机 >从所不胜之脏传至所胜之脏的邪气。 10。1.6.4 微邪 mild pathogen 从所胜之脏传至不胜之脏的邪气。 10。1.6.5 正邪 regular pathogen ; healthy and pathogenic qi 与五脏的五行属性相同的邪气或正气和邪气总称 _ 10。1.7 时邪 seasonal pathogen 与四肘气候相关的季节性流行病病因的总称 = 10。1.8 客邪 intruding pathogen 从外而来侵害人体的邪气或外感病因 10。1.9 外感 exogenous contraction 六淫 ,疫疠等病邪的总称 <发病>与内伤相对。六淫 ,疫疠等病邪自外侵袭人体而发病的方式和途径。 10。1.10 内伤 endogenous injury 内伤病因
+
+--- 第 50 页 ---
+GB/I 20348-2006
+发病>七情.劳倦.饮食等内伤病邪直接损伤脏腑而发病的方式与途径。 10.2 六淫 six Climatic ifluences 风.寒 ,暑 _湿.燥 ,火六种外感病邪的总称 = 10.2.1 风邪 wind pathogen 六淫中具轻扬开泄.善动不居.向上向外特性的邪气。 10.2.1.1 风性开泄 wind attributing to opening and releasing 风邪具有疏通.透泄之性 ,其致病使腠理疏松 ,汗孔开张而现汗出 ,恶风等症。 10.2.1.2 风(易)伤阳位 wind tending t0 attack yang portion 0f body 风邪轻浮 ,具有向上向外之性 ,其致病易伤及人体头面 ,肌表和阴经。 10.2.1.3 风性主动 wind attributing t0 mobility 风胜则动 风邪具有动摇不定之性.其致病易使肢体振掉摇动 10.2。1.4 善行数娈 mobility and changeability 风邪具有行无定处 ,娈幻无常之性.其致病则病位游移 ,发病急.娈化多.传娈快。 10.2.1.5 风为百病之长 wind being leading cause 0f diseases 风邪为六淫之首 ,为外感病邪的先导.易与寒 湿 _燥.热等邪气相合为病 10.2.2 寒邪 cold pathogen 六淫中具寒冷 ,凝滞.收引等特性的邪气。 10.2.2。1 寒易伤阳 cold tending to injure yang 寒邪具寒冷之性 ,其致病最易损伤人体阴气,使全身或局部出现明显的寒象。 10.2.2.2 寒性凝滞 cold attributing to congealing 寒胜则痛 寒邪具有凝结阻滞之性 ,其致病易使气血凝滞 ,经脉不通 ,不通而痛 10.2.2.3 寒性收引 cold attributing to contraction 寒则气收 寒邪具有收缩牵引之性 ,其致病易使气机收敛.腠理闭塞.筋脉挛急 10.2.2.4 风寒 wind-cold 六淫中风与寒相合的病邪 10.2.3 暑邪 summerheat pathogen 夏至以后 ,立秋之前,具有炎热 ,升散特性的邪气。 46
+
+--- 第 51 页 ---
+GB/r 20348-2006
+10.2.3.1 暑性炎热 Summer attributing t0 burning heat 暑邪具酷热之性,其致病使机体阴热亢盛而现阴胜则热之象= 10.2.3.2 暑性升散 summerheat attributing t0 rise and dispersion 暑邪具有上升发散之性.其致病多直入气分.使腠理开泄而汗多伤津。 10.2.3.3 暑易夹湿 summerheat tending to have dampness involved 暑季气候炎热 ,多雨潮湿 ,热蒸湿动 ,暑常挟湿而为病 ,使暑热与湿阻并见 10.2.3.4 暑易扰心 summerheat tending to disturb heart 暑邪具有上扰心神之性 ,其致病易使心神失守 ,或清窍闭塞= 10.2.3.5 伤津耗气 consumption 0f fluid and qi 暑邪具有耗伤人体津气之性.其致病使汗多伤津 ,气随津泄 ,丽现气津(阴)两亏之象。 10.2.3.6 风热 wind-heat 六淫中风与热相合的病邪= 10.2.4 湿邪 dampness pathogen 六淫中具有易阻气机 ,重浊.黏滞 ,趋下等特性的邪气。 10.2.4.1 湿阻气机 dampness hampering qi movement 湿邪具有阻滞气机运行.使之紊乱之性.其致病使脏腑经络气机升降出入失常.气血运行不畅 _ 10.2.4.2 湿易伤阳 dampness tending to injure yang 湿邪具有易损伤人体阴气之性 ,其致病以损伤脾阴为葚。 10.2.4.3 湿性重浊 dampness attributing to heaviness and turbidity 湿邪具有沉重.秽浊之性.其致病使肢体沉重及分泌物和排泄物污浊 10.2.4.4 湿性黏滞 dampness attributing to viscosity and stagnation 湿邪具有黏腻停滞之性 ,其致病使分泌物和排泄物黏稠 ,涩滞.且病程较长.缠绵难愈 10.2.4.5 湿性趋下 dampness characterized by downward going 湿邪具有下趋之性.其致病易侵阴位.伤及人体下部 10.2.4.6 风湿 wind-dampness 六淫中风与湿相合的病邪 = 10.2.5 燥邪 dryness pathogen 六淫申具有干涩.伤津.易于伤肺特性的邪气。 47
+
+--- 第 52 页 ---
+GB/I 20348-2006
+10.2.5.1 燥性干涩 dryness characterized by aridity and astringency 燥胜则干 燥邪具有干燥枯涩之性 ,其致病易伤人体津液而致阴津亏损 10.2.5.2 燥易伤肺 dryness tending to injure lung 燥邪具有从廿鼻.肌表而入 ,损伤肺气之性 ,其致病使肺津受损.宣肃失职 10.2.5.3 风燥 wind-dryness 六淫中风与燥相合的病邪 = 10.2.5.4 LNt 秋燥 aulumn dryness 秋季感受燥邪.以病在肺正并具有津气干燥特征的急性外感病 10.2.5.4.1 凉燥 cool-dryness 与温燥相对。感受秋燥之邪而偏兼寒邪的秋燥_ 10.2.5.4.2 温燥 warm-dryness 与凉燥相对。感受秋燥之邪而偏兼热邪的秋燥 10.2.6 火邪 fire pathogen 六淫中具有炎上.耗气伤津 ,生风动血 ,扰动心神特性的邪气。 10.2.6。1 热邪 heat pathogen 火热 致病以热性.阴性的实性病理娈化为特征的邪气。 10.2.6.2 温邪 warm pathogen 温热 春温.风温.暑温 ,湿温.秋燥.冬温 _温疫温毒和温症等各种温热病致病邪气的统称 _ 10.2.6.3 火性炎上 fire characterized by flaming 火邪具有燔灼向上之性 其致病热象显著 ,多见人体上部。 10.2.6.4 火易生风 fire tending to cause wind 火邪具有扰动肝风之性.其致病为热极生风之肝风内动 10.2.6.5 火易动血 fire tending to cause bleeding 火邪具有灼伤脉络 ,迫血妄行之性 ,其致病为出血 ,发斑 10.2.6.6 耗气伤津 consumption 0f qi and [luid 火邪具有耗伤正气.消烁阴津之性 ,其致病为气津两亏_ 48
+
+--- 第 53 页 ---
+GB/T 20348-2006
+10.2.6.7 火易扰心 fire tending to disturb heart 火邪具有易于扰乱心神之性 ,其致病为心神失守。 10.3 疠气 pestilent qi 疫气 各种具有强烈传染性病邪的统称 10.3。1 瘟(温)毒 pestilent toxin 六淫蕴结而成的温热性的一类致病邪气的统称 具有季节性.流行性 ,且易致肿毒。 10.3.2 疟邪 malarial pathogen 引起疟疾的邪气。 10.3.3 麻毒 measles toxin 引起麻疹的邪气。 10.3.4 瘴气 miasmal qi 瘴毒 南方山林间湿热蒸郁致人疾病的邪气。 10.3.5 染易 infection 病邪的传染和传播 _ 10.4 七情所(内)伤 injury by seven emotional factors 喜怒.忧 ,思.悲 ,恐 惊七种情志娈化过于强烈.持久或突然 ,直接伤及相应脏腑而为病_ 10.4.1 大怒伤肝 rage injuring liver 过度愤怒损伤肝气 ,使之疏泄失常而横逆上神 ,气血逆乱 10.4.1.1 怒则气上 rage leading t0 qi ascending 大怒伤肝 ,使之疏泄失常而肝气上逆 ,血随气升 ,并走于上。 10.4.2 暴喜伤心 extreme joy injuring heart 暴喜伤及心神.使之心气涣散 ,神不守舍.甚则失神狂乱 10.4.2.1 喜则气缓 over-joy leading to qi sluggishness CN 喜乐无极使气过于缓.葚则涣散 ,而心神惮散。 10.4.3 思虑伤脾 pensiveness injuring spleen 思虑过度 ,损伤脾气,使脾气郁结 ,运化失职 10.4.3.1 思则气结 pensiveness leading to qi stagnation
+
+--- 第 54 页 ---
+GB/I 20348-2006
+思虑过度.使脾气结聚.运化失职_ 10.4.4 悲忧伤肺 grief and worry injuring lung 悲忧过度.使肺气积郁.清肃失职.甚则肺气耗伤 10.4.4.1 悲则气消 grief leading to qi consumption 悲哀太过.使肺气抑郁 ,精气消耗 10.4.5 惊恐伤肾 fright and terror injuring kidney 惊恐过度,损伤肾气.使气机下陷.肾精失藏。 10.4.5.1 恐则气下 terror leading to qi sinking 恐惧过度使肾气不固 ,气泄于下 10.4.5.2 惊则气乱 fright leading t0 qi turbulence 突然受惊 ,损伤心气.使心气散乱 10.5 饮食失宜 improper diet 饮食不节.饮食不洁.饮食偏嗜等饮食失于常度的致病因素 10.5。1 饮食不节 irregular eating 饮食不能节制.明显低于或超过本人的适度的饮食量 = 包括过饥和过饱 10.5.2 饮食不洁 contaminated food 食用不清洁.不卫生或陈腐娈质或有毒的食物 10.5.3 饮食偏嗜 food preference 嗜食饮食之偏寒.偏热 ,五味之偏酸或偏苦或偏甘或偏辛或偏咸.以及嗜酒等 10.5.3.1 膏梁厚味 rich food 肥腻浓厚的食物 长期多食能损伤脾胃.甚则发生痰热和疮疡。 10.5.3.2 五味偏嗜 five-flavor preference 长期嗜食酸.苦 甘 ,辛 ,咸等饮食物.能损伤脏腑而为病 10.5.3.3 酒客 drunkard 嗜酒之人。 10.5.3.4 湿家 patient with dampness 素有湿病之人。 10.6 劳逸失度 maladjustment between Work and rest 过度劳累和过度安逸的总称 _ 50
+
+--- 第 55 页 ---
+GB/T 20348-2006
+10.6。1 过劳 overstrain 致病因素 过度劳伤.包括劳力过度 ,劳神过度和房劳过度 = 10.6.1.1 劳力过度 physical exhaustion 长期的超过力所能及的体力活动 ,能损伤脏腑 ,使脏气虚少 是身体疲劳的重要原因 10.6。1.2 劳神过度 mental exhaustion 劳神 持续的剧烈的超过机体适应能力的心神活动 ,能耗伤心脾 ,葚则殃及诸脏 ,是精神或神经疲劳的主 要原因= 10.6。1.3 房劳过度 sexual exhaustion 房劳 房事过度能耗伤肾精 10.6.1.3.1 失精家 patient with frequent seminal loss 经常梦遗 ,滑精的病人= 10.6.2 过逸 excessive rest 致病因素= 过度安逸 ,可致气血运行不畅 ,筋骨柔弱 ,脾胃呆滞 ,甚则继发它病 10.6.3 五劳 five kinds Of overstrain 久视.久坐.久立.久行五种过劳的致病因素。 久视伤血 ,久卧伤气.久坐伤肉 ,久立伤骨 久行伤筋 疾病 >肝 ,心.脾 ,肺 _肾五脏的虚劳病 10.6.4 七伤 SeVen injuries 食伤 忧伤 饮伤,房窒伤.饥伤 劳伤 经络营卫气伤等七种导致虚劳的致病因素 10.7 痰饮 phlegm and fluid-retention 脏腑气化失司 ,水液代谢障碍所形成的病理产物 = 属继发性致病因素 _ 10.7.1 痰 phlegm 机体水液代谢障碍所形成的质地黏稠的病理产物 = 属继发性致病因素 10.7.1.1 寒痰 cold-phlegm 痰浊与寒邪相合的病邪 10.7.1.2 热痰 heat-phlegm 痰浊与热邪相合的病邪 = 10.7.1.3 湿痰 damp-phlegm 脾失健运 ,聚湿生痰而致痰浊与湿邪相合的病邪 51
+
+--- 第 56 页 ---
+GB/I 20348-2006
+10.7.1.4 燥痰 dryness-phlegm 痰浊黏稠难咯的病邪 10.7.1.5 怪病多痰 rare disease often caused by phlegm 痰之为病 ,随气升降.无处不到 ,病娈怪异。怪病多因痰作祟 10.7.2 饮 retained fluid Gl 机体水液代谢障碍形成的质地清稀的病理产物 。 属继发性致病因素 10.8 瘀血 stagnated blood 血行滞缓或凝结体内的病理产物。 属继发性致病因素_ 10.9 结石 Calculus 停滞于脏腑的砂石样物质 ,属继发性病理因素 10。10 胎传 congenital transmission 禀赋与疾病经母体而传及子代 就病因言 ,属于由胎丽来的致病因素 10.10.1 胎毒 hazards t0 fetal health 婴儿在胎妊期间禀受母体的热(火)毒,为出生后发生疮疹和遗毒等病娈的致病因素 10。10.2 禀赋不足 inadequate nafural endowment 胎弱 先天体质虚弱.气血亏损.为发病的内在因素 10.10.3 黄家 jaundice patient 黄疽病人。 10.11 外伤 fraumas 扑击.跌扑.利器等外力击撞 ,以及虫兽咬伤.烫伤.烧伤 ,冻伤等而导致皮肤.肌肉 ,筋骨和内脏损伤 的因素 10.12 毒 toxin 致病酷烈 ,危害严重或发病突然或相互传染的致病因素_ 包括毒物.疫毒等
+11 病机类 pafhogenesis
+11.1 病机学说 pathogenesis theory 研究疾病发生.发展.娈化机制的理论 11.1.1 病机 pathogenesis 疾病发生 ,发展.娈化的机制 包括病因.病性.病位.病势等的娈化及其机制 52
+
+--- 第 57 页 ---
+GB/r 20348-2006
+11.1.2 正气 healthy qi 在邪正关系范畴.与邪气相对 人体生理功能的总称.包括机体对环境的适应能力 ,抗邪能力和康 复能力 <运气>四时正常的气候。 11.1.3 发病 onset Of disease 疾病发生的基本机制和发展.转归的一般规律。 11.1.3。1 新感 latest contraction 在温病学中 ,与伏邪相对。感邪之后 ,即时而发的发病类型 11.1.3.2 伏邪 Iatent pathogen 在温病学中 ,与新感相对。感邪之后 ,邪藏体内 ,逾时而发的发病类型 11.1.3.3 卒发 sudden onsef 急暴而病的发病类型 11.1.3.4 徐发 gradual occurrence 徐缓而病的发病类型 11.1.3.5 复发 relapse 疾病己愈 ,在病因或诱因的作用下,再次发病 11.1.3.5。1 食复 relapse due to improper diet 疾病初愈 ,因饮食不节.饮食不洁等因素导致疾病复发 11.1.3.5.2 劳复 relapse due to overstrain 疾病初愈 ,因过劳使正气受损 ,而导致疾病复发。 11.1.3.6 两感 dual contraction 表里两经同时受邪而发病 11.1.3.7 直中 direcf atfack 伤寒病邪逾三阴经而径直侵犯三阴经的发病类型或外邪直接损伤脏腑而为病 11.2 邪正相争 conflict between healthy and pathogenic qi 邪正相搏 邪气伤正与正气抗邪之间的相互斗争 11.3 邪正盛衰 exuberance Or decline Of healthy and pathogenic qi 邪正消长 在疾病过程中.邪正斗争所致的彼此盛衰消长的病理娈化 53
+
+--- 第 58 页 ---
+GB/I 20348-2006
+11.3.1 邪气盛则实 exuberance 0f pathogenic qi leading t0 excessiveness 在疾病过程中.邪气亢盛.正气未虚 ,邪正相争导致以邪气盛为主的实性病理娈化 11.3.1.1 实 CXCCSSiVenCSs 与虚相对 。邪气亢盛而正气未衰 ,正邪相搏 ,形成的各种亢盛性的病理娈化= 11.3.1.2 五实 five-zang excessiveness 五脏实热闭阻病娈的总称_ 受邪而脉洪盛.肺受邪而皮肤灼.脾受邪而腹胀满 ,肝受邪而闷瞀肾 受邪而二便不通 11.3.2 精气夺则虚 loss 0f essential qi leading to deficiency 在疾病过程中 ,正气过度耗损 ,邪正相搏 ,导致以正气虚衰为主的虚性病理娈化 11.3.2.1 虚 deficiency 与实相对 正气虚衰 ,抗病力弱 ,邪正相搏 ,形成各种衰退性的病理娈化 11.3.2.2 五虚 five-zang deficiency 五脏精气虚损病娈的总称。心气虚而脉细.肺气虚丽皮寒.脾气虚而饮食不入.肝气虚丽气少.肾气 虚而二便滑泄 11.3.3 虚实错杂 deficiency and excess in complexity 虚实夹杂 正虚与邪实交错并存的病理娈化 包括虚中夹实和实申夹虚两类 11.3.3。1 虚中夹实 deficiency complicated by excess 正虚为主,兼有实邪结滞的虚实夹杂的病理娈化 11.3.3.2 实中夹虚 CXCESS complicated by deficiency 邪实为主 ,兼有正气虚衰的虚实夹杂的病理娈化 LNe 11.3.4 虚实真假 frue Or false excess and deficiency 邪气盛极之实而夹假虚之象或正气虚极之虚而夹假实之征的病理娈化。包括真虚假实和真实 假虚。 11.3.4.1 真虚假实 true deficiency with false excess 至虚有盛候 正气虚极而反见假实之象的病理娈化 11.3.4.2 真实假虚 true excess with false deficiency 大实有羸状 邪气盛实而外见假虚之象的病理娈化 54
+
+--- 第 59 页 ---
+GB/r 20348-2006
+11.3.5 虚实转化 transformation 0f deficiency and excess 实邪久留而损伤正气或正气不足而实邪积聚.导致虚与实之闻的相互转换娈化 包括由实转虚和 因虚致实。 11.3.5.1 由实转虚 transformation from excess into deficiency 以邪气盛为主的实性病变.向以正气虚损为主的虚性病娈的转化 11.3.5.2 因虚致实 excess resulted from deficiency 以正气虚为主的虚性病娈.向以邪气亢盛为主的实性病娈的转化 11.4 阴阳失调 imbalance between yin and yang 阴阴盛衰所导致的各种病理娈化的总称 _ 包括阴阴偏盛阴阴偏衰 阴阴互损 _阴阴格拒 _阴阴亡失 以及阴阴离决等 11.4。1 阴阳偏盛 preponderance of yin or yang 阴偏盛和阴偏盛的病理娈化 11.4。1.1 阳盛 exuberance Of yang 阴热偏盛的实热性病理娈化 11.4。1.1.1 阳胜则阴病 predominance 0f yang making yin suffer 阳热偏胜导致各种伤津.伤阴的病理变化= 11.4.1.1.2 阳胜则热 predominance 0f yang leading t0 heat 阴邪偏胜导致热而且实的病理娈化 11.4.1.2 阴盛 exuberance Of yin 阴寒偏盛的实寒性病理娈化 11.4。1.2。1 阴胜则阳病 predominance of yin making yang suffer 阴寒偏胜导致阴气衰微的病理娈化 11.4.1.2.2 阴胜则寒 predominance 0f yin leading to cold 阴邪偏盛导致寒而且实的病理娈化 11.4.2 阴阳偏衰 decline Of yin or yang 阴偏衰和阴偏衰的病理娈化的统称 11.4.2.1 阳衰 decline Of yang 阴虚 阴气偏衰的虚寒性病理娈化 55
+
+--- 第 60 页 ---
+GB/I 20348-2006
+11.4.2.1.1 阳虚则寒 yang deficiency leading t0 cold 阴气虚弱 ,温煦功能减退.必然导致寒而虚的病理娈化 11.4.2.2 阴衰 decline Of yin 阴虚 机体阴液亏损的虚热性病理娈化 11.4.2.2。1 阴虚则热 yin deficiency leading to heat 机体阴液亏损。阴不制阴 ,阴相对偏亢 ,必然导致热而且虚的病理娈化 11.4.2.2.2 阴虚阳亢 yin deficiency with yang hyperactivity 4 机体阴液亏损 ,阴不敛阴 ,阴相对亢盛而浮越于上的病理娈化 11.4.2.2.3 阴虚火旺 yin deficiency resulting in rampant fire 水不制火 阴液亏损 ,阴不制阴.阴相对亢盛而致虚火炽盛的病理娈化 11.4.2.2.4 虚火上炎 flaming 0f deficiency-fire 阴液亏虚 ,水不制火 ,而致虚火上升的病理娈化 11.4.3 阴阳互损 yin Or yang injury with yang Or yin involved 阴或阻任何一方虚损到一定程度.累及另一方使之亦虚损 ,所导致的阴阴两虚的病理娈化 11.4.3。1 阳损及阴 yang injury with yin involved 阴气虚损.继而累及于阴.使阴液亏损.从而导致以阴虚为主的阴阴两虚的病理娈化。 11.4.3.2 阴损及阳 yin injury with yang involved 阴液亏损继而累及于阴 ,使阴气虚弱 ,从而导致以阴虚为主的阴阴两虚的病理娈化= 11.4.3.3 阴阳两虚 deficiency 0f both yin and yang 阴虚和阴虚并见的病理娈化 11.4.4 阴阳格拒 repelling Of yin-yang 阴或阴的一方偏盛至极而壅踞于内.将相对的一方阻遏于外.所形成的寒热真假的病理娈化 包括 阴盛格阴和阴盛格阴 11.4.4。1 阴盛格阳 exuberant yin repelling yang 阴极似阴 阴寒盛极于内 ,逼阴浮越于外所形成的(内)真寒(外)假热的病理娈化= 11.4.4.1.1 虚阳上浮 rising Of deficiency-yang 阴盛格阴所致的阴气浮越于上或阴液亏虚.阴不制阴.阴无所附而浮越于上的病理娈化 56
+
+--- 第 61 页 ---
+GB/r 20348-2006
+11.4.4.2 阳盛格阴 exuberant yang repelling yin 阴极似阴 阴热盛极于内,阴气闭郁.逼阴浮越于外所形成的真热假寒的病理娈化_ 11.4.5 阴阳亡失 prostrafion Of yin and yang 机体的阴液或阴气大量脱失.而致生命垂危的病理娈化 包括亡阴和亡阴 11.4.5.1 亡阴 yin prostration 阴脱 机体的阴液犬量亡失 ,导致阴液功能突然衰竭 ,生命垂危的一种病理娈化 11.4.5.1.1 伤阴 injury Of yin 阴液耗损的病理娈化 11.4.5.2 亡阳 yang prostration 阴脱 阴气大量亡失.导致阴气功能突然衰竭.生命垂危的一种病理娈化 11.4.5.2。1 伤阳 injury Of yang 阴气损伤的病理娈化 11.4.5.3 阴竭阳脱 yin exhaustion and yang collapse 阴液枯竭 ,阴气脱失而阴阴俱脱的病理娈化 11.4.6 阴阳离决 separation between yin and yang 阴阴之闻的关系分离 ,破裂 ,生命垂危的病理娈化 11.5 寒热失调 imbalance between cold and heat 机体阴阴失调 寒温失其常度而发生的偏寒或偏热或寒热错杂 真假的病理娈化。 11.5.1 实寒 eXCeSS-cold 寒邪偏盛的实寒性病理娈化 11.5.2 虚寒 deficiency-cold 阴气偏虚的虚而且寒的病理娈化 11.5.3 实热 excess-heat 阴热亢盛的实而且热的病理娈化 11.5.3。1 实火 eXCeSS-fire 邪火炽盛所致的实性而热极的病理娈化 病因>阴热极盛之火邪
+
+--- 第 62 页 ---
+GB/I 20348-2006
+11.5.4 虚热 deficiency-heat 阴血不足所致虚而且热的病理娈化 11.5.4.1 虚火 deficiency-fire 真阴亏损或阴盛格阳所致之热或阴虚阴亢 ,水不制火 ,所致的阴虚内热 ,火热上攻的病理娈化。 11.5.5 寒热错杂 cold and heat in complexity 寒和热交错混杂的病理娈化 包括上热下寒 ,上寒下热.表热里寒.表寒里热等 11.5.5.1 上寒下热 upper cold and lower heat 寒在上而热在下,寒热错杂的病理娈化 11.5.5.2 上热下寒 uper heat and lower cold 热在上而寒在下,寒热错杂的病理娈化 11.5.6 寒热真假 true Or false cold and heat 由阴阴格拒所致的真寒假热和真热假寒的病理娈化 11.5.6.1 真热假寒 true heat with false cold 内热炽盛而外见假寒之象的病理娈化= 11.5.6.2 真寒假热 true cold with false heat 阴寒内盛而外见假热之象的病理娈化 11.6 表里病机 pathogenesis Of exterior and interior 病邪侵人人体而致病位浅深和病势轻重的机制 包括表里寒热.表里虚实和表里同病等 11.6。1 表里寒热 cold or heat Of exterior or interior 表里之病寒热娈化的机制 11.6。1.1 表寒 exterior cold 风寒之邪 ,侵袭肌表.郁遏卫阴 ,尚未入里的寒性病理娈化 11.6.1.2 表热 exterior heat 风热之邪.侵袭肌表.郁阻卫气 ,尚未入里的热性病理娈化 11.6。1.3 里寒 interior cold 脏腑阴寒偏胜或阴气衰微而致的病理娈化 11.6。1.4 里热 interior heat 脏腑阴热亢盛或阴虚内热而致的病理变化 58
+
+--- 第 63 页 ---
+GB/r 20348-2006
+11.6.2 表里虚实 deficiency or excess of exterior or interior 表里之病虚实娈化的机制 11.6.2.1 表实 Cxferior CXCCSS 外邪侵入肌表.邪正相争 ,腠理闭塞的病理娈化 11.6.2.2 表虚 exterior deficiency 外邪侵袭肌表.邪正交争 ,菅弱卫强 ,腠理疏松的病理娈化 11.6.2.3 里实 interior exCCSS 体内寒凝 ,气滞 ,血瘀 ,食滞 ,虫积 ,停痰 ,留饮等 ,邪盛而正未虚的病理娈化或外邪入里化热 ,结于胃 肠而致阳明腑实的病理娈化_ 11.6.2.4 里虚 interior deficiency 脏腑气血阴阴亏虚所致病理娈化的统称_ 11.6.3 表里同病 disease 0f both exterior and interior 表证和里证同肘存在的病理娈化 11.6.3。1 表寒里热 exterior cold and interior heat 表寒与里热并存的病理娈化 11.6.3.2 表热里寒 exterior heat and interior cold 表热与里寒并存的病理娈化 11.6.3.3 表里俱寒 cold in both exterior and interior 表寒与里寒并见的病理娈化 11.6.3.4 表里俱热 heat i both exterior and interior 表热与里热并见的病理娈化 11.6.3.5 表实里虚 exterior excess and interior deficiency 表实与里虚并见的病理娈化 11.6.3.6 表虚里实 exterior deficiency and interior excess 表虚与里实并见的病理娈化 11.6.3.7 表里俱实 exCCSS in both exterior and interior 表实与里实并见的病理娈化 11.6.3.8 表里俱虚 deficiency in both exterior and interior 表虚与里虚并见的病理娈化 59
+
+--- 第 64 页 ---
+GB/I 20348-2006
+11.7 气血失调 disorder Of qi and blood 气与血及其相互关系异常的病理娈化 11.7.1 气失调 disorder Of qi 气的生成 ,运行和生理功能异常的病理娈化 11.7.1.1 气虚 qi deficiency 真气虚弱而致全身或脏腑功能衰退的病理娈化 11.7.1.1.1 气虚中满 qi deficiency with abdominal fullness 脾胃气虚 ,运行无力而致脘腹胀满的病理娈化 11.7.1.1.2 劳则气耗 overexertion leading t0 qi consumption 疲劳过度耗伤真气.而致真气亏虚的病理娈化 11.7.1.1.3 气脱 qi prostration 气虚至极无以固摄 ,真气外泄的病理娈化 11.7.1.2 气闭 qi blockage 气机闭塞.真气外出受阻 ,而致脏腑功能异常的病理娈化 11.7.1.3 气逆 qi counterflow 气机升之太过或降之不及而逆乱于上的病理变化_ 11.17.1.4 气陷 qi sinking 气之升举无力.应升反降的病理娈化 C 11.7.1.4。1 中气下陷 sinking Of middle qi 脾虚下陷 脾气虚弱 ,升清无力.应升反降的病理娈化= 11.7.1.5 气机不畅 delayed qi movement 气机郁结或阻滞的病理娈化_ 包括气郁 ,气滞 11.7.1.5。1 气郁 qi depression 情志不舒.气机郁结所导致的病理娈化 11.7.1.5。1.1 气郁化火 transformation 0f qi depression into fire 气郁月久 ,化生火热而气郁与火热并存的病理娈化 11.7.1.5.2 气滞 qi stagnation 气机运行阻滞所导致的病理娈化 60
+
+--- 第 65 页 ---
+GB/r 20348-2006
+11.7.2 血失调 disorder Of blood 血液生成 ,运行以及生理功能异常的病理娈化 11.7.2.1 血虚 blood deficiency 血液亏虚 ,功能减退.脏腑经络失养所导致的病理娈化 11.7.2.2 血瘀 blood stasis 血液运行迟缓.凝聚而停滞的病理娈化 11.7.2.3 血寒 blood cold 寒入血分.血液凝涩所导致的病理娈化 11.7.2.4 血热 blood heat 热入血分 ,血液妄行所导致的病理娈化 11.7.2.5 血脱 blood prostration 出血而致血海空虚.血液脱失的危重病理娈化 11.7.2.6 血不归经 blood flow outside Channels 血不循经 血液妄行于脉外而出血的病理娈化 11.7.2.7 血不养筋 failure Of blood to nourish tendons 肝血不足.筋失濡养而致筋脉拘急的病理娈化 11.7.3 气血两虚 deficiency Of both qi and blood 气虚和血虚并存 ,机体失养 ,功能减退的病理娈化 11.7.4 气滞血瘀 qi stagnation and blood stasis 气机运行阻滞.以致血液运行障碍 ,而气滞与血瘀并存的病理娈化_ 11.7.5 气虚血瘀 qi deficiency and blood stasis 气虚而行血无力.导致血行瘀滞 ,气虚与血瘀并存的病理娈化 11.7.6 气不摄血 failure Of qi to confrol blood Lo 气虚固摄无力.统摄血液功能减退.以致血液逸出脉外而出血的病理娈化 11.7.7 气随血脱 qi prostration following blood loss 大量出血的同肘 ,气随血液的突然流失而脱散 ,导致气血并脱的病理变化。 11.7.8 血随气逆 bleeding following qi counterflow 因气机上逆使血亦随之上冲而致呕血或清窍闭塞的病理娈化
+
+--- 第 66 页 ---
+GB/I 20348-2006
+11.8 伤津 consumption 0f fluid 津液耗伤所致病理娈化的总称。 11.8。1 津脱 fluid depletion 人体津液大量脱失而亡阴的病理娈化 11.8.2 液脱 liquid depletion 人体阴液极度亏损而致形体羸瘦 ,脏腑生理功能衰微 ,葚则生命垂危的病理变化。 11.8.2.1 气随液脱 qi prostration following liquid depletion 津液大量丢失 ,气亦随津液大量外泄 ,导致严重气虚 ,全身衰竭的病理变化 11.8.3 气化无权 failure in qi transformation 气化不利 阴气亏虚 ,气化功能减退而致气.血 ,津 ,液等化生及其代谢产物排泄异常或水液代谢障碍的病理 变化。 11.8.4 水不化气 failure Of water to transform into qi 气化功能失调而致水液代谢障碍或阴液亏虚 ,津液枯竭 ,无以化气而导致的病理娈化= 11.8.5 津枯血燥 fluid exhaustion with blood dryness 津液亏乏.血失充盈濡润而燥热内生 ,葚则血燥生风的病理娈化 11.8.6 气阴两虚 deficiency 0f both qi and yin 气虚和阴虚同时并见的病理娈化 11.9 内生五气(邪)病机 pathogenesis Of five endogenous qi ( pathogens_ 在疾病过程中 ,机体自身由于脏腑功能异常而导致化风 化火化寒.化燥.化湿的病理娈化。 11.9.1 内风 endogenous wind 肝风内动 与外风相对。脏腑气血失调 ,体内阴气亢逆而致风动之征的病理娈化 包括热极生风肝阴化风 血虚生风 _阴虚风动 ,痰瘀生风等 11.9.1.1 肝阳化风 liver yang producing wind 肝肾阴亏 ,阴不制阴.肝阴亢逆无制而动风的病理娈化 11.9.1.2 阴虚风动 stirring 0f wind by yin deficiency 阴液枯竭 ,筋脉失养而动风的病理娈化 11.9。1.3 血虚生风 blood deficiency producing wind 血液虚少.筋脉失养而动风的病理娈化 62
+
+--- 第 67 页 ---
+GB/r 20348-2006
+11.9。1.4 血燥生风 blood dryness producing wind 血虚津亏.失润化燥.肌肤失于濡养而动风的病理娈化 11.9。1.5 热极生风 extreme heat producing wind 邪热炽盛 ,伤及菅血 ,燔灼肝经 ,筋脉失养而动风的病理娈化 11.9.1.6 痰瘀生风 phlegm-stasis producing wind 脾失健运 ,聚湿生痰.痰湿阻络 ,气血涩滞 ,筋脉失养而动风的病理娈化 11.9.2 内寒 endogenous cold 与外寒相对 脏腑阴气虚衰 ,温煦气化功能减退而致虚寒内生或寒邪偏盛的病理娈化。 11.9.3 内湿 endogenous dampness 与外湿相对。脏腑功能异常 水液代谢失调而致水湿痰浊停聚的病理娈化 11.9.3.1 湿胜则濡泄 predominant dampness causing soggy diarrhea 湿邪内侵 ,脾失健运 ,水湿流注肠道而致泄泻 _ 11.9.3.1.1 濡泻 soggy diarrhea 湿泻 大便次数增多而溏薄或泻下如水。 11.9.3.2 湿胜阳微 predominant dampness weakening yang 湿邪过胜 ,损伤阴气,而致脾阳衰微 ,运化无权的病理变化 11.9.4 内燥 endogenous dryness 与外燥相对 体内津液耗伤而干燥少津的病理娈化 11.9.4.1 燥热 dryness-heaf 燥邪化热化火所致的病理娈化_ 11.9.4.2 燥结 dryness accumulation 津液亏损.胃肠干燥而大便秘结的病理娈化 11.9.4.3 燥干清窍 dryness affecting clear orifices 燥邪上干 清窍失润的病理娈化 11.9.4.4 上燥则咳 uper dryness leading to cough 燥邪伤肺 ,肺失清肃而致干咳无痰的病理娈化 11.9.4.5 中燥则渴 middle dryness leading to thirst 燥邪伤胃 ,耗伤胃阴.津液亏乏而致口渴的病理娈化_
+
+--- 第 68 页 ---
+GB/I 20348-2006
+11.9.4.6 下燥则结 lower dryness leading to constipation 燥伤下焦 ,耗伤阴血 ,大肠失润 ,传导失职而致大便秘结的病理娈化 11.9.5 内(热)火 endogenous fire ( heal) 与外火相对 脏腑阴阴气血功能失调 ,而致火热内扰的病理娈化 11.9.5。1 热结 heaf accumulalion 热与邪结聚于里的病理娈化 11.9.5.2 热郁 heat stagnation 情志不舒.肝气郁结而化热的病理娈化 11.9.5.2。1 火郁 fire stagnation 火热怫郁的病理娈化 11.9.5.2。1.1 五郁 five stagnations 运气中木.火土.金.水五气被其所胜之气克制而遏郁的五种病理娈化 11.9.5.3 热遏 heaf restraint 热邪阻遏于内而难以透泄于外的病理娈化 11.9.5.4 热闭 heat blockage 热邪壅闭于脏腑经络的病理娈化 11.9.5.5 火逆 malpractice 0f heat therapy 误用烧针 ,火熏.热熨.艾灸等火劫之法而导致的病理变化 11.9.5.6 壮火 hyperactive fire 与少火相对 阴气亢盛所形成的损耗人体正气的病理之火。 11.9.5.6。1 壮火食气 hyperactive fire consuming qi 阴气亢盛 ,火热耗伤正气 11.9.5.7 热胜则肿 predominant heat causing swelling 热邪炽盛.气血壅塞.而致痛肿疮疡的病理娈化 11.9.5.8 炅则气泄 heat making qi dispersed 热邪炽盛迫津外泄 ,导致气随津泄的病理娈化 11.9.5.9 五志化火 five emotions transforming into fire 怒 喜.思.悲恐五种情志过极 ,郁久化生火热的病理变化 _ 64
+
+--- 第 69 页 ---
+GB/r 20348-2006
+11。10 脏腑病机 rang-fu viscera pathogenesis 脏腑阴阴气血失调的病娈机制 11.10.1 五脏病机 five zang viscera pathogenesis 五脏阴阻气血失调的病娈机制 11.10.1.1 心系病机 heart system pafhogenesis 心脏系统阴阴气血失调的病娈机制 11.10.1.1.1 心气虚 heart qi deficiency 心气不足 心气虚损.心脏功能减退而血行无力 ,心神不安.伴有气虚的病理娈化 11。10.1.1.2 心血虚 heart blood deficiency 心血不足 血液亏虚 ,血不养心.心神失养 ,血脉空虚.伴有血虚的病理娈化 11.10.1.1.3 心阳虚 heart yang deficiency 心阳不振 阴气不足 ,虚塞内生 ,温煦失职 ,心神失养 ,血行迟滞的病理娈化 11.10.1.1.3.1 心阳暴脱 sudden prostration of heart yang 阴气突然衰败而欲脱导致心神失守,血行异常 ,且伴亡阴的病理娈化 11.10.1.1.4 心阴虚 heart yin deficiency 心阴不足 阴液亏虚 ,心阴耗伤.心神失养.虚热内生或阴虚火旺的病理娈化 11.10.1.1.5 心火亢盛 rampancy 0f heart fire 火热炽盛,内炽于心而扰神 ,上炎.伤津 ,动血的病理变化 11.10。1.1.6 心火上炎 heart fire [laming 心经火旺 ,循经燔灼.躁扰心神 ,上炎头面口舌的病理娈化 11.10.1.1.7 热扰神朋 heat disturbing mind 邪热炽盛.扰于心神而致心神失常的病理娈化 11.10.1.1.8 心血瘀阻 heart blood stagnation and obstruction 血行迟缓 ,瘀血阻滞心脉的病理变化 11.10.1.1.9 痰火扰心 phlegm-fire disturbing heart 火热痰浊扰乱心神而致神志不宁的病理娈化
+
+--- 第 70 页 ---
+GB/I 20348-2006
+11。10。1。1。10 痰蒙心窍 mind confusion by phlegm 痰浊内蕴.蒙蔽心神而致神志昏蒙的病理娈化 11.10。1.1。11 小肠虚寒 deficiency-cold in small intestine 阴气亏耗 ,虚寒内生.小肠受盛化物功能减退丽清浊不化的病理变化= 11.10.1.1.12 小肠实热 excess-heat in small intestine 心火炽盛.下移小肠 ,泌别清浊功能失调的病理娈化 11.10。1.2 肺系病机 lung system pathogenesis 肺脏系统阴阴气血失调的病变机制 11.10.1.2.1 肺气虚 lung qi deficiency 肺气不足 肺气虚弱而致呼吸功能减退.卫外失司的病理娈化 11.10.1.2.2 肺阳虚 lung yang deficiency 肺气虚寒 阴气亏虚 ,肺失温煦.虚寒内生而致宣肃功能减退的病理娈化 11。10.1.2.3 肺阴虚 lung yin deficiency 肺阴不足 阴液亏虚 ,虚热内生而致肺失清润.宣肃失职的病理娈化 11.10。1.2.4 肺气不宣 Iung qi failing in dispersion 肺气宜发功能失调的病理变化 11.10。1.2.5 肺失清肃 lung qi failing in purification and descent 肺气清肃下降功能失调的病理娈化 11.10.1.2.5.1 肺气上逆 counterflow rise of lung qi 肺气清肃失司.气机逆上的病理娈化 11.10.1.2.6 风热犯肺 wind-heat invading lung 风热邪气侵袭肺卫.而致肺气宣降失常的病理娈化 11.10.1.2.7 风寒袭肺 wind-cold attacking lung 风寒邪气侵袭肺卫.而致肺气宣发功能失常的病理娈化_ 11.10.1.2.8 燥热伤肺 dryness-heat injuring lung 燥热邪气乘袭于肺 ,耗伤阴津而致肺气宣降功能失常的病理变化_ 66
+
+--- 第 71 页 ---
+GB/r 20348-2006
+11.10。1.2.9 痰浊阻肺 turbid phlegm obstructing lung 痰湿壅盛,内阻于肺 ,肺失宣降的病理娈化 11.10.1.2.9.1 痰热壅肺 phlegm-heat accumulated in lung 痰热交结.壅积于肺.肺失宣降的病理娈化 11.10.1.2.10 肺络损伤 lung collateral injury C 邪伤肺络.络脉损伤而出血的病理娈化 11.10.1.2.11 金碎不鸭 broken metal failing to sound 肺肾阴亏.无以化.气阴两虚而致音哑或失音的病理娈化 11.10。1.2.12 金实不鸭 muffled metal failing to sound 邪实壅肺 ,肺气失宣而致音哑或失音的病理娈化 11.10.1.2。13 大肠热结 heat accumulation in large intestine 大肠邪热炽盛.气机阻滞而致燥屎内结或迫津下泄的病理娈化 11.10.1.2.14 大肠寒结 cold accumulation in large intestine 阴寒凝结 ,阴气虚衰.大肠传导滞涩无力的病理娈化 11.10。1.2.15 大肠湿热 dampness-heat in large intestine 湿热内蕴 ,损伤肠络.阻滞气机 ,传导失常的病理娈化 11.10.1.2.16 热迫大肠 heat distressing Iarge intestine 热邪下迫.来势急骤.大肠传导失常的病理娈化 11.10.1.2。17 大肠虚寒 deficiency-cold in large intestine 阴气虚衰.温煦失职 ,虚寒内生 ,大肠传导功能减退的病理娈化_ 11。10。1.2.18 大肠液亏 liquid insufficiency Of large intestine 津液不足 ,大肠失润 ,气机阻滞 ,传导失常的病理娈化 11.10.1.3 脾系病机 spleen system pathogenesis 脾脏系统阴阴气血失调的病娈机制 11.10.1.3。1 脾气虚 spleen qi deficiency 脾气不足 脾气亏虚.功能减退.运化失职 ,化源亏乏.形体失养的病理娈化 11.10.1.3.2 脾阴虚 spleen yin deficiency 脾阴不足 阴液亏虚 ,脾失濡养 ,运化失常的病理娈化
+
+--- 第 72 页 ---
+GB/I 20348-2006
+11。10.1.3.3 脾阳虚 spleen yang deficiency 脾阴不振 阴气亏虚 ,虚寒内生 ,温煦失职 ,运化失常的病理娈化 11.10.1.3.4 脾失健运 dysfunction Of spleen in transportation 脾运化功能失常的病理娈化 11.10.1.3.5 脾不统血 failure Of spleen to control blood 脾气统摄血液功能失调而致血溢脉外的病理娈化_ 11.10。1.3.6 脾虚湿困 spleen deficiency with dampness retention 脾气虚衰.运化失司而致湿浊内停的病理娈化 11。10.1.3.7 湿热蕴脾 accumulation 0f dampness-heat in spleen 脾失健运 ,水湿停滞 ,湿蕴生热 ,湿热郁蒸的病理娈化_ 11.10.1.3.8 寒湿困脾 retention 0f cold-dampness in Spleen 寒湿内盛,困阻脾阳 运化失职的病理娈化 11.10.1.3.9 脾虚生风 production Of wind by spleen deficiency 脾气虚弱 ,化源亏乏.筋脉失养而致虚风内动的病理娈化 11.10。1.3。10 脾虚生痰 production of phlegm by spleen deficiency 脾虚失运 ,水湿停聚而痰浊内生的病理娈化 11.10.1.3。11 胃气虚 stomach qi deficiency 胃气不足 胃之真气虚弱.胃失濡(煦)养 ,受纳腐熟功能减退 ,胃失和降的病理娈化= 11.10.1.3.12 胃阳虚 stomach yang deficiency 胃虚寒 阴虚气弱 ,虚而有寒.受纳腐熟功能减退.胃失和降的病理娈化_ 11.10.1.3。13 胃阴虚 stomach yin deficiency 胃阴不足 P49 阴液亏虚 ,胃失濡润.虚而有热 ,受纳腐熟失司 ,胃失和降的病理娈化 11.10.1.3。14 胃寒 stomach cold 胃腑阴气虚损或阴寒内盛的病理娈化。 11.10。1.3。15 胃热 stomach heat 胃脘阴热偏盛的病理娈化 68
+
+--- 第 73 页 ---
+GB/r 20348-2006
+11.10.1.3。15。1 胃火炽盛 blazing 0f stomach fire 胃中火热炽盛.循经上炎 ,耗伤津液 ,胃失和降 ,功能亢进的病理变化= 11.10.1.3。15.2 胃热消谷 acceleration 0f digestion by stomach heat 胃热杀谷 火热炽盛,内炽于胃.腐熟功能亢进而善饥多食的病理娈化 11.10.1.3.16 胃气不和 disorder Of stomach qi 胃不和 胃的受纳腐熟通降功能异常病理娈化的统称 11.10.1.3.17 胃气不降 failure Of stomach qi to descend 胃失和降 胃的通降功能受阻.腑气不通的病理娈化 11.10.1.3.18 Lo 胃气上逆 counterflow rise Of stomach qi 胃失和降 ,反而逆上的病理娈化 11.10。1.3.19 胃纳呆滞 Door appetite and digestion 胃的受纳功能停滞 ,摄食减少的病理娈化 11.10。1.4 肝系病机 liver system pathogenesis 肝脏系统阴阴气血失调的病娈机制 11.10.1.4。1 肝气虚 liver qi deficiency 肝气不足 肝之精气不足.功能减退.升发无力.疏泄不及的病理娈化 11.10.1.4.2 肝血虚 liver blood deficiency 肝血不足 肝脏藏血失职 血液亏虚 ,肝失濡养的病理娈化 11.10.1.4.3 肝阴虚 liver yin deficiency 肝阴不足 肝之阴液亏虚 ,肝失濡润 ,虚热内生的病理娈化 11.10.1.4.4 肝阳虚 liver yang deficiency 肝虚寒 肝阴气亏虚 ,虚寒内生 ,疏泄和藏血功能低下的病理娈化 11.10。1.4.5 肝气郁结 liver qi stagnation 肝失疏泄 ,气机郁滞.情忐抑郁的病理娈化
+
+--- 第 74 页 ---
+GB/I 20348-2006
+11.10。1.4.6 肝气横逆 sideward counterflow Of liver qi 肝失疏泄 ,气机郁滞.犯脾克胃的病理娈化 11.10.1.4.7 肝火上炎 liver fire flaming 肝火炽盛.气火上神.气血壅盛脉络的病理娈化 11.10.1.4.8 肝经风热 Wind-heat in liver meridian 风热邪气 ,侵袭肝经 ,上扰头目的病理娈化_ 11.10.1.4.9 肝经郁热 stagnated heat in liver meridian 肝气郁结 ,郁久化热 ,气郁与热盛并存的病理娈化_ 11.10。1.4。10 肝经湿热 dampness-heat in liver meridian 湿热邪气,蕴结于肝.肝气郁滞 ,循经下注的病理变化 11.10。1.4。11 肝阳上亢 hyperactivify Of liver yang 肝肾阴虚 ,阴亢于上 ,本虚标实 ,上盛下虚的病理娈化 11.10.1.4.12 肝风内动 internal stirring 0f liver wind 肝脏阴阴气血失调.体内阴气亢逆娈动而为风的病理娈化 11.10.1.4.13 胆虚气怯 gallbladder insufficiency with timidity 胆气不足 胆气虚弱 ,决断功能低下.心神不宁的病理变化 11.10.1.4。14 胆经郁热 stagnation 0f heat in gallbladder meridian 火热内扰 ,疏泄失常 ,胆失宁谧的病理娈化_ 11.10.1.4.15 胆郁痰扰 gallbladder stagnation with phlegm disturbance 痰浊内蕴.胆气郁结 ,疏泄失常 ,扰于心神的病理娈化 11.10.1.5 肾系病机 kidney system pathogenesis 肾脏系统阴阴气血失调的病娈机制 11.10.1.5。1 肾气虚 kidney qi deficiency 肾气不足 肾之精气亏虚 ,功能减退.气化无权.封藏固摄功能失职的病理娈化 11.10.1.5.1.1 肾气不固 insecurify 0[ kidney qi 下元不固 肾气亏虚 ,封藏失职 ,固摄无权的病理变化 70
+
+--- 第 75 页 ---
+GB/r 20348-2006
+11.10.1.5。1.2 肾不纳气 failure Of kidney to receive qi 肾气虚损.摄纳肺气功能减退 ,肺气逆上的病理娈化 11.10.1.5.2 肾阳虚 kidney yang deficiency 肾阴不足 命门火衰 阴气虚衰 ,温煦失职 ,虚寒内生 ,气化无权的病理娈化 11.10。1.5.3 肾虚水泛 kidney insufficiency with water diffusion 肾阴虚衰 ,气化无权 ,水湿泛滥的病理娈化 11.10。1.5.4 肾阴虚 kidney yin deficiency 肾阴不足 阴液亏损.肾失滋养 ,虚热内扰 ,葚则阴虚火旺的病理娈化 11.10.1.5.5 相火妄动 frenetic stirring 0f ministerial fire 肝肾阴虚.相火偏亢.火性冲逆的病理娈化 11.10。1.5.6 肾精不足 kidney essence insufficiency 阴精亏虚 ,肾失所藏 ,功能减退而生长发育迟缓 ,生殖功能减退.血液亏虚的病理变化 11.10.1.5.7 精脱 CSSCICe prostration 肾精亏损 ,葚则脱失 ,官窍失养的病理娈化 11.10.1.5.8 膀胱湿热 dampness-heat in bladder 湿热蕴结 ,膀胱气化不利的病理变化 11.10.1.5.9 热结膀胱 heat accumulalion in bladder 瘀热相搏.结于少腹.上扰心神的病理娈化 11.10.1.5.10 膀胱虚寒 deficiency-cold of bladder 肾阴虚衰,虚寒内生 ,膀胱气化功能减弱的病理娈化_ 11.10.1.5。11 膀胱气闭 bladder qi blockage 膀胱气化不利.气机壅闭而致癃闭的病理娈化 11.10.2 脏腑相兼病机 combined zang-fu visceral pathogenesis 脏腑关系失调的病娈机制 11.10.2.1 心肺气虚 heart-lung qi deficiency 心气与肺气俱虚 ,血行无力 ,宣降失常的病理娈化
+
+--- 第 76 页 ---
+GB/I 20348-2006
+11.10.2.2 心脾两虚 insufficiency Of both heart and spleen 心脾气血阴阴亏损 ,以血不养心.运化失职为著的病理娈化_ 11.10.2.3 心肝火旺 blazing 0f heart-liver fire 心肝邪热炽盛.循经上炎 ,躁扰神明 ,灼伤脉络的病理娈化 11.10.2.4 心肝血虚 heart-liver blood deficiency 血液亏虚 ,心血虚少 ,肝血亦亏 ,头目 _筋脉 ,爪甲 ,血海失养的病理娈化 11.10.2.5 心肾阴虚 heart-kidney yin deficiency 心肾阴液亏损 ,虚热内生 ,葚则为阴虚火旺而致心火上炎的病理娈化 11.10.2.6 心肾阳虚 heart-kidney yang deficiency 心肾阴气亏虚.虚寒内生.失于温煦.功能减退.气化失常 ,血行无力的病理娈化 11.10.2.7 心肾不交 non-interaction 0f heart and kidney 坎离未济 水火未济 肾阴亏虚 ,心阳独亢.水火未济的病理变化 11。10.2.8 水气凌心 isult Of water to heart 肾阴亏虚 ,气化无力 水液泛溢 ,上凌于心.抑遏心阳的病理娈化 11.10.2.9 水寒射肺 aftack Of lung by wafer-cold 肾阴亏虚 ,气化无力.水液泛溢 ,上逆犯肺.肺失宣降的病理娈化 11.10.2。10 心胃火燔 Outburst of heart and stomach fire 心营热盛,胃火烁津.心神不宁 ,津伤液燥的病理娈化 11.10.2.11 心胆气虚 heart-gallbladder qi deficiency 心气亏虚 ,胆虚气怯 ,心神不宁的病理娈化 11.10.2.12 肺脾两虚 insufficiency 0[ both lung and Spleen 肺脾气虚 肺气亏虚.脾气亦衰.肺失宣降 ,脾不健运的病理娈化 11.10.2。13 肺肾阴虚 lung-kidney yin deficiency 肺肾阴液亏虚.虚热内扰.甚则阴虚火旺 ,肺络灼伤 ,清肃失司的病理娈化 11.10.2.14 肺肾气虚 Iung-kidney qi deficiency 肺肾之气俱虚.肃降纳气无权的病理娈化 72
+
+--- 第 77 页 ---
+GB/r 20348-2006
+11.10.2.15 脾胃虚弱 spleen-stomach weakness 脾胃气虚 ,功能减退.升清降浊失常.化源匮乏的病理娈化_ 11.10.2.16 脾胃虚寒 deficiency-cold Of spleen and stomach 脾胃阴气亏虚 ,虚寒内生 ,功能减退的病理娈化 11.10.2。17 脾胃湿热 dampness-heat in spleen and stomach 湿热内蕴中焦.纳运升降失常的病理娈化 11.10.2。18 脾胃阴虚 spleen-stomach yin deficiency 脾胃阴液亏损.失于濡润.纳运功能减退 ,虚热内扰的病理娈化_ 11.10.2.19 脾肾阳虚 spleen-kidney yang deficiency 脾肾阴气虚衰.虚寒内生.健运失职.气化无权 ,以水谷不化 ,水液泛滥的病理娈化 11.10.2.20 肝火犯肺 attack 0f lung by liver fire 肝火炽盛.上逆犯肺.肺失肃降的病理娈化 11.10.2.21 肝气犯脾 atfack 0f spleen by liver qi 肝脾不调 肝气郁滞 ,横逆犯脾.脾失健运的病理娈化 11.10.2.22 肝气犯胃 atfack Of stomach by liver qi CNC 肝气郁滞.横逆犯胃.胃失和降的病理娈化 11.10.2.23 肝郁脾虚 liver depression with spleen insufficiency 肝失疏泄与脾气虚弱并见.肝气郁结.木不疏土.脾气虚弱.健运失职的病理娈化 11.10.2.24 肝胆湿热 dampness-heat in liver and gallbladder 湿热内蕴 ,熏蒸肝胆 ,疏泄失常 ,胆汁泛溢的病理娈化 11.10.2.25 肝胆实热 excessive heaf in liver-gallbladder 火热炽盛 ,蕴结肝胆 ,疏泄失职 ,阴热上冲的病理娈化 11.10.2.26 水不涵木 failure Of water to nourish Wood 肾阴亏虚 ,母病及子而致肝肾阴虚.肝阴偏盛,葚则肝风内动的病理娈化= 11.10.2.27 冲任不调 thoroughfare-conception meridian disorder 冲任二脉生理功能失调的病理娈化 11。10.2.28 冲任不固 thoroughfare-conception meridian insecurity 冲任损伤 ,气血双虚 ,固摄失职的病理娈化
+
+--- 第 78 页 ---
+GB/I 20348-2006
+11。10.2.29 热入血室 entering 0f heat into blood chamber 妇女经期或经后 ,邪热乘虚侵入血室 ,血热互结的病理娈化_ 11。10.2.30 热伏冲任 lodging Of heat in thoroughfare-conception meridian 邪热内伏于冲任二脉 ,迫血妄行的病理娈化 11.11 经络失调 meridian disorder 经络系统病理变化的统称 包括经络气血逆乱 经络气血郁滞.经络气血虚损 ,经络气血衰竭等 11.11.1 经气逆乱 meridian qi disturbance 经气升降出入失常 ,导致气血运行失调的病理娈化 _ 11.11.2 经气郁滞 meridian qi stagnation 经气运行涩滞不畅.使相互络属的脏腑气血运行阻滞的病理娈化 11.11.3 经气虚损 meridian qi deficiency 经气虚弱不足.使相互络属的脏腑气血虚衰的病理娈化 11.11.4 经气衰竭 meridian qi exhaustion 经气衰败而耗竭的危重病理娈化 11.12 六经病机 pathogenesis Of six meridians 太阳.阳明 ,少阳.太阴 少阴.厥阴六经病的病娈机制 11.12.1 太阳病机 pathogenesis Of taiyang meridian 风寒外袭.邪凑太阴.邪正交争于肌表的病娈机制 11.12.1.1 营卫不和 disharmony 0f nutrient-defensive qi 营失内守,卫失外固 ,营卫失于和谐而自汗出的病理娈化 ,包括卫强营弱和卫弱营强 _ 11.12.1.1.1 卫强营弱 strong defensive qi and weak nutrient qi 荣弱卫强 卫气亢奋 ,郁于肌表 ,内迫营阴 ,菅失内守而汗自出的病理娈化_ 11.12.1.1.2 L 卫弱营强 weak defensive qi and strong nutrient qi 卫气虚弱 ,肌表不固.营阴失守而汗自出的病理娈化 11.12.1.2 卫气不固 insecurity Of defensive qi 表气不固 卫阴虚衰 ,失于固表 ,腠理疏松的病理娈化 11.12.2 阳明病机 pathogenesis Of yangming meridian 74
+
+--- 第 79 页 ---
+GB/r 20348-2006
+邪入阴明.阴热亢盛,胃肠燥热的病理娈化_ 11.12.2.1 阳明燥热 dryness-heat in yangming meridian 邪热亢盛.充斥阴明.弥漫全身.消烁津液尚无实滞的病理娈化_ 11.12.2.2 阳明腑实 excessiveness Of yangming fu(viscus 二 邪热内盛 ,与肠中积滞搏结 ,劫伤津液 ,燥结成实而致的病理娈化 11.12.2.3 胃家实 stomach-intestinal excessiveness 病邪深入阴明 ,肠胃燥热亢盛 ,无形邪热充斥或邪热与肠中积滞搏结的病理娈化。 11.12.2.4 阳明虚寒 deficiency-cold of yangming meridian 胃阴虚衰 ,阴寒内盛.纳谷腐熟失司 ,胃失和降 ,浊阴上逆的病理娈化_ 11.12.3 少阳病机 pathogenesis Of shaoyang meridian 邪犯少阴 ,枢机不运.经气不利 ,殃及半表半里的病理娈化 11.12.3.。1 半表半里 half-exterior and half-interior 病邪已离太阳之表 ,未入阳明之里 ,而与正气分争表里之闻的病理娈化 11.12.3.2 邪郁少阳 stagnation 0f pathogen in shaoyang meridian 邪犯少阴.枢机不利.正邪分争于半表半里的病理娈化_ 11.12.4 太阴病机 pathogenesis 0f taiyin meridian 邪入太阴 ,脾阴虚衰.寒湿内生的病娈机制 11.12.4.1 太阴寒湿 cold-dampness in taiyin meridian 邪在太阴 ,脾胃阴虚 ,寒湿中阻的病理变化 11.12.4.2 太阴虚寒 deficiency-cold of taiyin meridian 邪在太阴 ,脾胃阴虚 ,虚寒内生的病理娈化 11.12.5 少阴病机 pathogenesis Of shaoyin meridian 邪犯少阴.病入心肾.心肾阴虚或心肾阴虚的病变机制 11.12.5.1 少阴热化 transformation 0f pathogen in shaoyin into heat 邪犯少阴.从阴化热.肾水亏于下.心火亢于上.心肾不交的病理娈化 11.12.5.2 少阴寒化 transformation of pathogen in shaoyin into cold 邪犯少阴 ,从阴化寒 ,心肾阴虚而阴寒内盛的病理娈化 11.12.6 厥阴病机 pathogenesis 0f jueyin meridian 邪入厥阴.阴阴对峙.厥热胜复.寒热夹杂的病娈机制
+
+--- 第 80 页 ---
+GB/I 20348-2006
+11.12.6。1 厥热胜复 preponderance of cold or heat 邪入厥阴.邪正交争 ,阴阴消长 ,寒热交替出现的病理娈化 11.12.6.2 热深厥深 the deeper the heat, the severer the limb coldness 厥深热深 邪热深伏.阴气内郁.阴阴之气不相顺接.热郁重而肢厥甚的病理娈化 11.12.6.3 热微厥微 the milder the heat。 the milder the limb coldness 厥微热微 邪热深伏.阴气内郁.阴阴之气不相顺接.热郁轻而肢厥微的病理娈化 11.13 卫气营血病机 pathogenesis Of defense-qi-nutrient-blood system 温病卫气瞢血病娈的机制 11.13.1 卫分病机 pathogenesis Of defense level 温病初起 ,温邪侵袭人体肌表 ,肺卫功能失调的病理娈化 属卫气营血病理演娈过程的表浅阶段 _ 11.13.1.1 邪郁肺卫 sfagnation 0f pathogen in lung-defense level 卫气郁阻 邪郁卫表 温邪袭表.伤及肺卫 ,卫气郁阻 ,肺气失宣的病理娈化 11.13.2 气分 qi level 温邪由卫入里 ,正邪剧争 ,里热亢盛.耗伤津液的病理娈化 11.13.2.1 热盛气分 exuberant heat in qi level 气分热盛 邪入气分 ,里热蒸腾 ,伤津耗液的病理娈化 11.13.2.2 Co 热炽阴伤 yin injury by blazing heat 邪入气分.里热壅盛,耗伤阴液而致热结阴亏的病理娈化 _ 11.13.3 卫气病 disease involving both defense and qi levels 表邪入里化热.气分热势巳盛而卫分病娈尚未消除的表里俱实的病理娈化 11.13.4 营分 nutrient level 温热邪气侵入气分与血分之闻 ,营热阴伤 ,扰于心神 ,热窜血络的病理娈化 11.13.4.1 热陷心包 invasion 0f pericardium by heat 热邪内陷 ,炼液为痰 ,痰热闭阻.扰乱神朋的病理娈化_ 11.13.4.2 心营过耗 over-consumption Of heart nutriment 76
+
+--- 第 81 页 ---
+GB/r 20348-2006
+温热邪气,伤及心瞢 ,耗伤阴血 ,灼伤津液的病理变化 11.13.4.3 营阴损伤 nutrient-yin injury 温热邪气 ,侵入瞢分.耗伤阴津的病理变化 11.13.5 气营两燔 blazing Of both qi and nutrient levels 气分与菖分邪热烘盛的病理娈化 11。13.6 气血两燔 blazing 0f both qi and blood Ievels 气分与血分邪热炽盛.扰及心神 ,灼伤血络.迫血妄行的病理娈化 11.13.7 卫营同病 disease involving both defense and nutrient levels 卫分病娈和菖分病娈并存的病理娈化 11.13.8 血分 blood level 温热邪气 ,侵人血分 ,动血耗血 ,瘀热内阻的病理变化 11.13.8.1 热入血分 entering 0f heat into blood level 温热邪气 ,侵人血分 ,迫血妄行 ,热瘀交结 ,内扰心神 ,伤阴动风的病理娈化。 11.13.8.2 血分瘀热 stagnation 0f heat in blood level 温热邪气.深入蒈血 ,瘀热互结的病理娈化 11.13.8.3 血分热毒 heat-toxin in blood level 热毒深陷血分 ,耗血伤阴 ,甚则蒙蔽神明 ,危及生命的病理娈化 _ 11.14 三焦病机 pathogenesis Of triple energizer 温病上.中 ,下三焦病娈的机制 11.14.1 上焦湿热 dampness-heat in upper energizer 湿热侵袭上焦.困遏卫阴 ,肺失宣降的病理娈化 11.14.2 中焦湿热 dampness-heat in middle energizer 湿热病邪传人中焦 ,困阻脾胃 ,脾失健运的病理娈化 11.14.3 下焦湿热 dampness-heat in lower energizer 湿热流注下焦大肠.膀胱.气机阻滞.气化失司的病理娈化 11.14.4 三焦湿热 dampness-heat in triple energizer 湿热弥漫 ,累及上.中 ,下三焦的病理娈化
+12 养生预防类 health preservation and disease prevention
+12。1 养生 health preservation
+
+--- 第 82 页 ---
+GB/I 20348-2006
+研究增强体质.提高健康水平.预防疾病以及延缓衰老 ,延年益寿的理论 12。1.1 天年 nafura/ life span 人的自然寿命 12.1.2 衰老 SCICSCCICC 随着年龄的增长 ,机体脏腑组织幂官的生理功能全面地逐渐地降低的生命过程。 12.2 预防 prevention 研究防止疾病发生和发展的理论= 12.2.1 治未病 preventive treatment 预防疾病 ,早期洽疗.防止传娈。 12.2.1.1 未病先防 disease prevention first 在疾病未发生之前.采取各种预防措施 ,增强机体的正气.消除有害因素的侵袭.以防止疾病的 发生。 12.2.1.2 既病防娈 prevention of progress of disease 疾病发生之后 ,应早期诊断 ,早期治疗 ,以防止疾病的发展和传娈 12.3 L4 未病 health Or subhealth condition 健康或健康与疾病之闻的生命过程
+13 治则类 therapeutic principle
+13。1 治则 therapeutic principle 治疗疾病必须遵循的基本原则 13。1.1 治病求本 treatment 0f disease in terms 0f root cause 治疗疾病必须探究疾病的病机而确定治则与治法 13.2 正治 rouline treatment 逆治 与反治相对。 与证候性质相反的治疗原则 ,包括寒者热之 热者寒之 虚者补之 实者泻之。 13.2.1 寒者热之 treating coldness with heat 用温热方药或具有温热功效的措施而治疗寒性病证的原则 13.2.2 热者寒之 treating hotness with coldness 用寒凉方药或具有寒凉功效的措施而治疗热性病证的原则 13.2.3 虚者补之 treating deficiency with reinforcement 78
+
+--- 第 83 页 ---
+GB/r 20348-2006
+虚则补之 用补益方药或具有补益功效的措施而治疗虚性病证的原则 13.2.4 实者泻之 treating exCCSS with expelling 实则泻之 用攻伐方药或具有攻伐功效的措施而治疗实性病证的原则 13.3 反治 freatment contrary t0 rouline 从治 与正治相对。顺从疾病假象性质的治疗原则 包括寒因寒用.热因热用.塞因塞用.通因通用 13.3。1 寒因寒用 treating coldness wifh coldness 用寒凉方药或具有寒凉功效的措施而治疗真热假寒证的原则 13.3.2 热因热用 treating hotness wifh hotness 用温热方药或具有温热功效的措施而治疗真寒假热证的原则 13.3.3 塞因塞用 treating stuffiness with tonic 用补益.固涩方药或具有补益.固涩功效的措施而治疗真虚假实证的原则 13.3.4 通因通用 treating diarrhea with pursatives 用通利方药或具有通利功效的措施而治疗真实假虚证的原则 13.4 标本缓急 symptom, root-cause non-urgency and urgency 应用标本关系分析病证的主次先后 ,轻重缓急而确定治疗步骤的原则 13.4.1 急则治标 treating symptom for urgency 与缓则治本相对 标病危急 ,先治其标 ,标病愈后再洽本病 _ 13.4.2 LC 缓则治本 treating root cause for non-urgency 与急则治标相对。病势缓和 ,病情缓慢 ,先治其本.本病愈而标病自除 13.4.3 标本同治 treating both symptom and roof cause 标病与本病并重应治标与治本兼顾 13.5 扶正祛邪 strengthening healthy qi and eliminating pathogen 扶正与祛邪的总称 = 13.5。1 扶正 strengthening healthy qi 扶正固本 用扶持助长机体正气的措施.使正气充足以消除病邪 ,恢复健康 79
+
+--- 第 84 页 ---
+GB/I 20348-2006
+13.5.2 祛邪 eliminating pathogen 用驱除病邪的措施 ,使邪去正复.恢复健康。 13.5.3 先补后攻 elimination after reinforcement 正虚而邪实.正气虚衰难以耐受攻伐 ,应先扶正后祛邪 13.5.4 先攻后补 reinforcement after elimination 邪盛而正虚 ,正气尚耐攻伐.应先祛邪后扶正 13.5.5 攻补兼施 simulfaneous elimination and reinforcement 虚实错杂且正虚邪实相当.应扶正与祛邪兼顾 13.6 同病异治 different treatments for the same disease 疾病相同.证候各异.采取不同的方法治疗 13.7 异病同治 same treatment for different diseases 疾病不同.证候相同.采取相同的方法治疗 13.8 因时制宜 treatment i accordance with time 根据四肘气候的阴阴消长娈化丽采取适宜的治疗方法 13.9 因地制宜 treatmenf in accordance with place 根据地域环境的差异而采取适宜的治疗方法 13。10 因人制宜 freatment i accordance with individual 根据病人的个体差异而采取适宜的治疗方法 13.11 调整阴阳 adjustment 0f yin-yang 根据机体阴阴盛衰的娈化而损其有余或补其不足 ,使之重归于和谐平衡 13.11.1 阳病治阴 treafment Of yin for yang disease 阴虚而致虚热之证 ,治宜滋阴以抑阴或阴分病可从阴论治 13。11.2 阴病治阳 treatment Of yang for yin disease 阴虚而致虚寒之证 ,洽宜扶阴以制阴或阴分病可从阳论洽 13。11.3 阳中求阴 treating yin for reinforcing yang 根据阴阴互根理论 ,治疗阴虚之证宜滋阴之中佐以扶阴 13.11.4 阴中求阳 treating yang for reinforcing yin 根据阴阴互根理论 ,治疗阴虚之证宜扶阴之中佐以滋阴 80
+
+--- 第 85 页 ---
+GB/r 20348-2006
+13.11.5 从阴引阳 treating yin for yang disorder 病在阴而洽其阴 针法原则 从阴分引出阴分的邪气或正气。 13。11.6 从阳引阴 treating yang for yin disorder 病在阴而治其阴 针法原则 从阴分引出阴分的邪气或正气。 13.12 调和气血 regulation 0f qi-blood 根据气和 /或血及其相互关系的失调丽补虚泻实.使之气血神和 13.12。1 气病治血 treating blood for qi disorder 气血互相维附 气病血亦病.治气必兼理血 13.12.2 血病治气 treating qi for blood disorder 气血相依 ,血病气亦病.治血必兼理气。 13.13 虚者补其母 reinforcing mother-element in deficiency condition 根据五行相生和五脏母子关系理论 ,五脏虚证可补其属母(生我)之脏以治 13.14 实者泻其子 reducing child-element in excess condition 根据五行相生和五脏母子关系理论.五脏实证可泻其属子(我生)之脏以治 13.15 脏病治腑 treating fu for zang viscus disease 脏腑相合.脏病可治其相合之腑 13.16 腑病治脏 treating Zang for fu viscus disease 脏腑相合.腑病可治其相合之脏 13.17 上病下取 treating lower portion for upper disorder 与下病上取相对 ,与病气上下相反的治疗原则 ,病娈偏于上而治其所在部位以下的脏腑 _ 13。18 下病上取 treating upper portion for Iower disorder 与上病下取相对 ,与病气上下相反的治疗原则 ,病娈偏于下而治其所在部位以上的脏腑
+14 五运六气类 five circuits and six qi
+14.1 运气学说 theory O[ circuit-qi 在中医整体观念指导下,以阴阴五行为基础 ,运用夭干地支等符号作为演绎工具.来研究气候变化 及其与人体健康和疾病关系的学说。 14.2 五运六气 five circuits and six qi 81
+
+--- 第 86 页 ---
+GB/I 20348-2006
+五运与六气合称。用以代表不同年份和不同节气的气候特征。其演绎方法为甲 ,乙 丙丁戊巳, 庚.辛 ,壬癸十夭千以定运 ,子 丑寅.卯 辰 巳 午未 申 酉戌 亥十二地支以定气。 14.2.1 五运 five circuils 木运 ,火运 ,土运 金运 ,水运的合称。木 ,火 ,土 ,金 ,水五行之气在夭地间的运行娈化。 甲 ,乙 丙 丁戊 已 庚 辛 壬癸十夭千以定运。 14.2.2 六气 six qi 自然界风 _暑(热).湿.燥.火 寒六种正常气候。子 _丑 _寅 _卯 ,辰 巳.午 _未 申 ,酉 戌 亥十二地支 以定气。 14.3 干支甲子 designation 0f sixty-year cycle by heavenly stems and earthly branches 十天干 ,十二地支以及干和支相配的六十甲子的统称 是古代计算年 ,月 ,月 ,时和方位以及推算五 运六气娈化的代表符号 14.3.1 夭干地支 heavenly stems and earthly branches 千支 夭干与地支的合称。用以纪年.月.日和方位的符号 ,并在运气学说中说明五运与六气的盛衰。 14.3。1.1 夭干 heavenly stems 十天干 十干 甲 ,乙丙 丁戊巳.庚辛 壬癸的总称 _ 14.3.1.2 地支 earthly branches 十二支 十二地支 CN 子 丑 寅.卯 辰 巳 午 未 申 ,酉 戌 亥的总称 14.3.1.3 月建 Count 0f months 正月建寅 ,二月建卯 ,三月建辰,四月建巳 ,五月建午 ,六月建未 ,七月建申 ,八月建酉 ,九月建戌 十 月建亥.十一月建子 十二月建丑的总称。十二个月与十二地支相互配合.十二支分别纪月,一岁十二个 月 ,每月各建一支。 14.3。1.4 甲子 sixty-year Cycle 六十甲子 天干与地支相互配合 天干始于甲 ,地支始于子.按干支顺序循环相配,从甲子始依次推算到癸亥。 共成甲子,乙丑 丙寅等六十次.便称为一周或一个甲子 六十甲子 用以表示年.月.日_肘的次序 ,周而 复始 ,循环使用。今之夏历的年和月仍用干支甲子= 14.4 天干纪运 designation Of circuit by heavenly stems 十干统运 十干纪运 82
+
+--- 第 87 页 ---
+GB/T 20348-2006
+十天干配合五运。十天干分成甲乙 丙丁,戊己 ,庚辛 ,壬癸五对分别配五行为甲乙属木 ,丙丁属火, 戊己属土 ,庚辛属金 ,壬癸属水。 14.4.1 岁运 circuif 0f year 大运 中运 统管每年全年的五运之气。其推算方法是甲己土运 ,乙癸金运 ,丙辛水运 ,丁壬木运.癸戊火运。如 甲子年 ,甲己土运 ,故是年大运为土。 14.4.2 主运 domination in circuit 五运之气分主于_年春.夏.长夏.秋 ,冬一个运季的岁气。主运分五步 ,分主五个运季。每个运季 的肘间为七十三月零五刻。主运的推算 ,从每年大寒月始 ,按五行相生的次序推移 ,始于木而终于水 ,即 木为初运 ,火为二运 ,土为三运 ,金为四运 ,水为五运。年年如此 ,固定不娈 < 14.4.2.1 五音建运 designation Of circuit in five notes 五运演绎法把角.徵.宫,商.羽五音分别建立于五运之中 ,以角音属木 ,建于木运;徵音属火.建于火 运;宫音属土 ,建于土运;商音属金 建于金运;羽音属水 ,建于水运 并用其代表五运 ,来推求各运的太 过和不及。 14.4.2.2 太少相生 mufual promotion between heavenly stems 0f yin-yang 五运的十干分阴阴 ,阴干为太.阴干为少 ,五运各步以五行相生为序 甲己土宫音 ,阴土甲为太宫, 阴土己为少宫;乙庚金商音 ,阴金庚为太商 ,阴金乙为少商;丙辛水羽音 ,阻水丙为太羽 ,阴水辛为少羽; 丁壬木角音.阴木壬为太角.阴木丁为少角;戊癸火徵音 ,阴火戊为太徵 ,阴火癸为少徵。太为有余 ,少为 不足。十干分阴阴 ,五音分太少 太少相生 ,即阴阴相生之意 14.4.2.3 五步推运 circuif calculation by five steps 推算每年主运.客运五步是太(太过)或是少(不及)的方法 其方法是:无论何年 ,总是从年干的属 太属少 ,逐步上推至初运木角而得 14.4.3 客运 subordination 0f circuit 以大运为初运而分别主管-年五季的五运之气。是每年五个运季中的特殊岁气娈化 ,每岁有娈更 _ 各季有不同 ,如客之来去= 其推算方法是以值(当)年大运为初运 ,循五行次序 ,太少相生 ,十年之内 ,年 年不同.十年一周 ,轮遍十千 ,终而复始= 14.5 地支纪气 designation Of qi by earthly branches 十二支纪气 十二支化气 十二地支配合六气。子午少阴君火 ,丑未太阴湿土 ,寅申少阳相火 ,卯酉阳明燥金 ,辰戌太阳寒水, 己亥厥阴风木。 14.5.1 六元 six essenfials 风 寒.湿.燥.君火.相火等配主气六步之气的总称。初之气配厥阴风木 ,二之气配少阴君火 ,三之 气配少阴相火 ,四之气配太阴湿土 ,五之气配阴明燥金 ,六(终)之气配太阴寒水。六气又以三阴三阴为 Gl 83
+
+--- 第 88 页 ---
+GB/I 20348-2006
+主结合十二地支来说明和推算每年气候的一般变化和特殊娈化 ,每年的六气分主气和客气,主气用以述 其常 ,客气用以测其娈 主气与客气相合为客主加临 ,用以分析复杂的气候变化。 14.5.2 风化厥阴 wind matching jueyin 六气分阴阴 ,风气主厥阴 14.5.3 热化少阴 heat matching shaoyin 六气分阴阴 ,热气主少阴 14.5.4 湿化太阴 dampness matching taiyin 六气分阴阴 ,湿气主太阴 14.5.5 燥化阳明 dryness matching yangming 气分阴阴 ,燥气主阴明 14.5.6 寒化太阳 cold matching taiyang 六气分阴阴 ,寒气主太阴 14.5.7 正化 point 0f movement 六气正当其主令之时位所化。 如壬申,壬寅年 ,少阴相火司天 ,厥阴风木在泉 ,中运为太角木运太 过 ,司天之气为热化 ,在泉与中运之气为风。凡不出现胜气.复气,尚为平气者 ,即为正化。 十二地支化生六气的机制 ,与对化相对而言。十二支化气,生六气本气,当其本位而化。十二地支 中的寅卯辰位于东方 ,己未午位于南方 ,申酉戌位于西方 ,亥子丑位于北方。 如厥阴风木 ,木生于亥.故 厥阴正化于亥而对化于己 ,故己亥年同为厥阴风木司天。 14.5.8 对化 opposite point 0f movement 十二地支化气的机制.与正化相对而言 十二地支化气于本位相对而化 如己亥均为厥阴风木 ,但 亥位北方 ,北方属水 ,水能生木 ,木生于亥 ,亥为厥阴风木的正化 但己位南方 ,与亥相对 ,己为厥阴风木 的对化。所以己亥同化厥阴风木。 14.6 主气 dominant qi 主时之气 风 寒.湿.燥 ,君火.相火等主时之气的统称。用以说明-年的正常季节性气候娈化。其推算方法 是把-年二十四节气(立春 ,雨水 惊蛰.春分 清明.谷气 立夏.小满 ,芒种 ,夏至.小暑.大暑.立秋.处 暑 闫露.秋分 寒露.霜降.立冬.小雪.大雪.冬至.小寒.大寒)分属六气六步之中 ,从每年大寒日开始计 算.约15.21天为一个节气,四个节气为一步 ,每一步为 60 日叉87.5刻 ,六步为一年。年年如此= 14.7 客气 subordinate qi 主气的对称 ,是各年气候的异常娈化 其年年有转移 ,与主气之固定不娈有别。客气分司天之气, 在泉之气.左右四闻气六步。客气六步次第 ,以一阴厥阴风木 ,二阴少阴君火 ,三阴太阴湿士 ,一阴少阴 相火.二阴阴明燥金,三阴太阳寒水为序.再配以十二地支 ,六气和五行 ,进行推算之。六气六年一循环 , 地支十二年一循环 ,周而复始 ,六十年地支轮用五周 ,六气循环十周 84 L
+
+--- 第 89 页 ---
+GB/T 20348-2006
+14.7.1 司夭在泉 celestial control and terrestrial effect 值年客气在这-年中主事的统称。包括主管每年上半年的司天之气和主管每年下半年的在泉 之气。 14.7.2 司天 Celestial control 司天之气 客气中主司上半年气候.物候等娈化的主岁之气。 14.7.3 在泉 terrestrial effect 在泉之气 客气中主司下半年气候.物候等娈化 ,与司天相对之气。 14.7.4 间气 qi af sides 左右闻气 客气中在司天之气和在泉之气左右的气。司天之气的左闻右闻和在泉之气的左间右间 ,合之为四 闻气。 14.7.5 迁正 enthronement 上-年的司天左闻今年迁移为司天三之气,以及上一年的在泉左间今年迂为在泉行令 _ 14.7.6 退位 abdication 司天和在泉之气的退移 上一年的司天之气退居今年司天之右闻 ,以及上一年在泉退居今年在泉 之右间 = 14.8 客主加临 join 0f subordinate qi to dominant qi 每年轮值的客气六步 ,分别加在年年不娈的主气六步之上。用以推测气候及疾病娈化= 其推算方 法为以值年司天的客气加临于主气的三气之上。 14.9 运气相合 combination 0f circuit and qi 五运与六气在运用上的相互结合 天干取运 ,地支取气,天干与地支的配合代表着运与气的结合_ 14.9。1 运气盛衰 rise and fall 0f circuit and qi 运和气盛衰的合称。根据运和气的五行生克关系而测定。包括运盛气衰和气盛运衰。 14.9.1.1 运盛气衰 rise 0f circuit and fall 0f qi 在运气盛衰中.运生气或运克气。如辛亥年的年干是辛 ,丙辛化水 ,故辛亥的大运是水运。辛亥年 的年支是亥 ,己亥厥阴风木 ,故辛亥年的值年司天之气便是风木。水生木 ,运是水运 ,司天之气是风木 , 故为运生气。因此 ,辛亥年便为运盛气衰。 14.9.1.2 LAC 气盛运衰 rise 0f qi and fall Of circuit 在运气盛衰中 ,气生运或气克运 _ 如己亥年的年千是己 ,甲己化土 ,所以己亥年的大运是土运。己 亥年的年支是亥.己亥厥阴风木.故己亥年的值年司天之气便是风木。木克士 ,运为土运 ,司天之气为风 85
+
+--- 第 90 页 ---
+GB/I 20348-2006
+木 ,故为气克运 因此 ,己亥年为气盛运衰。 14.9.2 五运之气 qi of five circuit 五运太过 不及和平气的总称。 14.9.2.1 运气太过 hyperactivify Of circuit qi 五运之气盛而有余 = 甲 丙 戊 庚 壬为五阳干 凡阴干之年 ,均属运气有余.为太过 14.9.2.2 运气不及 hypoactivity Of circuit qi 五运之气衰而不足。 乙丁己.辛 ,癸为五阴千。 凡阴干之年 ,均属运气不足 ,为不及。 14.9.2.3 平气 normal circuit qi 五运之气,运太过而被抑或运不及而得助.既非太过.又非不及= 14.9.3 运气同化 assimilation Of circuif and qi 五运与六气同类化合 包括天符 ,岁会.同天符.同岁会和太乙天符 = 14.9.3.1 夭符 celestial correspondence 岁运之气与司天之气的五行属性相符合的运气同化 即每年的值年大运与同年的司天之气在五行 属性上相同 14.9.3.2 岁会 convergent year 岁运之气与年支之气的五行属性相符合的运气同化 即每年值年大运与同年年支之气的五行属性 相同。 14.9.3.3 同天符 same celestial correspondence 年干与年支均属于阴.同时值年大运又与在泉之气的五行属性相同的运气同化 14.9.3.4 同岁会 iso-convergenf year 年干与年支均属于阴.同时值年犬运又与同年在泉之气的五行属性相同的运气同化。 14.9.3. 5 太乙天符 celestial correspondence in convergent year 既逢天符 ,又为岁会的运气同化 _ 即值年大运与司天之气年支的五行属性相同的运气同化 14.10 标本中气 human-heavenly-medial qi 在运气学说中 ,标气本气与申气的总称 = 以阴阴六气的理论 ,研究天之六气与人体六经之间的关 系.说明人与天地形气相感的规律以确定治疗原则 14.10.1 本气 heavenly qi 在标本申气中 ,风热 ,湿 ,燥.寒 ,火等天之六气。 14.10.2 标气 human qi 在标本中气中 ,入体少阳 ,太阳 阳明.少阴.太阴.厥阴等三阴三阳六经之气。 86
+
+--- 第 91 页 ---
+GB/T 20348-2006
+14.10.3 中气 medial qi 在标本中气中.本气之下.标气之上 ,界于标本之间之气。 14.10.4 标本从化 correspondence between human and heavenly qi 风.热 湿 ,火.燥.寒六气的正常化生与标本申气之闻的相应关系。 14.10.4.1 Car 标本气 identical nature Of human and heavenly qi 在标本申气中 ,本气与标气的阴阴属性相同 少阴本火而标阴.太阴本湿而标阴.二者的本气与标 气的阴阴属性一致。故少阴 ,太阴皆从本化 = 其中见之气 ,厥阴.阴明也从本气而化 14.10.4.2 标本异气 different nature Of human and heavenly qi 在标本中气中 ,本气与标气的阴阳属性各异。少阴本热而标寒 ,太阴本寒而标阳 ,二者的本气与标 气的阴阴属性有别 故或从本化.或从标化 _ 少阴君火 ,从本化热 ,从标化寒;太阴寒水 ,从本化寒 ,从标 化热 少阴之中 ,太阴寒水;太阴之中 ,少阴君火。同于本而异于标 ,同于标而异于本。申气与标本之气 有水火阴阻之殊.标本申气皆不同化。故少阴.太阴或从本或从标 _ 14.11 胜复 domination and retaliation 五运六气中胜气与复气的关系 其胜复规律为凡有胜 ,后必有复 ,以报其胜 胜甚则复甚 ,胜微则 复微。 14.11.1 胜气 dominant qi 五运六气中偏胜之气。 14.11.2 复气 retaliatory qi 五运六气中偏旺之气的所不胜之气。
+
+--- 第 92 页 ---
+GB/I 20348-2006
+参 考 文 献
+[1]李经纬 ,区永欣等.中医大辞典.北京:人民卫生出版社,1995. [2]李振吉.中医药常用名词术语辞典.北京:中国中医药出版社 ,2001. [3]夏征农.大辞海(医药科学卷).上海:上海辞书出版社 ,2003. [4]北京中医学院.内经释义.上海:上海科学技术出版社,1964. [5]印会河.中医基础理论.上海:上海科学技术出版社 ,1984. [6]孙广仁中医基础理论.北京:中国中医药出版社 ,2003. [7]王新华.中医学基础.上海:上海科学技术出版社 ,1995. [8]李德新.实用中医基础学.沈阳:辽宁科学技术出版社,1985. [9]李德新.中医基础理论.北京:人民卫生出版社 ,2001. [10]王洪图。内经讲义.北京:人民卫生出版社 ,2002. [11]王庆其。内经选读.北京:中国中医药出版社 ,2003. [12]任应秋.运气学说.上海:上海科学技术出版社 ,1960. [13] 国家质量技术监督局. GB/I 1.1一2000 标准化工作导则 笫1部分:标准的结构和编写规则. 北京:中国标准出版社 ,2001. [14] 国家质量技术监督局. GB/I 10112-1999 术语工作 原则与方法。北京:中国标准出版 社,2000. [15] 国家质量监督检验检疫总局. GB/T 20001.1一2001 标准编写规则 第1部分:术语.北京:中国 标准出版社,2002. [16] 国家质量技术监督局. GB/I 15237.1一2000 术语工作 词汇 笫1部分:理论与应用.北京:中 国标准出版社 ,2001. [17] 国家技术监督局. GB/I 16785 术语工作 概念与术语的协调.北京:中国标准出版社,1997. [18]码志伟。现代术语学引论.北京:语文出版社,1997.
+
+--- 第 93 页 ---
+GB/r 20348-2006
+汉语拼音索引
+娈蒸: 辨证论治一 辨证求因
+标本从化:. 标本缓急 6.9.5.15.2 标本同气:- 标本同治 6.9.5.10 标本异气一 6.7.3.1 标本中气:~ 标气: 表寒 11.12.3.1 表寒里热 表里病机 6.6.8 表里寒热 11.10.1.5.11 表里俱寒 6.6.8.2 表里俱热 11.10.1.5.8 表里俱实 11.10.1.5.10 表里俱虚 6.6.8.1 表里同病 表里虚实 6.7.5 表气不固 6.7.5.1。2 表热 6.7.5.1.1 表热里寒 6.7.5.1.3 表实 6.7.5.4.1.3 表实里虚 10.4.2 表虚 表虚里实 10.4.42
+八廓
+自睛 百骸-
+半表半里.
+膀胱:一 膀胱气闭 膀胱气化:. 膀胱湿热 膀胱虚寒 膀胱主藏津液-
+胞宫 胞络 胞脉: 胞门 胞衣 暴喜伤心
+11.12.1.2 11.6.1.2
+11.6.3.2 11.6.2.1
+悲忧伤肺 悲则气消 背
+禀赋:. 禀赋不足一 病机 病机类 病机学说 病理产物 病理体质一 病起过用 病因 病因类
+鼻隧 鼻翼- 鼻柱 鼻准.
+
+--- 第 94 页 ---
+GB/I 20348-2006
+病因学说
+大怒伤肝 大实有羸状 大运
+不内外因
+带脉
+仓廪之本 藏精气而不泻-
+胆. 胆经郁热 胆气:一 胆虚气怯 胆郁痰扰 胆汁. 胆主决断.
+11.10.1.4.14 6.6.4.1
+承浆一
+11.10.1.4.13
+11.10.1.4.15
+齿 炽阴伤-
+冲脉 冲任不固 冲任不调 重阴必阴- 重阴必阴-
+地气:. 地支 地支纪气 Go
+11.10.2.28 11.10.2.27
+14.3.1。2 14.5
+督脉 毒 独阴不长.
+传导之官:一 传化物而不藏 传化之腑
+对化
+从阴引阴一 从阴引阴- 从洽
+13.11.5 13.3
+耳一 耳郭.
+腠理:一
+卒发
+发病
+反洽
+大肠 大肠塞结 大肠热结 大肠湿热 大肠虚寒 大肠液亏 大肠主传导 大肠主津 大腹- 90
+11.10.1.2.14 11.10.1.2.13 11.10.1.2.15 11.10.1。2.17 11.10.1.2.18 6。6.7.1
+房劳 房劳过度
+10.6.1.3 10.6。1.3
+肥膏肉人. 肥人: 肺 肺藏魄 肺朝百脉.
+
+--- 第 95 页 ---
+GB/r 20348-2006
+肺合大肠 肺合皮毛 肺华在毛 肺开窍于鼻 肺络损伤 肺脾两虚 肺脾气虚 肺气:一 肺气不宣 肺气不足 肺气上逆 肺气虚寒一 肺气虚- 肺肾气虚 肺肾相生 肺肾阴虚 肺失清肃一 肺司呼吸- 肺为华盖 肺为娇脏 肺为水之上源 肺为贮痰之幂 肺恶寒 肺系一 肺系病机 肺阴 肺阴虚: 肺阴 肺阴不足 肺阴虚- 肺志悲 肺主鼻 肺主皮毛 肺主气: 肺主声- 肺主肃降: 肺主涕 肺主通调水道一 肺主行水- 肺主宣发 肺主治节
+风寒袭肺- 风化厥阴 风轮 风热 风热犯肺- 风(易)伤阳位 风胜则动 风湿 风为百病之长 风邪 风性开泄 风性主动 风燥
+11.10.1.2.7
+6.5.8.14 6.5.8.15
+6.9.5.15.1.4
+11.10.1.2。10 11.10.2.12 11.10.2.12 6.5.8.1
+11.10.1.2.6
+10.2.1.2 10.2.1.3
+11.10.1.2.4 Le 11.10.1.2.1
+11.10.1.2.5.1
+11.10.1。2.2 11.10.1.2.1
+6.5.8.21 11.10.2.13 11.10.1.2.5 6.5.8.5.1
+伏邪 扶正 扶正固本 扶正祛邪 浮络 辅骨 腑病治脏一 腑输精于脏- 复发 复气: 腹
+13.5.1 13.5.1
+11.10.1.2.2 6.5.8.2
+11.10.1.2.3
+千支甲子 肝 肝藏魂 肝藏血 肝胆湿热 肝胆实热 肝风内动 肝风内动 肝合胆. 肝华在爪一 肝火犯肺 肝火上炎一 肝经风热- 肝经湿热 肝经郁热一
+11.10.1。2.3 6.5.8.17.1
+6.5.8.5.2 6.5.8.7
+11.10。1.4.12 6.5.10.16
+6.5.8.8.2 6.5.8.8
+11.10.2.20 11.10.1.4.7
+11.10。1.4.8
+11.10。1.4.10
+风寒
+11.10.1.4.9
+
+--- 第 96 页 ---
+GB/I 20348-2006
+肝开窍于目.. 肝气 肝气不足 肝气犯脾 肝气犯胃 肝气横逆一 肝气虚- 肝气郁结一 肝脾不调 肝肾同源 肝体阴用阴 肝为刚脏 肝为泪- 肝恶风- 肝系 肝系病机一 肝血 肝血不足- 肝血虚- 肝阴 肝阳化风 肝阴上亢 肝阴虚 肝阴 肝阴不足- 肝阴虚 肝虚寒- 肝郁脾虚 肝志怒 肝主筋- 肝主谋虑 肝主目. 肝主升发 肝主疏泄
+6.5.10.13.1
+攻补兼施
+11.10.1.4.1 11.10.2.21 11.10.2.22 11.10.1.4.6 11.10.1.4.1 11.10.1.4.5 11.10.2.21
+孤腑 孤阴不生 孤脏 骨 骨度 骨解 骨空 骨髓 骨为干 骨之余-
+4.7.1 6.3.3
+6.7.3.20 6.7.3.19
+6.5.10.15 C 6.5.10.5
+怪病多痰
+11.10.1.4 6.5.10.2 11.10.1.4.2 11.10.1.4.2
+关阖枢.. 官窍.
+过劳 过逸
+10.6.1 10.6.2
+11.10.1.4.11
+11.10.1.4.4
+寒则气收 寒化太阴 寒热错杂 寒热失调 寒热真假 寒胜则痛 寒湿困脾- 寒痰 寒邪 寒性凝滞 寒性收引 寒易伤阴 寒因寒用 寒者热之 汗孔:. 汗为心之液
+11.10.1.4.3
+14.5.6 11.5.5
+11.10.1.4.3
+11.10.1.4.4
+11.10.1.3.8
+睾 膏肓: 膏粱厚味 膏人
+6.9.11.1.3 6.8.4.3
+13.2.1 6.8.1.1.3 6.5.7.10.1
+10.5.3.1 9.2.6.2
+颃颡:
+根结 92
+毫毛:..
+
+--- 第 97 页 ---
+GB/r 20348-2006
+耗气伤津
+脊髓. 既病防娈
+合骨
+甲子
+黑睛
+间气 睑弦
+喉 喉关: 喉核: 喉为肺系 后天之精 后天之气 后阴
+交骨
+结石
+金乘木 金克木 金生水 金实不鸣 金水相生 金碎不鸣 金侮火 金形之人一 津. 津枯血燥 津能载气 津脱 津血同源 津液 津液之腑- 筋一 筋为刚- 筋之府一 筋之余-
+缓则治本
+11.10.1.2.12
+黄家.
+11.10.1.2.11 5.15.2
+会厌: 会阴
+火乘金 火克金 火逆 火热 火生土 火侮水 火邪 火形之人 火性炎上 火易动血 火易扰心 火易生风 火郁
+茎 经别 经络'一 经络类: 经络失调- 经络现象 经络学说一 经脉.一 经气:. 经气逆乱: 经气衰竭.
+6.9.11.1.1 8.11
+肌腠 肌肉 急则治标 脊
+
+--- 第 98 页 ---
+GB/I 20348-2006
+经气虚损 经气郁滞 经隧 惊恐伤肾 惊则气乱 精 精明之府 精气 精气夺则虚 精窍 精窒 精脱: 精血同源 颈骨'
+11.11.3 11.11.2 8.3
+髋骨 髁骨 骸骨
+10.4.5 10.4.5.2
+7.10 6.7.1.5 7.10.3 11.3.2 6.9.11.1.2
+劳复 劳力过度 劳神 劳神过度 劳逸失度 劳则气耗
+11.1.3.5.2 10.6.1.1
+6.5.11.5。2.2 11.10.1.5.7
+泪点 泪窍:
+炅则气泄
+九窍 酒客
+里寒 里热 里实 里虚 理法方药- 疠气
+11.6.2.3 11.6.2.4
+决渎之官 厥热胜复一 厥深热深- 厥微热微一 厥阴病机:
+12.12.6。2 12.12.6.3 11.12.6
+凉燥 两感
+君火:
+六腑 六腑以降为顺 六腑以通为用: 六经病机. 六气 六十甲子- 六淫 六元
+坎离未济
+亢害承制
+尻骨
+客气 客邪 客运 客主加临
+颅囟.
+络脉..
+恐则气下
+麻毒
+
+--- 第 99 页 ---
+GB/r 20348-2006
+脉
+脉气:一 脉舍神- 脉为血府-
+脑一 脑户 脑髓: 脑为髓海一
+毛际
+「nei 内(热)火 内风 内寒 内伤. 内伤病因 内生五气(邪)病机 内湿 内因 内燥
+眉棱骨.
+CN 泌别清浊-
+明堂 命门 命门火衰一
+11.10.1.5.2
+10.1.3.1.1 11.9.4
+膜原
+逆治
+母气 木乘土 木克土 木生火 木侮金 木形之人一 目 目胞 目纲 目窠 目眶 目内眦- 目锐眦~ 目上纲- 目上网- 目上弦- 目外眦- 目系: 目下纲- 目下网 - 目下弦- 目弦 眦
+怒则气上
+女子胞:
+疟邪
+皮部 皮肤: 皮毛. 脾 脾(胃)为气血生化之源一 脾不统血 脾不主时- 脾藏意 脾藏营- 脾合胃 脾华在唇 脾开窍于| 脾气:. 脾气虚: 脾气不足.
+11.10.1.3.5
+11.10。1.3.1
+11.10.1.3.1
+
+--- 第 100 页 ---
+GB/I 20348-2006
+脾肾阴虚 脾失健运- 脾旺不受邪 脾为生痰之源一 脾为涎 脾胃湿热 脾胃虚寒 脾胃虚弱 脾胃阴虚 脾恶湿 脾系一 脾系病机一 脾喜燥恶湿 脾虚生风 脾虚生痰 脾虚湿困- 脾虚下陷 脾阴.一 脾阴虚- 脾阻不振- 脾阴 脾阴虚- 脾阴不足: 脾志思 脾主后天 脾主肌肉 脾主日 脾主升清- 脾主四肢 脾主统血 一 脾主运化: 偏阴质- 偏阴质-
+奇恒之腑 奇经八脉 脐腹.
+11.10.1.3.4
+6.5.9.16 11.10.2.17 11.10.2.16 11.10.2.15 11.10.2.18 6.5.9.17
+气闭 气病治血 气不摄血 气分: 气分热盛 化:. 气化不利 气化无权 气机:一 气机不畅 气街: 气轮 气门: 气能摄津 气能摄血 气能生津 气能生血 气能行津 气能行血 气逆 气盛运衰 气失调 气随血脱 气随液脱 气脱 气为血帅 气陷 气虚 气虚血瘀 气虚中满 气血津液精类 气血两燔- 气血两虚 气血两虚质一 气血失调 气一元论- 气阴两虚 气营两燔: 气郁
+13.12.1 11.7.6
+11.10.1.3.9
+11.10.1.3。10 11.10.1.3.6 11.7.1.4.1 6.5.9.3
+6.9.5.15.1.3 6.8.1.1.3
+11.10.1.3.3
+11.10.1.3.3 6.5.9.2
+11.10.1.3.2
+11.10.1.3。2
+11.7.1 11.7.7 11.8.2.1
+平气
+11.13.6 11.7.3 9.6.7
+魄门
+七窍 七情所(内)伤 七伤 96
+10.4 10.6.4
+
+--- 第 101 页 ---
+GB/r 20348-2006
+气郁化火 气滞 气滞血瘀 气主煦之
+11.7.1.5。1.1
+任脉
+11.7.1.5.2 11.7.4
+肉轮 肉人:.
+6.9.5.15.1.1
+迁正 前阴
+14.7.5 6.9.11
+荣弱卫强.-
+11.12.1.1.1
+濡泻
+秋燥
+曲牙 祛邪
+塞因塞用
+三焦 三焦病机. 三焦湿热 三因 三因学说
+11.14.4 10.1.3.1
+染易
+山根. 善行数娈
+热闭 热遏 热伏冲任 热化少阴 热极生风 热结 热结膀胱一 热迫大肠 热扰神朋一 热入血分 热入血室 热深厥深- 热胜则肿 热盛气分 热痰 热微厥微 热陷心包 热邪 热因热用 热郁 热者寒之
+11.9.5.3 11.10.2.30
+伤津 伤津耗气 伤阴 伤阴 上病下取- 上寒下热 上横骨- 上焦: 上焦如雾一 上焦湿热 上焦主纳- 上热下寒 上燥则咳
+11.9.5.1 11.10.1.5.9 11.10.1.2.16
+11.4.5.1.1 13.17
+11.10.1。1.7
+11.13.8.1 11.10.2.29
+10.7.1.2 11.12.6.3 11.13.4.1 10.2.6.1 13.3。2
+少腹. 少火:. 少阴病机: 少阴之人- 少阴病机.- 少阴寒化. 少阴热化.
+11.9.5.2 13.2.2
+人中.
+
+--- 第 102 页 ---
+GB/I 20348-2006
+少阴之人:.
+肾志恐- 肾主耳- 肾主封藏 肾主骨 肾主技巧一 肾主纳气 肾主生殖 肾主水液 肾主先天
+6.5.11.15。1
+舌 舌背 舌本: 舌腹 舌根: 舌面 舌体 舌为心之苗 舌系- 舌质
+6.5.11.6 6.5.11.5.2
+6.9. 8.1 6.9.8.4 6.9.8.3
+6.9.8.4.2.1
+升降出人. 生之本 胜复. 胜气:一
+身之本 神膏 神水 神脏 肾 肾不纳气 肾藏精 肾藏志- 肾合膀胱- 肾华在发一 肾精 肾精不足一 肾开窍于耳 肾开窍于二阴一 肾气 肾气不固- 肾气虚- 肾气不足. 肾生骨髓- 肾为唾- 肾恶燥- 肾系病机一 肾虚水泛 肾阴 肾阴不足. 肾阴虚- 肾阴 肾阴不足: 肾阴虚 肾之府- 98
+6.9.5.13 6.3.2
+失精家 湿化太阴 湿家 湿热蕴脾 湿胜阴微 湿胜则濡泄 湿泻 湿痰 湿邪 湿性黏滞 湿性趋下 湿性重浊 湿易伤阴 湿阻气机 十干 十干纪运 十干统运 十二经别 十二经筋 十二经脉 十二经之海 十二皮部 十二地支 十二支 十二支化气 十二支纪气 十四经 十天干
+10.6.1.3.1 14.5.4 10.5.3.4
+11.10.1.5.1。2
+11.10.1.3.7
+11.10.1.5.6
+10.2.4.4 10.2.4.5 10.2.4.3
+6.5.11.13.1 6.5.11.14 6.5.11.2 11.10.1.5.1.1
+11.10.1.5.1
+11.10.1.5.1
+6.5.11.10 6.5.11.16 6.5.11.17
+11.10.1.5 11.10.1.5.3 6.5.11.4
+8.14.3.1 8.13
+11.10.1.5.2 11.10.1.5.2
+11.10.1.5.4
+11.10.1.5.4
+
+--- 第 103 页 ---
+GB/T 20348-2006
+十五别络 十五络脉 肘邪 实 实则泻之 实寒 实火 实热 实邪 实者泻其子 实者泻之 实中夹虚 食复 视衣
+水气凌心 水生木 水侮土 水形之人:-
+司天 司天之气 司天在泉 思虑伤脾 思则气结 四海-
+14.7.2 14.7.2 14.7.1 10.4.3
+11.5.3。1 11.5.3 10.1.6.2
+髓一 髓海一 岁会 岁运
+手骨 手厥阴心包经 手三阴经 手三阴经 手少阴三焦经 手少阴心经 手太阴小肠经 手太阴肺经 手阴明大肠经 受盛之官.
+6.7.3.15 8.10.1.2 8.10.2 8.10.1
+孙络
+8.10.2.2 8.10.1.3
+所不胜 所胜
+8.10.2.3 8.10.1.1
+胎传 10.2.3 胎毒: C 10.2.3.2 胎气 10.2.3.1 胎弱 10.2.3.3 胎元 10.2.3.4 胎孕 胎衣: 12.1.2 太仓: 太少相生 11.10.2.26 太阴病机.- 11.8.4 太阴之人. 11.4.2.2.3 太乙天符 5.14.3 太阴病机. - 11.10.2.9 太阴寒湿- 6.5.7.14 太阴虚寒 11.10.2.7 太阴之人.一 5.13.5 6.9.5.15.1.5 痰
+10.10 10.10.1
+暑邪 暑性升散 暑性炎热 暑易夹湿 暑易扰心
+6.7.5.4.1.1 10.10.2
+6.7.5.4.1.2
+6.7.5.4.1.3
+衰老
+水不涵木 水不化气 水不制火 水乘火 水寒射肺一 水火既济 水火未济 水克火 水轮
+
+--- 第 104 页 ---
+GB/I 20348-2006
+痰火扰心. 痰蒙心窍 痰热壅肺一 痰湿质- 痰饮 痰瘀生风 痰浊阻肺-
+11.10.1。1.9
+11.10.1.1.10
+11.10.1.2.9.1
+外感 外感病因 外伤. 外肾 外因
+10.11 6.9.11.1
+11.10.1。2.9
+体质:一 体质类- 体质学说-
+完骨.
+亡阴 亡阴
+天符 天干 天干地支 天干纪运 天癸 天年 天气:: 天人相应- 天人相参 天柱骨-
+微邪 尾骶骨 尾阊骨 卫出上焦 卫出下焦 卫出中焦 卫分病机.- 卫气: 卫气不固- 卫气同病- 卫气营血病机- 卫气郁阻 卫强营弱 卫弱菅强 卫行脉外- 卫葺同病 未病 未病先防 胃 胃不和 胃寒 胃火炽盛 胃家实. 胃津. 胃纳呆滞 胃气:. 胃气不和 胃气不足 胃气不降
+6.7.3.14 6.7.3.13 7.7.4.2.1
+6.5.11.5.2.1
+7.4.2.3 7.4.2.2 11.13.1
+调和气血 调整阴阴-
+11.10.1.1 11.12.1.1.1 11.12.1.1.2 7.7.4.2.4 11.13.7
+通因通用 同病异治 同岁会 同天符 瞳神
+头 头颅骨
+11.10.1.3.16
+11.10.1.3.14 11.10.1.3.15。1 11.12.2.3 6.6.5.6.1
+土乘水 土克水 土生金 土侮木 土形之人
+11.10.1.3.19
+11.10.1.3.16
+11.10。1.3.11
+退位 100
+11.10.1.3.17
+
+--- 第 105 页 ---
+GB/T 20348-2006
+胃气上逆 胃气虚 胃热 胃热消谷 胃失和降 胃脘: 胃喜柔润 胃喜润恶燥 胃虚寒 胃以降为顺- 胃阴.一 胃阴虚 胃阴- 胃阴不足 胃阴虚 胃主腐熟- 胃主降浊 胃主受纳一 胃主通降一
+11.10.1.3.18
+五行乘侮 五行类- 五行生克 五行胜复 五行相乘 五行相克 五行相生 五行相侮 五行学说- 五行制化 五虚 五液: 五音 五音建运 五郁 五运 五运六气 五运六气类 五运之气 五脏: 五脏病机.- 五脏化液- 五脏六腑之海 五脏所藏一 五脏所恶 五脏所主 五脏外华 五脏之长 五志化火
+11.10.1.3.11 11.10.1.3.15
+11.10.1.3.15.2
+11.10.1.3.17
+6.6.5.3 6.6.5.10 6.6.5.10
+11.10.1.3.12
+11.10.1.3.12
+11.10.1.3.13
+11.10.1.3.13
+11.9.5.2。1.1
+温热 温邪 温燥 瘟(温)毒
+10.2.6.2 10.2.6.2 10.2.5.4.2
+五步推运 五方(宫) 五官 五官: 五化: 五劳 五轮 五轮八廓 五气: 五色: 五声- 五时 五实 五体 五味: 五味偏嗜 五邪 五行 CNo
+14.4.2.3 5.11
+溪谷. 膝.. 喜则气缓
+下病上取. 下焦. 下焦如渎- 下焦湿热 下焦主出- 下元不固.- 下燥则结
+11.3.1.2 6.8.1
+11.10.1.5。1.1
+
+--- 第 106 页 ---
+GB/I 20348-2006
+心气虚 13.5.3 心肾不交一 13.5.4 心肾相交 7.10.1 心肾阴虚- 7.7.1 心肾阴虚 心胃火燔 7.7.8 心恶热 11.10.1.5.5 心系 心系病机.- 6.6.6 心 11.10.1.1.12 心血不足 11.10.1.1.11 心血虚 6.6.6.2 心血瘀阻 6.6.6.1 心阴: 6.6.6.3 心阴暴脱 6.8.5.3 心阴不振- 心阳虚- 6.8.4.5 心阴 10.1.5 心阴不足- 11.3.1 心阴虚- 11.13.1。1 心营过耗- 11.12.3。2 心志喜- 11.13.1.。1 心主汗 11.3 心主脉 11.2 心主舌: 11.2 心主神明- 11.3 心主神志 心主血 6.5.7 心主血脉 6.5.7.13 心主言 6.5.7.6 新感 11.10.2.11 囟门. 11.10.2.1 11.10.2.3 形化:. 11.10.2.4 形气:. 6.5.7.12 形气相得 6.5.7.8 形气相失一 11.10.1.1.5 形气转化:- 11.10.1.1.6 形体 6.5.7.9.1 形与神俱 11.10.2.2 形脏一 6.5.7.1 11.10.1.1.1 胸中之府:-
+11.10.1.1.1
+先补后攻 先攻后补 先天之精 先天之气:
+11.10.2.5 11.10.2.10 6.5.7.11 6.5.7.5 11.10.1.1
+相火:一 相火妄动一
+小肠: 小肠实热 小肠虚寒 小肠主化物 小肠主受盛一 小肠主液- 小腹
+6.5.7.2 11.10。1.1。2
+11.10。1.1。2
+11.10.1.1.8
+11.10.1.1.3.1
+11.10.1.1.3 11.10.1.1.3 6.5.7.3
+胁肋 邪气 邪气盛则实 邪郁肺卫 邪郁少阴- 邪郁卫表一 邪正盛衰 邪正相搏 邪正相争 邪正消长
+11.10。1.1.4
+11.10。1.1.4
+6.5.7.7.1 6.5。7.7
+心包络 心藏神 - 心胆气虚 心肺气虚- 心肝火旺- 心肝血虚- 心合小肠 心华在面一 心火亢盛一 心火上炎: 心开窍于舌 心脾两虚- 心气 心气不足. 102
+
+--- 第 107 页 ---
+GB/r 20348-2006
+血燥生风 血之余 - 血主濡之-
+虚 虚寒 虚火 虚火上炎 虚热 虚实错杂 虚实夹杂 虚实真假 虚实转化 虚邪 虚阴上浮 虚则补之 虚者补其母 虚者补之 虚中夹实 徐发 畜门
+循经感传一
+11.5.4 11.3.3 11.3.3
+11.3.4 咽一 Lo 11.3.5 咽喉 10.1.6.1 咽为胃系一 言为心声 11.4.4.1.1 眼胞 13.2.3 眼带 13.13 眼脸 13.2.3 眼眶 11.3.3.1 11.1.3.4 阴: 6.9.6.7 阴病治阴- 阴化气:: 6.8.1.1.3 阴极似阴 6.9.9.6 阳脉之海 阴明病机 - 7.8 阴明腑实- 13.12.2 阴明虚寒- 11.7.2.6 阳明燥热一 11.7。2.6 阴气. 11。7.2.7 阴跷脉 11.13.8 阴热质 11.13.8.3 阴杀阴藏 11.13.8.2 阴生阴长 11.7.2.3 阳胜则热 7.19 阴胜则阴病 6.9.5.15.1.2 阴盛 11.7.2.4 阴盛格阴 11.7.2 阳衰 6.7.5.3.1 阴损及阴 11.7.8 阴脱 11.7.2.5 阴维脉 7.12 阴邪 11.7.2.1 阴虚 11.9。1.3 阴虚则塞 11.7.2.2 阴虚质- 9.6.3 阴中求阴.
+4.2.2 13.11.1
+玄府: 悬壅垂
+11.4.4.2 8.14.1.1 11.12.2
+11.12.2.2 11.12.2.4 11.12.2.1 4.2.4
+血病洽气^ 血不归经 血不循经 血不养筋 血分 血分热毒一 血分瘀热- 血寒 血汗同源 血轮 血热 血失调 血窒 血随气逆 血脱 血为气母 血虚 血虚生风 血瘀 血瘀质-
+11.4.1.1.2 11.4.1.1.1
+11.4.5。2 8.17 10.1.5.1 11.4.2.1 11.4.2.1.1 9.6.6
+
+--- 第 108 页 ---
+GB/I 20348-2006
+阴中之阴 阴申之阴 养生 养生预防类
+阴虚火旺 阴虚阴亢 阴虚则热 阴虚质- 阴阴. 阴阴对立 阴阴二十五人 阴阴格拒 阴阴和平之人 阴阳互根- 阴阴互损 阴阳交感- 阴阳相错 阴阴类: 阴阴离决一 阴阴离决 阴阴两虚 阴阴偏盛 阴阴偏衰 阴阴平和质 阴阴平衡. 阴阴失调 阴阴亡失 阴阴五态人 阴阳消长. 阴阴学说一 阴阴匀平 阴阴转化: - 阴阴自和.- 阴中求阴- 阴中之阴- 阴中之阴- 龈 饮 饮食不节 饮食不洁 饮食偏嗜 饮食失宜 印堂:一
+腰骨
+液 液脱
+乙癸同源- 异病同治 疫气
+因地制宜 因人制宜 因时制宜 因虚致实 阴 阴病治阴一 阴成形- 阴道. Gl 阴寒质- 阴户一 阴竭阴脱 阴极反阴- 阴极似阴 阴脉之海 阴平阴秘一 阴气 阴跷脉 阴胜则寒 阴胜则阴病 阴盛 阴盛格阴 阴衰 阴损及阴 阴脱 阴维脉 阴邪 阴虚 阴虚风动 104
+10.5.1 10.5.2 10.5.3
+11.4.4.1 11.4.2.2 11.4.3.2
+营出中焦一 营分. 营气:..
+11.4.2.2 11.9.1.2
+
+--- 第 109 页 ---
+GB/T 20348-2006
+营卫不和- 瞢行脉中一 营阴损伤一
+燥干清窍 燥化阳明 燥结 燥热 燥热伤肺一 燥胜则千 燥痰 燥邪 燥性干涩 燥易伤肺
+由实转虚
+11.10.1.2.8 10.2.5.1 10.7.1.4
+瘀血
+玉门 玉枕骨 预防
+元气:. 原气:一 元神之府-
+贼邪
+瘴毒 瘴气
+月建 月经:
+真寒假热 真气: 真热假寒 真实假虚 真虚假实 真牙.一 枕骨.
+孕 运气不及 运气盛衰 运气太过 运气同化 运气相合 运气学说 运盛气衰
+整体观念一 正化 正气 正邪 正洽 证候:
+3.1.。1.1 14.5.7
+在泉 在泉之气
+脂人. 直中 跖. 至虚有盛候 制化 治病求本 治未病 治则 洽则类 稚阴. 稚阴未充.
+脏病治腑一 脏腑: 脏腑病机 脏腑相合 脏腑相兼病机一 脏腑之气: 脏象: 脏象类: 脏象学说 脏行气于腑-
+11.3.4.1 5.18
+
+--- 第 110 页 ---
+GB/I 20348-2006
+稚阴 稚阴未长 稚阴稚阴-
+壮火食气
+子宫. 子宫口 子户 子门 子
+中焦: 中焦如沤 - 中焦湿热^ 中焦主化:一 中气一 中气一 中气下陷 中医基础理论 中医学- 中运 中燥则渴 中正之官
+.6.9.2.1 11.14.2 6.6.9.2.2
+宗筋:一 宗筋之会 宗气: 总论:
+足厥阴肝经 足三阴经 足三阴经 足少阴胆经 足少阴肾经 足太阴膀胱经 足太阴脾经 足阴明胃经
+州都之官
+8.10.3.2 8.10.4.3
+主气 主时之气 主运
+8.10.3.3 8.10.4.1
+壮火
+左右间气
+
+--- 第 111 页 ---
+GB/r 20348-2006
+汊字笔画顺序索引
+上焦湿热 上横骨一 上燥则咳 下元不固- 下病上取 下焦 下焦主出- 下焦如渎 下焦湿热- 下燥则结 亡阴 亡阴 卫分病机 卫气 卫气不固 卫气同病 卫气郁阻- 卫气营血病机 卫出上焦 卫出下焦 卫出中焦 卫行脉外 卫弱营强一 卫营同病 卫强菅弱
+乙癸同源-
+11.9.4.4 11.10.1.5.1.1
+七伤 七窍 七情所(内)伤 十天干 十干 十干统运 十干纪运 十二皮部 十二经之海 十二经别 十二经脉 十二经筋 十二支 十二地支 十二支纪气 十二支化气 十五络脉 十五别络 十四经- 九窍 人中- 八廓
+14.4 14. 4 8.13 8.14.3.1
+11.13.1 7.7.4.2
+11.12.1.2 11.13.3
+8.20 8.1.1.3
+11.12.1.1。2 11.13.7
+11.12.1.1.1 6.9.7
+6.9.7.1 6.9.5.15.2
+土生金 土克水 土形之人一 土侮木 土乘水 C 大肠 大肠主传导 大肠主津- 大肠热结 大肠液亏 大肠虚寒 大肠寒结 大肠湿热 大运
+三画
+三因 三因学说 三焦 三焦病机一 三焦湿热- 上热下寒 上病下取 上寒下热 上焦 上焦主纳一 上焦如雾
+11.14 11.14.4 11.5.5.2
+11.10.1.2.13 11.10。1.2.18
+11.10.1。2.17
+11.10。1.2.14
+11.10.1.2.15
+
+--- 第 112 页 ---
+GB/I 20348-2006
+大实有羸状 大怒伤肝 大腹 女子胞- 子门 子户 子气 子宫 子宫口 小肠: 小肠主化物一 小肠主受盛一 小肠主液- 小肠实热 小肠虚褰 小腹: 山根 干支甲子
+五行相侮 五行相乘 五行类. 五行胜复 五行乘侮 五邪 五体 五劳 五声. 五志化火 五肘. 五步推运 五运 五运之气 五运六气 五运六气类 五味. 五味偏嗜 五官 五官: 五实 五轮 五轮八廓 五郁 五音 五音建运 五脏 五脏之长 五脏六腑之海 五脏化液- 五脏外华- 五脏所主 五脏所恶- 五脏所藏一 五脏病机. 五液 五虚 亢害承制 从阴引阴 从阴引阴- 从治 仓廪之本 元气:.
+6.9.11.2 5.12.2
+6.7.5.1 6.7.5.1.3
+6.6.6.3 11.10.1.1.12
+11.10.1。1.11
+四画
+不内外因 中气: 中气:一 C 中气下陷 中正之官 中医学- 中医基础理论 中运 中焦 中焦主化:- 中焦如沤- 中焦湿热 中燥则渴 五化: 五方(宫) 五气: 五色 五行: 五行生克 五行制化 五行学说- 五行相生 五行相克 108
+11.9.5.2.1.1
+14.4.2.1 6.5
+3。1.1 14.4.1 6.6.9.2
+6.6.9.2.2 6.6.9.2.1
+7.9.3 11.3.2.2
+
+--- 第 113 页 ---
+GB/r 20348-2006
+元神之府- 六十甲子 六元 六气 六经病机- 六淫 六腑 六腑以降为顺- 六腑以通为用一 内(热)火 内风 内生五气(邪)病机 内伤一 内伤病因 内因 内寒 内湿 内燥 升降出人 反治 天人相应一 天人相参 天干 天干地支 天干纪运 天气: 天年 天柱骨 天癸 天符 太乙天符 太仓 太少相生 太阻之人 太阴病机- 太阴之人: 太阴病机- 太阴虚寒- 太阴寒湿 少火: 少阻之人:. 少阴病机:. 少阴之人
+少阴热化.一 少阴病机. 少阴寒化: 少腹
+心开窍于舌 心气 心气不足- 心气虚- 心火上炎 心火亢盛 心主汗 心主舌 心主血 心主血脉: 心主言 心主神志 心主神明 心主脉- 心包络 心华在面- 心合小肠 血 心血不足 心血虚 心血瘀阻- 心阴 心阴不振- 心阴虚- 心阴暴脱- 心阴: 心阴不足 心阴虚- 心志喜 心系 心系病机- 心肝火旺- 心肝血虚- C 心肺气虚: 心肾不交- 心肾阴虚- 心肾阴虚- 心肾相交
+6.5.7.9.1 6.5.7.1
+11.10。1.1.1 11.10.1.1.1
+11.9.5 11.9.1
+11.10.1.1.6
+11.10。1.1.5
+6.5.7.6.2 6.5.7.6
+6.5.7.7.2 6.5.7.13 6.5。7.8
+11.10。1。1。2
+11.10。1.1.2
+11.10.1.1.8 6.5.7.4
+12.1.1 6.7.3.7
+11.10.1.1.3 11.10。1.1.3
+6.5.11.5.2.1 14.9.3.1
+11.10.1.1.3.1 6.5。7.3
+11.10.1.1.4
+11.10.1.1.4
+11.12.1 9.2.5.1 11.12.4 11.12.4.2 11.12.4.1
+11.10.1.1 11.10.2.3
+11.10.2.4 11.10.2.1
+7.7.9 9.2.5.4
+
+--- 第 114 页 ---
+GB/I 20348-2006
+心胃火燔 心胆气虚 心恶热 心营过耗- 心脾两虚一 心藏神 手三阴经 手三阴经 手太阴小肠经 手太阴肺经 手少阴三焦经 手少阴心经 手阴明大肠经 手骨 手厥阴心包经 月建 月经: 木生火 木克土 木形之人 木侮金 木乘土 毛际
+气阴两虚 气轮 气郁 气郁化火 气逆 气病治血 气能生血 气能生津 气能行血 气能行津 气能摄血 气能摄津 气陷 气盛运衰 气脱 气营两燔.- 气虚 气虚中满 气虚血瘀 气随血脱 气随液脱 气滞 气滞血瘀 气街. 水不化气 水不制火 水不涵木 水气凌心 水火未济- 水火既济 水生木 水克火 水形之人:一 水轮 水侮土 水乘火 水寒射肺 火生土 火邪 火克金 火形之人:- 火性炎上 火易生风
+6.9.5.15.1.3
+11.7.1.5.1.1
+13.12.1 7.11.1
+14.3.1.3 6.7.5.3
+11.13.5 11.7.1.1
+5.12.3 5.13.3
+9.2.4.1 5.15.1
+气一元论 气门: 气不摄血 气为血帅 气分 气分热盛一 气化:一 气化不利 气化无权 气主煦之 气失调 气机: 气机不畅 气血失调 气血两虚 气血两虚质 气血两燔 气血津液精类- 气闭 110
+11.7.6 7.11
+11.13.2.1 7.3
+11.8.3 7.7.6
+6.9.5.15.1.5
+7.4 11.7.1.5 11.7
+5.14.3 11.10.2.9 5.12.4
+
+--- 第 115 页 ---
+GB/r 20348-2006
+火易动血 火易扰心 火郁 火侮水 火逆 火热 火乘金 风(易)伤阳位 风为百病之长 风化厥阴 风邪 风性开泄 风性主动 风轮 风胜则动 风热 风热犯肺- 风寒 风寒袭肺 风湿 风燥
+左右间气 平气 未病 未病先防 本气 正化 正气 正邪 正洽 母气 玄府 玉门. 玉枕骨- 生之本 由实转虚 甲子 自睛 皮毛 皮肤 皮部
+11.9.5.5 10.2.6.1
+10.2.1.2 10.2.1.5
+6.9.5.15.1.4
+10.2.1.3 10.2.3.6
+11.10.1.2.6 10.2.2.4 11.10.1。2.7
+6.8.1.1 6.8.1.1.。1
+目上网- 目上纲 目上弦 目下网 目下纲 目下弦- 目内眦 目外眦 目系 目纲 目胞 目弦
+五画
+主气 主时之气 主运 半表半里 发病 司天 司夭之气 司天在泉 四海- 外伤 外因 外肾 外感 外感病因 失精家 头 头颅骨 孕 对化 尻骨
+14.4.2 11.12.3.1 11.1.3
+10.11 10.1.3.1。2 6.9.11.1 10.1.9
+目锐眦 目窠
+六画
+10.6.1.3.1 6.7.1.5.1 6.7.3.2 6.7.5.5
+至虚有盛候 交骨 任脉 伏邪 会厌.
+6.7.3.12 8.14.2
+
+--- 第 116 页 ---
+GB/I 20348-2006
+会阴 传化之腑- 传化物而不藏- 传导之官 伤阴 伤阴 伤津 伤津耗气 先天之气: 先天之精 先攻后补 先补后攻 关阖枢- 冲任不固 冲任不调 冲脉 决渎之官一 印堂 合骨 同夭符 同岁会 同病异治 后天之气: 后天之精 后阴 囟门 因人制宜 因地制宜 因时制宜 因虚致实 在泉 在泉之气 地支 地支纪气 地气:一 壮火 壮火食气 孙络 岁会 岁运 州都之官: 异病同治 曲牙 112
+汗为心之液 汗孔:. 百骸: 耳 耳郭 肉人: 肉轮 肌肉 肌腠 舌 舌为心之苗一 舌本. 舌体 舌系 舌质 舌背 舌面 舌根 舌腹
+11.4.5.1.1 11.8 10.2.3.5 7.7.1
+6.9.5.15.1.1
+7.10.1 13.5.4
+6.9.8.4.2.1
+6.9.8.4.1 6.9.8.4
+6.6.9.4 6.9.6.1
+血不归经 血不养筋 血不循经 血为气母 血之余- 血分: 血分热毒 血分瘀热 血主濡之 血失调 血汗同源 血轮 血室. 血热 血病治气一 血脱 血虚 血虚生风 血随气逆 血寒 血瘀 血瘀质- 血燥生风
+6.7.1.2 13.10
+11.13.8 11.13.8.3
+11.7.2 7.19
+14.7.3 14.3。1.2 14.5
+6.9.5.15.1.2
+11.9.5.6 11.9.5.6.1 8.20.2
+11.7.2.1 11.9.1.3
+11.7.2.3 11.7.2.2
+
+--- 第 117 页 ---
+GB/r 20348-2006
+迁正 过劳 过逸 邪气 邪气盛则实 邪正相争 邪正相搏 邪正消长 邪正盛衰 邪郁卫表- 邪郁少阴- 邪郁肺卫- 阴 阴中之阴 阴申之阴 阴中求阴- 阴化气- 阴气: 阴生阴长 阴杀阴藏 阴邪 阳极反阴一 阴极似阴 阳明病机 阳明虚寒- 阴明腑实一 阴明燥热一 阴胜则阴病 阴胜则热 阴脉之海 阳损及阴 阳热质- 阳病治阴- 阴衰 阴盛 阴盛格阴 阴维脉 阴脱 阳虚 阴虚则寒 阴虚质- 阳跷脉 阴
+阴中之阴 阴中之阴- 阴中求阴 阴户 阴气: 阴平阴秘 阴成形- 阴邪 阴阴 阴阴二十五人 阴阴亡失 阴阴互损 阴阴互根- 阴阴五态人 阴阻失调 阴阴对立 阴阴平和质 阴阴平衡一 阴阴交感- 阴阴自和.- 阴阴两虚 阴阴和平之人一 阴阴学说. - 阴阴相错.- 阴阴转化 阴阴类.- 阴阴格拒 阴阳消长. 阴阴离决: 阴阴离决 阴阳偏衰 阴阴偏盛 阴极反阴. 阴极似阴 阴胜则阴病 阴胜则寒 阴脉之海 阴损及阴 阴病治阴 阴衰 阴盛 阴盛格阴 阴维脉
+10.1 10.6.2 10.1.5
+11.2 11.2 11.3
+11.13.1.1 11.12.3。2
+13.11.3 4.2.5 4.2.4 4.12
+11.12.2.4 11.12.2.2 11.12.2.1 11.4.1.1.1 11.4.1.1.2
+8.14.1.1 11.4.3.1
+11.4.4.2 8.17
+11.4.1。2.2 8.14.2.1
+11.4.5.2 11.4.2.1
+11.4.2.1.1 9.6.6
+11.4.2.2 11.4.1.2
+
+--- 第 118 页 ---
+GB/I 20348-2006
+阴脱 阴虚 阴虚火旺 阴虚风动 阴虚则热 阴虚阴亢 阴虚质- 阴寒质一 阴道:一 阴跷脉 阴竭阴脱
+肝为泪 肝开窍于目一 肝气 肝气不足 肝气犯胃 肝气犯脾 肝气郁结 肝气虚- 肝气横逆 肝火上炎一 肝火犯肺 肝风内动 肝风内动 肝主升发 肝主目. 肝主谋虑 肝主疏泄 肝主筋- 肝华在爪- 肝合胆 - 肝血 肝血不足 肝血虚 肝阴 肝阴上亢 肝阴化风 肝阴虚. 肝阴 肝阴不足: 肝阴虚- 肝体阴用阴一 肝志怒 肝系 肝系病机 肝经风热 肝经郁热一 肝经湿热 肝肾同源- 肝郁脾虚 肝胆实热 肝胆湿热 肝恶风: 肝虚寒.
+11.4.2.2 11.4.2.2.3
+6.5.10.13.1
+11.10。1.4.1
+11.10.2.22 11.10.2.21 11.10.1.4.5 11.10.1.4.1 11.10.1.4.6
+11.4.2.2.2 9.6.5
+11.10.1.4。7
+11.10。1.4.12
+七画
+两感 体质- 体质学说 体质类- 劳力过度 劳则气耗 劳复 劳神 劳神过度 劳逸失度 君火:一 坎离未济- 完骨 尾阊骨 尾骶骨 形与神俱一 形化 形气: 形气转化: 形气相失 形气相得一 形体 形脏 扶正 扶正固本 扶正祛邪 攻补兼施 时邪 肝 肝为刚脏 114
+6.5.10.6.1 6.5.10.6
+10.6.1.1 11.7.1.1。2
+6.5.10.11 6.5.10.12
+11.10.1.4。2
+11.10.1.4。2
+11.10.1.4.11
+11.10.1.4.4 6.5.10.3
+11.10。1.4.3
+11.10.1.4.3 6.5.10.10
+11.10.1.4.8 11.10.1.4.9 11.10.1.4.10 6.5.10.17 11.10.2.23 11.10.2.25 11.10.2.24
+6.5.10 6.5.10.9
+11.10.1.4.4
+
+--- 第 119 页 ---
+GB/r 20348-2006
+肝脾不调 肝藏血 肝藏魂 言为心声 _ 证候 足三阴经 足三阴经 足太阴膀胱经 足太阴脾经 足少阴胆经 足少阴肾经 足阴明胃经 足厥阴肝经 身之本 运气不及 运气太过 运气同化 运气学说 运气相合 运气盛衰 运盛气衰 里实 里热 里虚 里寒 间气 饮 饮食不节 饮食不洁 饮食失宜 饮食偏嗜
+宗气:. 宗筋 宗筋之会一 官窍. 实 实中夹虚 实火 实则泻之 实邪 实者泻之 实者泻其子 实热 实寒 怪病多痰 房劳 房劳过度 所不胜 所胜 承浆.一 明堂 枕骨. 治未病 治则 治则类 治病求本 泌别清浊一 泪点 泪窍 炅则气泄 疟邪 疠气 直中 经气:. 经气郁滞 经气逆乱- 经气衰竭一 经气虚损 经别 经络. 经络失调 经络学说- 经络现象 经络类.
+11.3.3。2 11.5.3.1
+8.10.3.3 8.10.4.1
+8.10.3.2 8.10.4.3
+10.6.1.3 5.13.2
+14.7.4 10.7.2 10.5.1
+八画
+表气不固 制化 卒发 命门 命门火衰- 奇经八脉 奇恒之腑 孤阴不生- 孤脏 孤腑
+11.1.3.3 6.5.11.19 11.10.1.5.2
+
+--- 第 120 页 ---
+GB/I 20348-2006
+经脉- 经隧- 肥人: 肥膏肉人 肺 肺为水之上源- 肺为华盖 肺为贮痰之器- 肺为娇脏 肺开窍于鼻 肺气: 肺气上逆一 肺气不足- 肺气不宣- 肺气虚: 肺气虚寒一 肺主气- 肺主皮毛 肺主行水- 肺主声- 肺主治节 肺主肃降- 肺主宣发- 肺主涕 肺主通调水道一 肺主鼻 肺司呼吸- 肺失清肃一 肺华在毛 肺合大肠 肺合皮毛.一 肺阴一 肺阴虚~ 肺阴 肺阴不足 肺阴虚 肺志悲 肺系 肺系病机 肺肾气虚 肺肾阴虚 肺肾相生 肺络损伤 116
+肺恶寒 肺朝百脉- 肺脾气虚 肺脾两虚 肺藏魄 肾 肾不纳气- 肾为唾- 肾之府- 肾开窍于二阴- 肾开窍于耳.- 肾气 肾气不足- 肾气不固- 肾气虚- 肾主水液 肾主生殖 肾主先夭 肾主耳. 肾主技巧. 肾主纳气 肾主封藏 肾主骨 肾生骨髓一 肾华在发一 肾合膀胱一 肾阴 肾阴不足- 肾阴虚- 肾阴 肾阴不足一 肾阴虚- 肾志恐- 肾系病机.- 肾恶燥- 肾虚水泛一 肾精 肾精不足.- 肾藏志- 肾藏精 胁肋. 茎 表里同病
+6.5.8.8.1 6.5.8.12
+6.5.11 11.10.1.5.1。2
+6.5.8.16.1 6.5.8.1
+6.5.11.13.1
+11.10.1.2.5.1 11.10.1.2.1
+11.10.1.5。1
+11.10.1.2.4
+11.10.1.5.1.1
+11.10.1.2.1 11.10.1.2.2 6.5.8.5
+11.10.1.5.1
+6.5.11.5。2 6.5.11.5.1 6.5.11.13
+6.5.8.8.2 6.5.8.16 6.5.8.5.1
+6.5.11.18 6.5.11.4
+11.10.1.2.5 6.5.8.15
+11.10.1.5.2 11.10.1.5。2
+11.10.1.5.4
+11.10.1.5.4
+11.10.1.2.2
+6.5.11.15.1
+11.10.1.2.3 11.10.1.2.3 6.5.8.17.1 6.5.8.4
+6.5.11.17 11.10.1.5.3 6.5.11.1
+11.10.1.5.6 6.5.11.15
+11.10.2.14 11.10.2.13
+6.5.8.21 11.10.1.2.10
+
+--- 第 121 页 ---
+GB/r 20348-2006
+表里俱实 表里俱热 表里俱虚 表里俱寒 表里病机 表里虚实 表里寒热 表实 表实里虚 表热 表热里寒 表虚 表虚里实 表寒 表寒里热 视衣 金水相生 金生水 金克木 金形之人 金实不鸣 金侮火 金乘木 金碎不鸣 齿: 养生 养生预防类 前阴 受盛之官- 娈蒸
+怒则气上 思则气结 思虑伤脾 急则洽标 总论 既病防娈 染易 标气: 标本中气 标本从化:. 标本同气: 标本同治 标本异气一 标本缓急 毒 津一 津血同源 津枯血燥 津能载气 津液 津液之腑- 津脱 热炽阴伤 独阴不长- 疫气 相火: 相火妄动一 眉棱骨- 祛邪 神水 神脏 神膏 秋燥 结石 络脉 胃. 胃不和 胃气:.. 胃气上逆 胃气不足 胃气不和 胃气不降 胃气虚
+11.6.2 11.6.1 11.6.2.1
+11.6.1。2 11.6.3.2
+11.6.2.2 11.6.3.6
+6.9.5.14 6.5.8.21
+5.12.6 5.13.7
+11.10.1.2.12 5.15。2
+11.10.1.2.11
+7.7.8 11.10.1.5.5 6.7.3.6
+九画
+荣弱卫强 一 咽 咽为胃系 咽喉 复气: 复发 客气 客主加临 客邪 客运 带脉
+11.12.1.1.1
+8。1.1.2 6.6.5
+14.11.2 11.1.3.5
+11.10.1.3.16 6.6.5.4
+11.10。1.3.18
+11.10.1.3.11
+11.10。1.3.16
+14.4.3 8.15
+11.10。1.3.17
+11.10.1.3.11
+
+--- 第 122 页 ---
+GB/I 20348-2006
+胃火炽盛 胃主降浊一 胃主受纳一 胃主通降一 胃主腐熟一 胃以降为顺- 胃失和降 胃阴 胃阴虚 胃阴- 胃阴不足 胃阴虚 胃纳呆滞 胃津- 胃家实一 胃热 胃热杀谷 胃热消谷 胃脘: 胃虚寒 胃喜柔润 胃喜润恶燥 胃寒 胆 胆气: 胆主决断一 胆汁 胆经郁热 胆郁痰扰 胆虚气怯 背 胎 胎元 胎气 胎孕 胎传 胎衣 胎毒 胎弱- 胜气: 胜复 胞门 胞衣: 118
+11.10.1.3.15.1
+胞宫. 胞络: 胞脉. 脉一 脉为血府- 脉气: 脉舍神- 退位 逆治 重阴必阴- 重阴必阴 食复 骨 骨为干 骨之余- 骨空 骨度 骨解 骨髓: 凉燥 徐发
+11.10.1.3.17 6.6.5.5
+11.10.1.3.12
+11.10.1.3.13
+11.10.1.3.13
+11.10.1.3.19
+6.7.3 6.7.3.17
+11.12.2.3 11.10.1.3.15 11.10.1.3.15.2 11.10.1.3.15.2 6.6.5.3
+6.7.3.19 6.7.3.18 6.7.3.20
+6.7.2.3 10.2.5.4.1
+11.10.1.3.12 6.6.5.10
+十画
+11.10.1.3.14
+原气:.. 恐则气下 根结 浮络 热入血分一 热入血窒 热化少阴 热伏冲任 热因热用 热邪 热闭 热扰神明一 热极生风 热者寒之 热迫大肠 热郁 热结 热结膀胱. 热胜则肿 热陷心包:-
+11.10.1.4.14
+11.10.1.4.15 11.10.1.4.13
+6.7.5.4.1 6.7.5.4.1.2
+6.7.5.4.1.1
+6.7.5.4 10.10 6.7.5.4.1.3 10.10.1 10.10.2
+11.10.1.1.7 11.9.1.5 13.2.2
+11.10.1.2.16 11.9.5.。2
+11.10.1.5.9
+6.7.5.4.1.3
+
+--- 第 123 页 ---
+GB/T 20348-2006
+热深厥深- 热盛气分 热遏 热微厥微- 热痰 畜门: 病因 病因学说 病因类 病机 病机学说 病机类 病起过用 病理产物 病理体质一 真气. 真牙- 真实假虚 真热假寒 真虚假实 真寒假热 耗气伤津 胸中之府一 脂人 脊 脊髓- 脏行气于腑一 脏病治腑: 脏象 脏象学说- 脏象类- 脏腑: 脏腑之气:一 脏腑相合 脏腑相兼病机- 脏腑病机一 脐腹 脑: 脑为髓海 脑户 脑髓: 衰老 调和气血-
+调整阴阴- 贼邪 通因通用 酒客 颃颡 预防 偏阴质- 偏阴质- 悬壅垂- 惊则气乱 惊恐伤肾 毫毛.
+十一画
+液 液脱 理法方药 眦 眼带: 眼胞: 眼眶 眼脸 营卫不和- 营分. 营气:.. 营出中焦- 营行脉中- 营阴损伤一 虚 虚中夹实 虚火 虚火上炎 虚则补之 虚邪 虚阴上浮 虚实转化 虚实真假 虚实错杂 虚者补之 虚者补其母一 虚热 虚寒 辅骨 颅囟.
+7.7 6.8.8.2
+11.3.4.2 11.5。6.1
+11.3.4.1 11.5。6.2
+10.2.6.6 6.8.4
+4.1.2 11.13.4.3 11.3.2.1 11.3.3.1 11.5.4.1
+13.2.3 10.1.6.1 11.4.4.1.1 11.3.5 11.3.4
+11.10.2 11.10 6.8.5.1
+11.3.3 13.2.3 13.13 11.5.4 11.5.2
+6.7.1 6.7.1.3 6.7.1.1 6.7.2.1 12.1.2 13.12
+6.7.3.11 6.7.1.2
+
+--- 第 124 页 ---
+GB/I 20348-2006
+颈骨 麻毒 黄家:
+湿性重浊 湿性趋下 湿性黏滞 湿易伤阴 湿泻 湿胜则濡泄 湿胜阴微 湿家 湿热蕴脾 湿痰 睑弦: 筋 筋为刚- 筋之余- 筋之府一 缓则治本 脾 脾(胃)为气血生化之源 脾不主时 脾不统血- 脾为生痰之源- 脾为涎 脾开窍于T 脾气:. 脾气不足一 脾气虚- 脾主口 脾主升清一 脾主四肢 脾主后天: 脾主肌肉 脾主运化:- 脾主统血 脾失健运 脾华在唇 脾合胃 脾阴. 脾阴不振. 脾阴虚:: 脾阴 脾阴不足.- 脾阴虚- 脾志思
+10.3.3 10.10.3
+十二画
+厥阴病机- 厥热胜复 厥深热深一 厥微热微- 善行数娈 喉: 喉为肺系 喉关: 喉核 喜则气缓 寒化太阴 寒则气收 寒因寒用 寒邪 寒性收引 寒性凝滞 寒易伤阴 寒者热之 寒胜则痛 寒热失调 寒热真假 寒热错杂 寒湿困脾 寒痰 循经感传一 悲则气消 悲忧伤肺 暑邪 暑性升散 暑性炎热 暑易夹湿 暑易扰心 温邪 温热 温燥 湿化太阴 湿邪 湿阻气机 120
+11.12.6 11.12.6.1 11.12.6.2
+11.9.3.1 11.9.3.2
+11.12.6.3 10.2.1.4
+11.10.1.3.7
+14.5.6 10.2.2.3
+10.2.2 10.2.2.3
+11.10.1.3.5
+10.2.2.2 10.2.2.1 13.2.1
+11.10.1.3.1
+11.5.6 11.5.5
+11.10.1.3.1 6.5.9.13
+11.10.1.3.8 10.7.1.1
+11.10.1.3.4
+10.2.3.1 10.2.3.3
+10.2.6.2 10.2.6.2 10.2.5.4.2
+11.10.1.3.3 11.10。1.3.3
+11.10。1.3。2
+10.2.4 10.2.4.1
+11.10。1.3。2
+
+--- 第 125 页 ---
+GB/T 20348-2006
+脾系 脾系病机: 脾旺不受邪 脾肾阴虚 脾胃阴虚 脾胃虚弱 脾胃虚寒 脾胃湿热 脾恶湿 脾虚下陷 脾虚生风- 脾虚生痰 脾虚湿困- 脾喜燥恶湿 脾藏营 脾藏意 腑病治脏一 腑输精于脏一 跖 黑睛
+稚阴稚阴- 腠理. 腰. 腰骨 腹 阙
+11.10.2.19 11.10.2.18 11.10.2.15 11.10.2.16 11.10.2.17 6.5.9.17
+十四画
+11.7.1.4.1 11.10.1.3.9
+瘟(温)毒 睾 精 精气 精气夺则虚 精血同源 精明之府一 精室 精窍 精脱 膀胱:一 膀胱气化:. 膀胱气闭 膀胱主藏津液 膀胱虚寒 膀胱湿热.- 膈 膏人. 膏肓.. 膏粱厚味 膜原. 鼻 鼻柱 鼻准: 鼻隧 鼻翼
+11.10.1.3.10 11.10.1.3.6
+6.5.9.15 13.16 6.4.2 6.7.3.15.1
+6.5.11.5.2.2
+11.10.1.5.7
+十三画
+11.10.1.5。11
+嗌 塞因塞用 微邪 新感 溪谷 痰 痰火扰心 痰饮 痰浊阻肺- 痰热壅肺一 痰湿质- 痰瘀生风 痰蒙心窍 瘀血 督脉 禀赋: 禀赋不足.- 稚阴 稚阻未长. 稚阴 稚阴未充:.
+11.10.1.5.。10
+11.10.1.5.8
+6.8.2.3 10.7.1 11.10.1。1.9
+11.10.1.2.9
+11.10.1.2.9.1
+11.9.1.6 11. 10.1.1.10 10.8 8.14.1
+十五画
+9.4.2 9.4.2
+箭骨 暴喜伤心 膝 魄门
+
+--- 第 126 页 ---
+GB/I 20348-2006
+燥胜则干 燥热 燥热伤肺- 燥痰 瞳神 藏精气而不泻.一
+十六画
+整体观念: 瘴气 瘴毒 辨证论治一 辨证求因
+3。1.1.1 10.3.4
+11.10.1.2.8
+3。1.1.3 10.1.1
+十八画
+十七画
+髁骨
+濡泻 燥干清窍 燥化阴明 燥邪 燥性干涩 燥易伤肺 燥结
+11.9.3.1.1 11.9.4.3
+十九画
+髋骨
+二十一画
+10.2.5.2 11.9.4.2
+髓 髓海
+
+--- 第 127 页 ---
+GB/r 20348-2006
+英文对应词索引
+abdication abdomen
+acceleration Of digestion by stomach heat accumulation of dampness-heat i spleen acquired essence acquiredl qi adjustment Of yin-yang all tendons alternate preponderance among five elements anger as liver emotion a1US aqueols humor articular cavity assimilation Of circuit and qi attack Of lung by liver fire attack Of lung by water-cold attack Of spleen by liver qi attack Of stomach by liver qi auricle aUtunl dryness
+11.10.1.3.15。2 11.10.1.3.7
+6.9.12 6.9.5.13
+back back of chest back of head balanced yin-yang constitution balanced yin-yang constitution bar, door, and pivot belt vessel bile
+black of eye bladder bladder dominating fluid storage bladder meridian of foot taiyang bladder qi blockage blazing of both qi andl bloodl levels blazing of both qi andl nutrient levels blazing of heart-liver fire
+11.10.1.5。11
+
+--- 第 128 页 ---
+GB/I 20348-2006
+blazing Of stomach fire bleeding following qi counterflow blood blood and sweat from same source blood as mother of qi blood chamber blood cold blood deficiency blood deficiency producing wind blood dominating body nourishment blood dryness producing wind blood flow outside channels blood heat bloodl level blood orbiculus blood Prostration blood stasis blood stasis diathesis bone
+11.10.1.3.15.1
+6.9.5.15.1.2
+bone marrOw
+6.7.2.3 6.7.3.18
+bone measurement
+bones as body frame brain 5 braln as sea Of marrOw
+brain marrow broken metal failing to soulnd
+11.10.1.2.11
+calculus Canthus
+cardio-diaphragmatic region CaUSe Of endogenous injury calse Of exogenous contraction celestial control celestial control and terrestrial effect celestial correspondence celestial correspondence in convergent vear cervical orifice cervical vertebra child element qi circuit calculation by five steps circuit Of year clinical manifestation 124
+14.9.3.1 14.9.3.5
+
+--- 第 129 页 ---
+GB/r 20348-2006
+COCCYX cold accumulation in large intestine cold and heat in complexity cold attributing to congealing cold attributing to contraction cold in both exterior and interior cold matching taiyang cold or heat of exterior Or interior cold pathogen cold tending to injure yang cold-dampness in taiyin meridian cold-phlegm collateral combination of circuit and qi combined zang-fu visceral pathogenesis concept of holism conception vessel condyles at knee conflict between healthy and pathogenic qi confluence of tendons congenital transmission Constitution
+11.10.1.2.14
+constitution
+constitution theory consumption of fluidl consumption of fluidl and qi consumption of qiand fluid contaminated foodl convergent Year cool-dryness COIPUs vitreum correspondence between human and environment correspondence between human and heavenly qi count Of months counterflow rise of lung qi counterflow rise of stomach qi counter-restriction among five elements
+10.2.3.5 10.2.6.6
+11.10.1.2.5.1 11.10.1.3.18 5.15
+dampness attributing to heaviness and turbidity dampness attributing to viscosity and stagnation dampness characterizedl by downward going dampness hampering qi movement
+
+--- 第 130 页 ---
+GB/I 20348-2006
+dampness matching taiyin dampness pathogen dampness tending to injure yang dampness-heat in bladder dampness-heat in large intestine dampness-heat in liver and gallbladder dampness-heat in liver meridian dampness-heat in lower energizer dampness-heat in middle energizer dampness-heat in spleen and stomach dampness-heat in triple energizer dampness-heat in upper energizer damp-phlegm decline of yang decline Of yang and safekeeping Of yin decline Of yin decline of yin Or yang defense qi defense qi coming from lower energizer defense qi coming from middle energizer defense qi coming from upper energizer defense qi moving outside vessels deficiency deficiency and excess in complexity deficiency complicated by excess deficiency in both exterior and interior deficiency of both qiand blood deficiency of both qi and yin deficiency of both yin and yang deficiency Or excess of exterior Or interior deficiency-cold deficiency-cold in large intestine deficiency-cold in small intestine deficiency-cold of bladder deficiency-cold of spleen and stomach deficiency-coldl of taiyin meridian deficiency-cold of yangming meridian deficiency-fire deficiency-heat delayed qi movement depression under lower lip designation Of circuit by heavenly stems designation Of circuit in five notes 126
+11.10.1.5.8
+11.10.1.2.15 11.10.2.24 11.10.1.4.10 11.14.3
+7.7.4.2 7.7.4.2.3
+。7.4.2.2 7.4.2.1
+11.6.3.8 11.7.3 11.8.6
+11.10.1.2.17
+11.10.1.1.11
+11.10.1.5.10
+11.12.4.2 11.12.2.4 11.5.4.1
+11.7.1.5 6.9.7.2
+
+--- 第 131 页 ---
+GB/r 20348-2006
+designation Of qi by earthly branches designation of sixty-year Cycle by heavenly stems and earthly branches diaphragm different nature of human and heavenly qi different treatments for the same disease direct attack disease cause disease cause theory disease caused by hyperactivity disease involving both defense and nutrient levels disease involving both defense and qi levels disease Of both exterior and interior disease prevention first disharmony Of nutrient-defensive qi disorder of blood disorder of qi disorder of qi and blood disorder of stomach qi dominant qi dominant qi domination and retaliation domination i circuit down drunkard dryness accumulation dryness affecting clear orifices dryness characterized by aridity and astringency dryness matching yangming dryness pathogen dryness tending to injure lung dryness-heat dryness-heat in yangming meridian dryness-heat injuring lung dryness-phlegm dual contraction dysfunction of spleen in transportation
+11.6.3 12.2.1.1
+11.10.1.3.16 14.6
+11.10.1.2.8
+11.10.1.3.4
+ears as Window Of kidlney earth counter-restricting wood earth generating metal earth over-restricting water
+6.5.11.13.1
+
+--- 第 132 页 ---
+GB/I 20348-2006
+earth qi earth restricting water earth-featured person earthly branches eight extra meridians eight regions eliminating pathogen elimination after reinforcement embryo endogenous fire (heat) endogenous Calse endogenous cold endogenous dampness endogenous dryness endogenous injury endogenous wind entering Of heat into bloodl chamber entering Of heat into blood level enthronement epiglottis eqlilibrium between yin and yang equilibrium between physique and qi essence essence and blood from same source eSsence Prostration essential qi esticle excess complicated by deficiency excess in both exterior and interior CXCeSS pathogen eXCeSS resulted from deficiency CXCeSS- cold eXCess-fire
+6.9.5.15.2 13.5.2
+6.7.5.4.1。2
+11.10.2.29 11.13.8.1 14.7.5 6.9.9.4
+11.10.1.5.7
+6.9.11.1.3 11.3.3.2
+eXCess-heat
+CXCeSS heat in small intestine excessive heat in liver-gallbladder eXcessive rest
+11.10。1.1.12 11.10.2.25 10.6.2
+eXCessiveness
+excessiveness Of yangming fu viscus exOgenous Cause exogenous contraction exterior cold exterior cold and interior heat
+
+--- 第 133 页 ---
+GB/r 20348-2006
+exterior deficiency exterior deficiency andl interior excess exterior eXCess exterior excess and interior deficiency exterior heat
+exterior heat and interior cold external genitalia extraordinary fu viscera extreme heat producing wind extreme joy injuring heart extreme yang transforming into yin Cxtrene yin transforming into yang exuberance Of pathogenic qi leading to excessiveness exuberance of yang exuberance Of yin exuberance Or decline of healthy and pathogenic qi exuberant heat in qi level exuberant yang repelling yin exuberant yin repelling yang eye
+11.6.3.2 6.9.11
+eye connector
+eye socket eyelid eyes as Window Of liver
+6.5.10.13.1
+failure in qi transformation failure of blood to nourish tendons failure Of kidney to receive gi failure of qito control bloodl failure of spleen to control blood failure of stomach qito descend failure Of water to nourish wood failure of water to transform into qi fat Person fear as emotion of kidney fetus fetus qi fibula andl radius fifteen collaterals fire characterized by flaming fire counter-restricting water fire generating earth
+11。7.2.7 11.10.1.5。1.2
+11.7.6 11.10.1.3.5
+11.10.1.3。17
+11.8.4 9.2.6.2 6.5.11.15.1 6.7.5.4.1
+6.7.5.4.1.1
+
+--- 第 134 页 ---
+GB/I 20348-2006
+fire over-restricting metal fire Pathogen fire restricting metal fire stagnation fire tending to calse bleeding fire tending to cause Wind fire tending to disturb heart fire-featured Person five body constituents five categories Of pathogen five changes five circuits five circuits and six qi five circuits and six qi five colors five directions five elements five elements five emotions transforming into fire five flavors five kinds of overstrain five notes five orbiculi five orbiculi and eight regions five periods of Year five qi five secretions five sense organs five sense organs five sounds Ge five stagnations five yin-yang constitutions five zalg viscera five zalg viscera Pathogenesis five-element theory five-flavor preference five-zang deficiency five-zang excessireness flaming of deficiency-fire flesh orbiculus fluid fluidl and blood from same source fluid andl liquid 130
+10.2.6.4 10.2.6.7
+11.9.5.2。1.1
+10.5.3.2 11.3.2。2
+6.9.5.15.1.1
+
+--- 第 135 页 ---
+GB/r 20348-2006
+fluid conveying qi fluid depletion fluid exhaustion with blood dryness fontanel food preference four reservoirs fourteen meridians frenetic stirring Of ministerial fire frenulum Of tongue fright andl terror injuring kidney fright leading to qiturbulence fu viscera in transportation Of transformed products fu transporting essence to za18 fundamental theory of traditional Chinese medicine
+11.10.1.5.5 6.9.8.4.2.1
+gallbladder gallbladder dominating decision gallbladder insufficiency with timidity gallbladder meridian of foot shaoyang gallbladder qi gallbladder stagnation with phlegm disturbance general generation among five elements generation and restriction among five elements genuine qi gestation glabella governor vessel gradual occurrence granary grief and worry injuring lung grief as lung emotion grief leading to qi consumption growth feverish perspiration growth of yang andl generation Of yin gun
+11.10。1.4.13
+11.10.1.4.15
+half-exterior and half-interior hand bone harmful hyperactivity checked for harmony hazards to fetal health
+11.12.3.1 6.7.3.15
+
+--- 第 136 页 ---
+GB/I 20348-2006
+head health or subhealth condition health preservation health preservation and (disease二 Prevention healthy and pathogenic qi healthy qi heart heart and small intestine in Pair heart blood heart blood deficiency heart blood stagnation and obstruction heart dominating bloodl heart dominating bloodl and vessel heart dominating perspiration heart dominating speech heart dominating tongue heart dominating vessel heart fire flaming heart housing mind heart intolerating heat heart manifesting in complexion heart meridian of hand shaoyin heart qi heart qi deficiency heart system heart system pathogenesis heart yang heart yang deficiency heart yin heart yin deficiency heart-gallbladder qi deficiency heart-kidney yang deficiency heart-kidney yin deficiency heart-liver blood deficiency heart-lung qi deficiency heat accumulation CC heat accumulation in bladder heat accumulation in large intestine heat blockage heat distressing large intestine heat disturbing mind heat in both exterior and interior heat making qi dispersedl 132
+11.10.1.1。2
+11.10。1.1.8
+6.5.7.7.2 11.10.1.1.6 6.5.7.6
+6.5.7.11 6.5。7.8
+11.10。1.1.。1
+11.10.1.1 6.5.7.4
+11.10.1.1.3 6.5。7.3
+11.10.1.1.4 11.10.2.11
+11.9.5。1 11.10.1.5.9
+11.10.1.2.13 11.9.5.4
+11.10.1.2.16
+11.10。1.1。7
+
+--- 第 137 页 ---
+GB/r 20348-2006
+heat matching shaoyin heat Pathogen heat restraint heat stagnation heat-phlegm heat-toxin in blood level heavenly qi heavenly stems heavenly stems and earthly branches hip bone house of essence-qi without leakage house of kidney house Of original mentality house of tendon human qi human-heavenly-medial qi hyperactive fire hyperactive fire consuming qi hyperactivity Of circuit qi hyperactivity Of liver yang hypoactivity Of circuit qi
+11.13.8.3 14.10.1
+14.10 11.9.5.6
+11.10.1.4.11
+identical nature of human and heavenly qi imbalance between cold andl heat imbalance between physique and qi imbalance between yin and yang immature yang immature yin immature yin and yang improper diet inadequate natural endowment infection injury by seven emotional factors injury Of yang injury Of yin innate essence innate qi inner canthus insecurity Of defensive qi insecurity Of kidney qi insufficiency of both heart and spleen insufficiency of both lung and spleen
+11.4.5.1.1 7.10.1
+7.7.1 6.9.5.2.1
+11.10.1.5.1.1
+
+--- 第 138 页 ---
+GB/I 20348-2006
+insult Of water to heart intact physique-mindl interaction Of yin and yang interdependence of yin and yang interior cold interior deficiency interior excess interior heat internal stirring Of liver wind interosseous space inter-transformation Of yin and yang intruding pathogen invasion of pericardium by heat irregular eating iso-convergent year isthmus of fauces
+11.6.2.4 11.6.2.3
+11.10.1.4.12
+jaundice patient join of subordinate qito dominant qi joint joy as heart emotion
+kidney kidney andl bladder in Pair kidney dominating agility kidney dominating bone kidney dominating ears kidney dominating innateness kidney dominating reception Of qi kidney dominating reproduction kidney dominating storage kidney dominating water metabolism kidney essence kidney essence insufficiency kidney housing will kidney insufficiency with water diffusion kidney intolerating dryness kidney manifesting in hair kidney meridian of foot shaoyin kidney prodlucing bone marrow kidney producing thick saliva 134
+6.5.11.18 6.5.11.12 6.5.11.9 6.5.11.13
+11.10.1.5.6 6.5.11.15
+11.10.1.5.3 6.5.11.17
+
+--- 第 139 页 ---
+GB/r 20348-2006
+kidney qi kidney qi deficiency kidney storing essence kidney system pathogenesis kidney yang kidney yang deficiency kidney yin kidney yin deficiency knee
+11.10.1.5.1
+11.10.1.5。2 6.5.11.3
+11.10.1.5.4 6.8.7
+lacrimal orifice lacrimal Passage large intestine large intestine dominating conveyance large intestine dominating fluid large intestine meridian Of handl yangming larynx larynx pertaining to lung system latent pathogen lateral lower abdomen lateral thorax latest contraction life gate liquid liquid depletion liguid insufficiency of large intestine liquids transformed by five zang (viscera liver liver and gallbladder in Pair liver and kidney from same source liver being firm-characterized zang Viscus liver being yin in substance and yang in function liver blood liver blood deficiency liver depression with spleen insufficiency liver dominating design Of strategy liver dominating eyes liver dominating free flow and rise Of qi liver dominating rise andl dispersion liver dominating tendon liver fire flaming liver housing soul
+6.6.7.2 8.10.2.1
+11.8.2 11.10.1.2.18 6.5.3
+11.10.1.4.2 11.10.2.23 6.5.10.6.1 6.5.10.13
+11.10。1.4.7
+
+--- 第 140 页 ---
+GB/I 20348-2006
+liver intolerating wind liver manifesting in Iail liver meridian Of foot jueyin liver producing tear liver qi liver qi deficiency liver qi stagnation liver storing blood liver system liver system Pathogenesis Lc liver yang liver yang deficiency liver yang Producing wind liver yin liver yin deficiency lodging of heat in thoroughfare-conception meridian loss of essential qi leading to deficiency lower dryness leading to constipation lower energizer lower energizer as sewer lower energizer dominating discharge Iower palpebral margin lower palpebral musculature lower surface of tongue lumbar bone lumbar region lung lung andl large intestine i Pair lung as Canopy lung as container Of phlegm lung 35 delicate zang Viscus lung as Upper source Of water lung collateral injury lung controlling respiration lung dominating management and regulation lung dominating dispersion and ascent lung dominating Iose lung dominating purification and descent lung dominating qi lung dominating regulation Of water passage lung domina lting skin and hair lung dominating snivel lung dominating voice 136
+11.10.1.4.1 11.10.1.4.5
+11.10。1.4.4
+11.10。1.4.3
+11.10.2.30 11.3.2
+11.10.1.2.10
+
+--- 第 141 页 ---
+GB/r 20348-2006
+lung domina一 lting Water Iovement lung housing corporeal soul lung intolerating cold lung linking with all vessels lung manifesting in hair lung meridian of hand taiyin lung qi lung qi deficiency lung qi failing in dispersion Ilung qifailing in purification and descent
+8.10.1.1 6.5.8.1
+11.10.1.2.1 11.10.1.2.4
+11.10.1.2.5
+lung system lung system pathogenesis lung yang lung Yang deficiency lung yin lung yin deficiency lung- kidney qi deficiency lung-kidney yin deficiency
+11.10.1.2.2
+11.10.1.2.3 11.10.2.14 11.10.2.13
+maladjustment between work and rest malarial pathogen male external genitalia malpractice Of heat therapy mandibular angle manifestations Of five zan8 viscera manubrium Of sternum
+6.7.3.5 Co 6.5.4
+IarrOW Cavity mastoid Process measles toxin
+medial malleolus
+medial qi menstruation
+mental exhaustion mentality housed zang meridian meridian and collateral meridian disorder meridian Passage meridian phenomenon meridian qi
+10.6.1.2 6.3.2
+
+--- 第 142 页 ---
+GB/I 20348-2006
+meridian qi deficiency meridian qi disturbance meridian qi exhaustion meridian qi stagnation meridian theory meridian ; channel metal counter-restricting fire metal generating water metal over-restricting wood metal restricting wood metal-featured person Ietatarsus
+miasmal qi middle dryness leading to thirst U middle energizer middle energize as a Iacerater middle energizer dominating transformation middle lower abdomen Iiddle qi mild pathogen mind confusion by phlegm ministerial fire mobility andl changeability moderate fire monarchic fire mother element qi IOuth Iouth as window Of spleen mufflecl metal failing to sound muscle muscle interspace muscular striae mutual change between substance and gi mutual Promotion between heavenly stems Of yin-yang multual promotion between lung and kidney mysterious house
+11.10.1.1.10
+11.10。1.2.12
+Iasal cavity nasal septurn nasopharynx natural endowment natural harmony of yin-yang 138
+
+--- 第 143 页 ---
+GB/r 20348-2006
+natural life sPan nine orifices nol-endo-exogenols CaUse non-interaction Of heart andl kidney normal circuit qi
+IOSe being window of lung nose bridge nostril nutrient level
+nutrient qi nutrient qi derivedl from middle energizer nutrient qi moving in vessels nutrient-yin injury
+occipital bone ocular muscle onset Of disease opposite point Of movement opposition between yin and yang Orbit Organ Of drainage origin Of body origin Of life original qi ostium Of uterus outburst of heart and stomach fire Outer Canthus OTeI-- -consumption Of heart nutriment overexertion leading to qi consumption over-joy leading to qisluggishness over-restriction among five elements Over-restriction and counter-restriction amolg five elements Overstrain
+7.7.3 6.7.5.1.3
+palpebral margin palpebral musculature pathogen attack in deficiency condition Pathogenesis pathogenesis
+
+--- 第 144 页 ---
+GB/I 20348-2006
+pathogenesis of defense level pathogenesis of defense-qi-nutrient-blood system pathogenesis Of exterior andl interior pathogenesis Of five endogenous qi Pathogens pathogenesis of jueyin meridian pathogenesis of shaoyang meridian pathogenesis of shaoyin meridian pathogenesis Of six meridians pathogenesis of taiyang meridian Pathogenesis of taiyin meridian pathogenesis Of triple energizer pathogenesis of yangming meridian pathogenesis theory Pathogenic factors pathogenic qi pathological diathesis pathological product patient with dampness patient with frequent seminal loss pectoral qi penis penis and testes pensiveness as emotion Of spleen pensiveness injuring spleen pensiveness leading to qistagnation pericardium pericardium meridian of hand jueyin periumbilical region person Of shaoyang Person Of shaoyin Person of taiyang person Of taiyin perspiration being liquid of heart pestilent qi pestilent toxin Pharynx pharynx pharynx and larynx pharynx pertaining to stomach system Philtrum phlegm phlegm and fluid-retention phlegm-damp diathesis 140
+11.12.3 11.12.5
+
+--- 第 145 页 ---
+GB/r 20348-2006
+phlegm-fire disturbing heart phlegm-heat accumulated in lung phlegm-stasis producing wind physical exhaustion physique Placenta pleuro-diaphragmatic space plump Person plump , fat, and stout people Point Of movement POOr appetite and digestion predominance of yang leading to heat predominance Of yang making yin suffer predominance of yin leading to coldl predominance of yin making yang suffer predominant dampness causing soggy diarrhea predominant dampness weakening yang predominant heat causing swelling Pregnancy preponderance Of cold or heat preponderance Of yin Or yang preponderated yang constitution preponderated yin constitution Prevention Prevention Of progress of disease Preventive treatment production of phlegm by spleen deficiency production Of windl by spleen deficiency Prostration Of yin and yang Pubic bone Dupil
+11.10.1.1.9
+11.10.1.2.9.1 11.9.1.6
+6.7.5.4.1.3 6.8.4.4
+9.2.6.1 9.2.6
+11.10。1.3.19
+11.9.3.1 11.9.3.2 11.9.5.7
+11.12.6.1 11.4.1
+11.10.1.3.10 11.10.1.3.9 11.4.5
+qi qi as commander of blood qiat sides qi blockage qi controlling blood qi controlling fluid qi counterflow qi deficiency qi deficiency andl blood stasis qi deficiency with abdlominal fullness
+14.7.4 11.7.1.2
+11.7.1.3 11.7.1.1
+
+--- 第 146 页 ---
+GB/I 20348-2006
+qi depression qi dominating warmth qi generating blood qi generating fluid qi level qi movement qi moving blood qi moving fluid qiof five circuit qiorbiculus qi pathway qi Prostration qi prostration following blood loss qi prostration following liquid depletion qi sinking qi stagnation qi stagnation and blood stasis qi transformation qi transformation in bladder qi。 blood, fluid and liquid, and essence qi-blood deficiency diathesis
+6.9.5.15.1.3
+rage injuring liver rage leading to qi ascending rampancy Of heart fire rare disease often caused by phlegm reducing child-element in excess condition regular pathogen regulation Of qi-blood reinforcement after elimination reinforcing mother-element in deficiency condition relapse relapse due to improper diet relapse due to overstrain repelling Of yin-yang reproduction-stimulating essence reservoir Of five zang and six ful viscera reservoir Of twelve meridians reservoir Of yang meridians reservoir Of yin meridians residence of intelligence restricted object 142
+10.4.1.1 11.10.1.1.5 10.7.1.5
+11.4.4 6.5.11.5。2.1
+
+--- 第 147 页 ---
+GB/r 20348-2006
+restriction among five elements restriction andl generation among five elements retained fluid retaliatory qi retention Of cold-dampness in spleen retina rich food rise and fallof circuit and qi rise Of circuit and fall of qi rise of qi and fallof circuit rising Of deficiency-yang rising, falling, exiting and entering root Of nose
+11.10.1.3.8
+routine treatment
+sacrum and coccyx same celestial correspondence same treatment for different diseases seasonal pathogen L seeking disease cause from syndrome differentiation Senen
+semen chamber seminal orifice
+6.5.11.5。2.2
+sensation transmission along meridians sense Organs and orifices separation between yin and yang separation between yin and yang separation Of the refined from residue Seven injuries SeVen Orifices
+sexual exhaustion sideward counterflow Of liver qi
+11.10.1.4.6
+simultaneous elimination and reinforcement sinking Of middle qi six climatic influences six essentials six fu viscera six fu viscera descended in function six ful Viscera unobstructedl in function Six qi sixty-year Cycle
+
+--- 第 148 页 ---
+GB/I 20348-2006
+Skin skin and hair skull small intestine small intestine dominating digestion small intestine dominating liquid small intestine dominating reception Of residue as container small intestine meridian Of handl taiyang soggy diarrhea solitary yang failing to rise solitary yin failing to icrease sound yin and firm yang source Of gralary supply spine spine marrOw spirit adhering t0 vessel spleen spleen and stomach in Pair spleen as source Of phlegm spleen as source Of qi-blood formation spleen deficiency with dampness retention spleen dominating acquirement spleen dominating blood control spleen dominating limbs spleen dominating mouth spleen dominating mllscle spleen dominating rise Of the clear spleen dominating transportation andl transformation spleen having non-dominant season spleen housing nutrient spleen housing thought spleen intolerating dampness spleen manifesting in lips spleen meridian Of foot taiyin spleen Producing thin saliva spleen qi spleen qi deficiency spleen system spleen system pathogenesis spleen yang spleen yang deficiency spleen yin 144
+11.10.1.3.6
+6.5.9.16 6.5.9.1
+11.10.1.3.1 6.5.9.4
+11.10.1.3.3
+
+--- 第 149 页 ---
+GB/r 20348-2006
+spleen yin deficiency spleen-kidney yang deficiency spleen-stomach weakness spleen-stomach yin deficiency stagnated bloodl stagnated heat in liver meridian stagnation Of heat in blood level stagnation Of heat in gallbladder meridian stagnation Of pathogen in lung-defense level stagnation Of pathogen in shaoyang meridian starting and terminal points Of meridian stealthy Pathogen stirring Of wind by yin deficiency stomach stomach cavity stomach cold stomach dominating descent stomach dominating decomposition stomach dominating reception stomach dominating residue descent stomach fluid stomach heat stomach meridian Of foot yangming stomach Preferring softness and moisture stomach qi stomach qi deficiency stomach yang stomach yang deficiency stomach yin stomach yin deficiency stomach-intestinal exCessiveness
+11.10。1.3。2
+11.10.1.4.9 11.13.8.2
+11.10.1.4.14 11.13.1.1
+11.10.1.3.14 6.6.5.9
+11.10.1.3.15
+11.10.1.3.11 6.6.5.5
+11.10.1.3.12 6.6.5.6
+11.10.1.3.13 11.12.2.3
+stout Person strengthening healthy qi strengthening healthy qiand eliminating pathogen striae strong defensive qi and weak nutrient qi strong spleen being pathogen resistant subordinate qi subordination Of circuit substance and qi substance contained zang substance transformation sudden onset
+11.12.1.1。1 6.5.9.9
+
+--- 第 150 页 ---
+GB/I 20348-2006
+sudden prostration of heart yang summer attributing to burning heat summerheat attributing to rise and dispersion summerheat Pathogen sulmmerheat tending to disturb heart summerheat tending to have dampness involved superficial collateral supra-orbital bone suprapubic region surface Of tongue surplus Of blood surplus Of bone surplus Of tendon sympton IOot-cause, non-urgency and urgency
+11.10.1.1.3.1
+10.2.3.3 8.20.1
+tendon making strength tendons along twelve meridians tendons and ligaments terrestrial effect terror leading t0 qi sinking tertiary collateral the deeper the heat, the severer the limb coldness the milder the heat。 the milder the Iimb coldness theory Of circuit-qi theory of qi theory Of three categories of disease calse theory of visceral manifestation theory, principle, prescription and medicinal therapeutic principle therapeutic principle thoroughfare vessel thoroughfare-conception meridian disorder thoroughfare-conception meridian insecurity those dominated by five zan8 those housed i five zang those intoleratedl by five zang three categories Of disease cause three yang meridians of hand three yin meridians Of foot three yin meridians of foot three yin meridians of hand throat
+14.7.3 10.4.5.1
+8.14.3 11.10.2.27
+6.5.1 6.5.5
+
+--- 第 151 页 ---
+GB/r 20348-2006
+tip Of nose tip Of nose tongue tongue base tongue being window Of heart tongue body tongue reflecting sign Of heart tongue root tonsils
+top Of five zang viscera toxin
+traditional Chinese medicine (TCM) transformation from excess into deficiency transformation Of deficiency and excess transformation Of pathogen in shaoyin into cold tralsformation Of pathogen in shaoyin into heat transformation Of qi depression into fire transportation Of transformed products without storing them traumas trea lting blood for qi disorder treating both symptom and root cause treating coldness with coldness treating coldness with heat treating deficiency with reinforcement treating diarrhea with purgatives treating excess with expelling treating fu for zan8 Viscus disease treating hotness with coldness treating hotness with hotness treating lower portion for upper disorder treating qi for bloodl disorder treating root cause for non-urgency treating stuffiness with tonic treating symptom for urgency treating upper portion for lower disorder treating Yang for reinforcing yin treating yang for yin disorder treating yin for reinforcing yang treating yin for yang disorder treating zang for fu viscus disease treatment contrary to routine treatment in accordance with place
+11.12.5.2 11.12.5.1 11.7.1.5.1.1
+13.3.4 13.2.4
+13.18 13.11.4
+
+--- 第 152 页 ---
+GB/I 20348-2006
+treatment in accordance with individual treatment in accordance with time treatment Of disease in terms Of root Cause treatment Of yang for yin disease treatment Of yin for yang disease treatment UPon syndrome differentiation triple energizer triple energizer meridian of hand shaoyang true cold with false heat true deficiency with false excess trle excess With false deficiency true heat with false cold true Or false cold and heat trle Or false excess and deficiency turbid phlegm obstructing lung twelve divergent meridians twelve meridians twelve skin regions twenty-five yin-yang constitutions
+11.10。1。2.9
+uniqle fu Visclls unique zang Viscus universe qi Eo un-restricted object upper cold and lower heat upper dryness leading to cough Upper energizer UPPer energizer as 6 SPrayer UPPer energizer dominating reception Upper heat and lower cold upper palpebral margin Upper Palpebral musculature Upper surface Of tongue urino-genitals andl anus as Window Of kidney uterine collateral uterine vessel Uterus uterus With its appendages UVula
+6.9.5.7.1 6.9.5.8.1
+6.7.5.1.2 6.7.5.1.1
+
+--- 第 153 页 ---
+GB/r 20348-2006
+Vaginal orifice Vessel
+Vessel as house of blood visceral manifestation visceral manifestation
+warm pathogen Warm-dryness Water counter-restricting earth Water generating woodl water Orbiculus Tater over-restricting fire Vater restricting fire water-featured person Waxing-waning between yin andl yang weak defensive qi and strong nutrient qi white Of eye whole abdomen wind attributing to mobility wind attributing to opening and releasing wind being leading cause Of diseases wind matching jueyin Wind orbiculus Wind pathogen windl tending to attack yang portion Of body wind-cold Wind-cold attacking lung Wind-dampness Wind-dryness wind-heat Wind-heat in liver meridian wind-heat invading lung Wing Of nose Wisdom tooth wood counter-restricting metal wood generating fire wood over-restricting earth wood restricting earth wood-featured Person
+6.9.5.15.1.5
+11.12.1.1.2 6.9.5.10
+6.9.5.15.1.4
+10.2.1.2 10.2.2.4
+11.10.1.2.7 10.2.4.6
+11.10。1.4.8
+5.15.1 5.12.3
+
+--- 第 154 页 ---
+GB/I 20348-2006
+Yang deficiency diathesis yang deficiency leading to cold yang forming qi Yang heel vessel yang injury with yin involved yang link vessel yang Pathogen yang Prostration yang qi Yang within yang yang Within yin yang-heat diathesis yin yin and yang yin and yang yin deficiency diathesis yin deficiency leading to heat yin deficiency resulting in rampant fire yin deficiency with yang hyperactivity yin exhaustion and yang collapse yin forming substance yin heel vessel yin injury by blazing heat yin injury with yang involved yin link vessel yin Or yang injury with yang Or yin ivolvedl yin pathogen yin Prostration yin qi yin within yang yin within yin yin-cold diathesis yin-yang theory
+10.1.5.1 11.4.5。2
+11.4.2.2.3 11.4.2.2.2
+Za1g and fu in Dair Za1g moving qi to fu zang-fu Viscera zalg-fu1 visceral qi zang-ful Viscera pathogenesis
+7.7.5 11.10
+
+--- 第 156 页 ---
+中 华 人 民 共 和 国 国 家 标 淮 中医基础理论术语 GB/I 20348-2006
+中国标淮出版社出版发行
+北京西城区复兴门外三里河北街16号 邮政编码:100045 Ittp : // wwW.SPc.net. cn 电话:(010)51299090,68522006 2006年11月第-版
+书号:155066.1-28323
+版权专有 侵权必究 举报电话:(010)68522006
+GB/T 20348-2006

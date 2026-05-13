@@ -1,0 +1,414 @@
+--- 第 1 页 ---
+ICS 01.040.11 CCS C 10
+中华人民共和国国家标准 GB/T 42467.2--2023
+中医临床名词术语 第2部分:外科学
+Clinical terminology 0[ traditional Chinese medicinc- Part 2: Hxternal ncdicinc
+2023-03-17 发布
+2023-03-17 实施
+国家市场监督管理总局 发 布 国家标准化管理委员会
+
+--- 第 2 页 ---
+GB/T 42467.2-2023
+目 ^次
+前言 引言 1 范围 2 规范性引用文件
+3 总论 4 疮疡类疾病 5 乳房疾病- 6 泌尿生殖系统疾病一 瘿瘤岩疾病 8 周围血管疾病一 9 其他 参考文献
+索引
+
+--- 第 3 页 ---
+GB/T 42467.2-2023
+前 ^言
+本文件按照 GB/T 1.1一2020《标准化工作导则 笫1部分:标准化文件的结构和起草规则》的规定 起草。 本文件是 GB/I 42467《中医临床名词术语》笫2部分。 GB/I 42467己经发布了以下部分: -笫1部分:内科学; 第2部分:外科学; 笫3部分:皮肤科学; 第4部分:肛肠科学; 笫5部分:骨伤科学; 笫6部分:妇科学; 笫7部分:儿科学; 笫8部分:眼科学; 笫9部分:耳鼻喉科学= 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。 本文件由国家中医药管理局提出 _ 本文件由全国中医标准化技术委员会(SAC/TC 478)归口 本文件起草单位:中国中医科学院中国医史文献研究所 ,全国科学技术名词审定委员会中医药学名 词审定委员会.中华中医药学会.中国中医科学院广安门医院 ,广东省申医院 ,北京中医药大学东直门 医院。 本文件主要起草人:朱建平 宋坪.洪梅 高新颜 蔡景峰 苏祥飞.裴晓华.李曰庆曹建春 陈前军 张耀圣.杨柳 ,冯雪
+
+--- 第 4 页 ---
+GB/T 42467.2-2023
+引^言
+中医药学是我国传统的科学技术中唯一能完整地保留至今并以自身独特的体系仍在继续发展的学 科 ,有很强的生命力。这种生命力来自于它所具有的独特理论体系及确切的临床疗效。中医药独特的 理论是由独特的概念构成的 ,而中医药独特的概念是由中国独特的语言所构成的中医药术语来表述的 中医药术语的标准化,是中医药学制定标准 学科规范的基础性工作 ,是一项十分重要的系统工程。 它对于中医药知识的传播 ,国内外医药交流.学科与行业间的沟通 ,中医药科技成果的推广使用和生产 技术的发展 ,中医药书刊和教材的编辑出版.特别是对中医药现代化.产业化 国际化 ,都具有十分重要 而深远的意义. GB/T 42467《中医临床名词术语》是指导中医教学医疗.科学研究 管理.生产 经营 新闻出版及 学术交流中有关"中医临床名词术语"规范使用的基础性和通用性标准。按照国家中医药管理局中医药 重点学科建设专家委员会中医药学科建设规划指导目录,GB/T 42467《中医临床名词术语》由9个部分 构成。 笫1部分:内科学。目的在于规范内科疾病名词术语的使用 笫2部分:外科学。 目的在于规范外科疾病名词术语的使用 笫3部分:皮肤科学。 目的在于规范皮肤科疾病名词术语的使用_ 笫4部分:肛肠科学 目的在于规范肛肠科疾病名词术语的使用 目的在于规范骨伤科疾病名词术语的使用 -笫 6都分;婿5学 6部分:妇科学。 目的在于规范妇科疾病名词术语的使用 笫7部分:儿科学= 目的在于规范儿科疾病名词术语的使用 笫8部分:眼科学。 目的在于规范眼科疾病名词术语的使用 笫9部分:耳鼻喉科学。 目的在于规范耳鼻喉科疾病名词术语的使用 GB/T 42467《中医临床名词术语 》选词原则:坚持能中不酉 _切合临床实用.相对的完整性;选词范 围:以中医各专科疾病为主 ,适当选取部分西医病名且属中医优势病种 ,概念内涵明确(如糖尿病视网膜 病娈 子宫内膜异位症等).中医文献原无记载属新近出现的疾病(如艾滋病等).部分古病名(如心衰,肾 衰等)= 本文件规范的外科疾病名词术语是目前本领域专家的长期共识,而临床上出现的新疾病 ,尚未规范 的新病名 ,有待临床发展和学术进步 ,领域专家达到共识后 ,予以补充。
+
+--- 第 5 页 ---
+GB/T 42467.2-2023
+中医临床名词术语 第2部分:外科学
+1 范围
+本文件界定了中医外科学总论.疮疡类疾病.乳房疾病 ,泌尿生殖系统疾病 ,瘿瘤岩疾病 ,周围血管 疾病及其他疾病等术语的中文名.英文名.定义。 本文件适用于中医教学 ,医疗.科学研究.管理.生产 经营 ,新闻出版及学术交流等。
+2 规范性引用文件
+本文件没有规范性引用文件
+3 总论
+中医外科学 dermatology Of traditional Chinese medicine; traditional Chinese dermatology: TCM dermatology 以中医药理论为指导.重点研究以人体体表和窍道为主要表现的外科疾病证治规律及预防保健的 临床中医学
+疮疡类疾病
+疮疡 sore and ulcer [disease/disorder一 (1)各种致病因素侵袭人体后引起的体表化脓性疾病 (2)一切体表外科疾患 4.1.1 肿疡 SwoIlen sore 尚未成脓或巳成脓而未溃的疮疡 4.1.2 溃疡 ulcer 疮面破溃的疮疡。 4.2
+疖 furuncle; boil 以肌肤浅表部位红肿疼痛 ,范围较小为主要表现的急性化脓性疾病 4.2.1 暑疖 summer boil 以夏季好发于头面部为特征的疖
+
+--- 第 6 页 ---
+GB/I 42467.2-2023
+石疖 stony furuncle 以初起粟米样硬性有头为特征的疖 4.2.3 软疖 SOft furuncle 以初起光软无头为特征的疖 4.2.4 蝼蛄疖 mole cricket furuncle; folliculitis abscedens et suffodiens 以肿势虽小 ,但常一处未愈.他处叉发.相联如蝼蛄串穴之状为特征的疖 注: 相当于穿掘性毛囊炎。 4.2.5 疖病 furunculosis 以疖多发.反复发作.缠绵不愈为主要表现的疾病 = 4.2.5.1 发际疖 hairline furuncle; multiple folliculitis O[ nape 发际疮 生于项后发际处的疖病 = 注: 相当于项部多发性毛囊炎。 4.2.5.2 坐板疖 seat furuncle; multiple folliculitis O[ buttock 坐板疮 生于臀部的疖病 _ 注:相当于臀部多发性毛囊炎。 4.3 疔疮 ding Lsore] deep-rooted sore 好发于颜面四肢.以形小根深.坚硬如钉.肿痛灼热.易于走黄.损筋伤骨为特征的疮疡= 4.3.1 颜面疔疮 facial ding; facial boil; facial deep-rooted sore 生于颜面的疔疮 _ 4.3.1.1 眼胞疔 eyelid ding 生于眼胞的疔疮 4.3.1.2 虎须疔 beside philtrum ding 生于人中两旁的疔疮 4.3.1.3 锁口疔 mouth-locking ding 生于口角的疔疮 _
+
+--- 第 7 页 ---
+GB/T 42467.2-2023
+反唇疔 ding inside lip 生于两唇内里的疔疮 。 4.3.1.5 唇疔 ding Of lip 生于唇部的疔疮 4.3.1.6 鼻疔 nasal ding 生于鼻内或鼻冀.鼻尖部的疔疮。 4.3.1.7 眉疔 ding 0f eyebrow 生于眉部的疔疮 4.3.1.8 颧疔 zygomatic ding; Cheek boil 生于颧部的疔疮 _ 4.3.1.9 承浆疔 chengjiang (CV 24) ding; chin boil 生于颏唇沟正中凹陷处承浆穴部位的疔疮 4.3.1.10 人中疔 renzhong (GV 26) ding: philtrum boil 生于人中沟人中穴部位的疔疮 4.3.1.11 耳疔 ear ding: boil of external auditory meatus 生于外耳道的疔疮 4.3.2 手足疔疮 ding 0f hand and foot; deep-rooted sore 0f hand and foot 生于手足部位的疔疮 4.3.2.1 蛇头疔 snake-head ding: Whitlow 以指端肿痛 ,形似蛇头为特征的疔疮 注:相当于化脓性指头炎。 4.3.2.2 蛇腹疔 snake-belly ding 以指腹肿痛.状似蛇腹为特征的疔疮 4.3.2.3 托盘疔 tray-shaped palmar ding: midpalmar space infection 生于手掌中心的疔疮 = 注:相当于掌中间隙感染。
+
+--- 第 8 页 ---
+GB/I 42467.2-2023
+4.3.2.4 蛇眼疔 snake-eye ding; paronychia 生于甲缘 ,状似蛇眼的疔疮 _ 4.3.2.5 蛀节疔 interphalangeal ding 生于手指骨节闻的疔疮 4.3.2.6 合谷疔 hegu (LI 4) ding 生于虎[合谷穴处的疔疮 4.3.2.7 蛇背疔 snake-back ding 生于指甲后的疔疮 4.3.2.8 沿爪疔 ding along nail edge 生于爪甲边缘的疔疮。 4.3.2.9 水自疔 palmar blister ding 以手部掌侧皮下起明亮黄疙瘩.挑破去其恶水即愈为特征的疔疮 4.3.2.10 足底疔 ding 0f sole 生于足底部的疔疮 4.3.3 红丝疔 red filament; acute Iymphangitis 发于四肢 ,以皮肤呈红丝显露.迅速向上走窜.疼痛发热为主要表现的急性感染性疾病 注: 相当于急性淋巴管炎。 4.3.4 烂疔 ulcerated ding; gas gangrene 以局部热肿胀疼痛 ,皮色暗红 ,迅速腐烂 ,稀薄如水 ,溃后流出臭秽脓液 ,易并发走黄.可危及生命 为主要表现的急性化脓性疾病_ 注:相当于气性坏疽。 4.3.5 疫疔 pestilent ding: Cutaneous anthrax 接触疫畜染毒而发 ,以初起为虫叮水疱.很快干涸坏死呈脐凹.全身症状明显 ,可并发走黄为主要表 现的急性传染性化脓性疾病 注:相当于皮肤炭疽。 4.4 走黄 running yellow septicemic furunculosis 疔疮火毒炽盛,走散入血 ,内攻脏腑的一种危急重症 注:包括败血症 ,毒血症.脓血症 549
+
+--- 第 9 页 ---
+GB/T 42467.2-2023
+痈 abscess Cdisease_ 外痈 生长于皮肉之闻.以局部光软无头 ,红胂疼痛 ,结块范围多在 6 cm ~ gcm 大小 ,发病迅速.易胂 ,易 溃.易敛 ,或有恶寒.发热.口渴等全身症状为主要表现的急性化脓性疾病 4.5.1 皮肤浅表脓肿 Cutaneous abscess 生长于体表皮肉之闻.病位较浅的急性化脓性疾病 4.5.2 颧痈 rygomatic abscess 生于颧部的痈 4.5.3 颏痈 Chin abscess 生于颏部的痈 4.5.4 托腮痈 parotid gland region abscess 生于腮部的痈_ 4.5.5 颊车痈 jache (ST 6 )abscess buccal abscess 生于耳下颊车穴处的痈 4.5.6 臂痈 arm abscess 生于臂部的痈_ 4.5.7 冬瓜串 uper arm abscess 生于上臂的多发性痈 4.5.8 肘痈 elhow abscess 生于肘部的痈_ 4.5.9 腕痈 wrist abscess 生于手腕部的痈 4.5.10 丫痈 finger web abscess 生于手丫歧骨缝闻的痈_ 4.5.11 胁痈 hypochondrium abscess rib-side abscess 生于季肋处的痈
+
+--- 第 10 页 ---
+GB/I 42467.2-2023
+4.5.12 腹皮痈 belly abscess 生于腹部皮里膜外的痈 4.5.13 中脘痈 zhongwan (CV 12 )abscess 生于中脘部的痈 4.5.14 脐痈 umbilical abscess 生于脐部的痈_ 4.5.15 腰带痈 abscess around waist; perilumbar abscess 环腰而生的痈_ 4.5.16 黄瓜痈 paravertebral abscess 生于背部脊柱两旁的痈 4.5.17 悬痈 huiyin (CV 1 )abscess 生于会阴穴处的痈。 4.5.18 股痈 thigh abscess 股疽 生于股内外侧的痈 4.5.19 伏兔痈 futu (SI 32)abscess 伏兔疽 生于大腿正面的痈 4.5.20 膝痈 knee abscess 生于膝盖的痈 4.5.21 膝弯痈 poples abscess 生于胴窝委中穴外的痈 4.5.22 委中毒 weizhong (BL 40 )abscess aCutC pyogenic popliteal Iymphadenitis 生于胭窝部位委中穴的痈= 注:相当于酉医的胭窝部急性化脓性淋巴结炎。 4.5.23 痰毒 phlegm toxin 发于颈.腋.胯腹部淋巴结的痈
+
+--- 第 11 页 ---
+GB/T 42467.2-2023
+颈痈 cervical absCeSS aCule pyogenic Iymphadenitis Of neck 生于颈部两侧的痈 注: 相当于西医的颈部急性化脓性淋巴结炎。 4.5.23.2 腋痈 axillary abscess; acute pyogenic axillary Iymphadenitis 生于腋窝的痈 注: 相当于酉医的腋部急性化脓性淋巴绪炎。 4.5.23.3 胯腹痈 inguinal abscess; acute pyogenic inguinal Iymphadenitis 生于胯腹部的痈_ 注: 相当于酉医的腹股沟急性化脓性淋巴结炎。 4.5.24 产后痈 postpartum abscess 产后妇人所发的痈 4.6
+发 Cellulitis 病变范围较痈大的急性化脓性疾病 4.6.1 环项发 cervical cellulitis 生于颈项部的发 4.6.2 锁喉痈 throat-locking cellulitis 生于结喉处的发。 4.6.3 手发背 cellulilis Of hand dorsum 生于手背部的发。 4.6.4
+臀痈 gluteal cellulitis 生于臀部肌肉丰厚处的发。 4.6.5 三里发 zusanli (ST 36) cellulitis 39 生于足三里穴处的发。 4.6.6
+腓喘发 Calf cellulitis 生于小腿肚的发_ 4.6.7 足发背 Cellulilis Of foot dorsum 生于足背部的发。
+
+--- 第 12 页 ---
+GB/I 42467.2-2023
+4.7 丹毒 erysipelas 以皮肤突然发红成片 ,色如涂丹为主要表现的急性感染性疾病 _ 4.7.1 内发丹毒 endogenous erysipelas 发于躯干部的丹毒_ 4.7.2 抱头火丹 head erysipelas 发于头面部的丹毒 4.7.3 5249 流火 shank erysipelas 发于小腿足部的丹毒 4.8
+疽 j; carbuncle and abscess 发生于皮肉筋骨的化脓性疾病 注: 分有头疽.无头疽。 4.8.1 有头疽 Cheaded] carbuncle 生长于肌肤闻的疽 ,以局部初起皮肤上即有粟粒脓头 ,红肿热痛 ,易向深部及周围扩散.脓头相继增 多.溃烂后状如莲蓬蜂窝为特征的急性化脓性疾病 注:相当于酉医的痈 4.8.1.1 玉顶疽 Vertex carbuncle 生于头顶部的有头疽。 4.8.1.2 眉心疽 glabellar carbuncle 生于眉心处的有头疽。 4.8.1.3 鬓疽 carbuncle Of temple 生于鬓角 ,太阴穴处的有头疽 4.8.1.4 颧疽 Tygomatic carbuncle 生于颧部的有头疽。 4.8.1.5 脑疽 nape carbuncle 生于项部 ,易致内陷的有头疽 4.8.1.6 夭疽 carbuncle 0f mastoid 生于耳后高骨处的有头疽。
+
+--- 第 13 页 ---
+GB/T 42467.2-2023
+夭柱疽 dazhui(GV 14) carbuncle 生于项后高骨大椎穴处的有头疽。 4.8.1.8 肩疽 shoulder carbuncle 生于肩部的有头疽= 4.8.1.9 石榴疽 Olecranon Carbuncle 发于肘尖部的有头疽 4.8.1.10 膻中疽 danzhong(CV 17 )carbuncle 生于膻中穴位的有头疽= 4.8.1.11 脐上疽 supra umbilical carbuncle 生于脐上的有头疽 _ 4.8.1.12 少腹疽 lateral Iower abdominal carbuncle 生于少腹部的有头疽 4.8.1.13 背疽 carbuncle 0f back 生于背部的有头疽 4.8.1.14 对脐发疽 contra-umbilicus carbuncle 生于背部与脐相对处的有头疽 4.8.1.15 厉疽 carbuncle On lateral aspect 0f foot 生于足旁的有头疽 4.8.1.16 疽毒内陷 inward sinking O[ carbuncle toxin 有头疽毒不外泄.反陷入里的危急重症_ 57N9 4.8.1.17 内陷 inward sinking 三陷变局 火毒炽盛,正气内虚 ,毒不外泄 ,反陷入里.内传脏腑的危急重症 注:分火陷 ,干陷.虚陷 = 4.8.1.17.1 火陷 fire inward sinking 津液不足.火毒炽盛 ,复因挤压疮廿 ,或治疗不当或失肘.以致正不胜邪 ,毒邪客于营血 ,内犯脏腑而 成的危急重症
+
+--- 第 14 页 ---
+GB/I 42467.2-2023
+4.8.1.17.2 干陷 dryness inward sinking 气血两亏.正不胜邪 ,不能酿化为脓,载毒外泄 ,以致正愈虚.毒愈盛.内闭外脱的危急重症。 4.8.1.17.3 虚陷 deficiency inward sinking 毒邪虽己衰退.正气大伤 ,脾气不复 肾阴亦衰.以致生化乏源 ,阴阴两竭.余毒走窜入营的危急重症。 4.8.2 无头疽 headless abscess ; suppurative osteomyelitis and arthritis 发生于骨骼与关节间的疽。 注: 包括化脓性骨髓炎.化脓性关节炎。 4.8.2.1 附骨疽 bone-attaching abscess suppurative osteomyelitis 毒邪深袭.附着于骨的无头疽 注:相当于化脓性骨髓炎。 4.8.2.1.1 急性附骨疽 acute bone-attaching abscess; acute suppurative osteomyelitis 以发病急.寒战高热.局部肿痛为特征 ,或形成脓肿阶段的附骨疽。 4.8.2.2 慢性附骨疽 chronic bone-attaching abscess; chronic suppurative osteomyelitis 由急性期经久迁延而成.或开放性骨折染毒而发.以形成窦道 ,排出脓液或死骨为特征的附骨疽。 4.8.2.3 井疽 precardial abscess xiphoid abscess 生于心窝部的无头疽。 4.8.2.4 环跳疽 huantiao(GB 30 )abscess; suppurative coxitis; osteomyelitis around huantiao(GB 30) 生于髋部环跳穴处 ,以漫肿疼痛 ,影响髋关节活动.全身症状严重 ,溃脓难收.并易致残为特征的无 头疽 4.8.2.5 尾闾发 coccygeal abscess 生于尾骶部的无头疽。 4.8.2.6 胫疽 shank abscess; suppurative osteomyelitis Of tibia 生于小腿胫骨的无头疽 相当于胫骨化脓性骨髓炎 4.8.2.7 足踝疽 ankle abscess 以踝关节灼热肿胀.疼痛彻骨.活动受限.寒战高热为特征的无头疽 4.9 发颐 suppurative parotitis 以颐颔肿胀疼痛.张口受限 ,伴发热为主要表现的疾病 注: 相当于化脓性腮腺炎。 10
+
+--- 第 15 页 ---
+GB/T 42467.2-2023
+4.10 无名肿毒 innominate swelling toxin; acute subcutaneous pyogenic infection 以不明原因所致的体表局部骤发肿痛为主要表现的疾病 4.11 流注 deep multiple abscess 以脓肿好发于肌肉深部.漫肿疼痛.皮色如常 ,此处未愈.他处又发为主要表现的疾病 = 4.11.1 暑湿流注 deep multiple abscess due t0 summer dampness 夏秋季节发生于肌肉深部的流注。 4.11.2 余毒流注 deep multiple abscess due to remanent toxin 余毒不尽.毒邪走散 ,以疮疡伴有转移性脓肿 ,寒战高热.葚至有神昏谵语等全身症状为特征的 流注。 4.11.3 瘀血流注 deep multiple abscess due to static blood 以局部肿块呈带状.红肿刺痛.按之坚硬 ,可兀处串连为特征的流注。 4.11.4 髂窝流注 deep multiple abscess Of iliac fossa 发生于髂窝部的流注。 4.12 痨病 consumptive disease; phthisis 以骨蒸潮热.消瘦 ,盗汗,或可检出结核杆菌等为主要表现的疾病 4.12.1 流痰 flowing phlegm; tuberculosis 0f bone and joint 发生于骨和关节闻的慢性化脓性疾病_ 注:相当于骨与关节结核。 4.12.1.1 龟背痰 tortoise-back phlegm; thoracic spine tuberculosis 生于胸背部 ,以易损伤脊骨而成龟背之状为特征的流痰。 4.12.1.2 肾俞虚痰 spinal tuberculosis in shenshu(BL 23 发生于肾俞穴处的流痰。 4.12.1.3 肾俞漏 shenshu (BL 23 ) fistula 发生于肾俞穴处的流痰.溃后难敛而形成窦道的疾病 = 4.12.1.4 附骨痰 bone-attaching phlegm; tuberculosis 0[ hip joint 生于髋关节部的流痰。
+
+--- 第 16 页 ---
+GB/I 42467.2-2023
+鹤膝痰 CranC s kneC phlegm; tuberculosis Of knee joint 生于膝关节 ,以月久膝肿粗大.上下股胫枯细.形如鹤膝为特征的流痰。 4.12.1.6 腕疽 tuberculous arthritis O[ wrist 发生于腕关节的流痰。 4.12.1.7 蜣螂蛀 dung beetle erosion; tuberculosis 0f finger joint 生于手指骨节.以不红不热不痛 ,渐次肿坚.形如蝉肚 屈伸艰难.月久方知木痛为特征的流痰。 4.12.1.8 穿拐痰 tuberculous arthritis Of the ankle joint 发生于踝关节的流痰。 4.12.1.9 足跟疽 tuberculosis 0f heel 发生于足跟部的流痰= 4.12.1.10 胁疽 chest and hypochondrium tuberculosis 发生于胸胁部的流痰 4.12.1.11 肋疽 tuberculosis Of costal region 发生于肋部的流痰。 4.12.1.12 渊疽 subaxillary tuberculosis 发生于腋下的流痰。 4.12.2 瘰疬 cervical scrofula 以颈部缓慢出现豆粒大小圆滑肿块.累累如串珠 ,不红不痛.溃后脓水清稀 ,夹有败絮状物.易成窦 道为主要表现的痨病 注:相当于颈部淋巴结结核。 4.12.2.1 蟠蛇疬 coiled snake scrofula; pericervical scrofula 以绕颈项串生 ,如蛇盘绕为特征的瘭疬 4.12.3 马刀侠瘿 axillary, chest and hypochondrium scrofula 发生于腋下及胸胁部淋巴结的痨病 4.12.4 鼠瘘 scrofula with fistula 疾病月久.淋巴结成脓溃破并形成窦道的痨病
+
+--- 第 17 页 ---
+GB/T 42467.2-2023
+4.12.5 缺盆疽 quepen (ST 12) scrofula; scrofula in supraclavicular fossa 发生于锁骨上缺盆穴处淋巴结的痨病 4.13
+褥疮 bedsore; decubitus 长期卧床.躯体重压引起的慢性溃疡
+5 乳房疾病
+乳痈 breast abscess acute mastitis 乳房的急性化脓性疾病 5.2 粉刺性乳痈 plasma cell mastitis ; comedomastitis 以乳腺导管扩张.浆细胞浸润为病娈基础的慢性非细菌性化脓性乳房疾病 注: 相当于浆细胞性乳腺炎。 5.3
+乳发 mammary cellulilis 以乳房红肿痛热 ,溃后大片皮肉腐烂坏死 ,葚至热毒内攻为特征的发_ 5.4 乳疽 mammary deep abscess 乳房深处的急性化脓性疾病 5.5
+乳癖 breast lump; mammary hyperplasia 以乳房部疼痛结块 ,与月经周期及情志娈化密切相关为主要表现的良性增生性疾病。 注: 相当于乳腺增生病 = 5.6 乳疬 gynecomastia 以男性 ,儿童乳晕部发生扁圆形肿块.触之疼痛为主要表现的乳房疾病 5.7 乳痨 mammary tuberculosis 生于乳房的痨病 5749 注: 相当于乳房结核 5.8
+乳漏 mammary fistula 以乳房或乳晕部瘘管 时流脓水或乳汁 ,久不收口为主要表现的乳房疾病_ 5.9 乳衄 nipple bleeding; thelorrhagia 以乳窍溢出血性液体,乳晕部触及可活动的质软 形态大小不同肿块为主要表现的乳房疾病
+
+--- 第 18 页 ---
+GB/I 42467.2-2023
+乳泣 spontaneous lactation 以非哺乳期乳汁自出为主要表现的乳房疾病 5.11
+乳悬 mastoptosis 以产后乳头或乳房过度下垂.坠胀不适为主要表现的乳房疾病 5.12
+乳岩 breast cancer 乳癌 以乳房部结块 ,质地坚硬 ,高低不平 ,病久肿块溃烂 ,脓血污秽恶臭.疼痛目增为主要表现的癌病 = 5.13
+乳疳 mammary necrosis 以乳晕部生疮肿.糜烂结痂.经年不愈.或腐去半截乳头.状如莲蓬.痛楚难忍为主要表现的癌病。 5.14 乳核 mammary nodule; fibroadenoma 0f breast 生于乳房的良性肿瘤 注: 相当于乳腺纤维腺瘤。
+泌尿生殖系统疾病
+子痈 testicular abscess; epididymitis and orchitis 以肾子(睾丸和附睾)肿痈为主要表现的急性化脓性疾病 注: 相当于急.慢性附睾炎或睾丸炎。 6.1.1 急性子痈 acute testicular abscess acute epididymitis and orchitis 以急起恶寒发热.肾子(睾丸和附睾)肿痛.灼热.阴囊皮肤紧张光亮为特征的子痈。
+6.1.2 慢性子痈 Chronic testicular abscess chronic epididymitis and orchitis 以慢性发作 ,肾子(睾丸和附睾)仅有硬结 ,疼痛不著.不红不热 ,病程较长.溃后脓稀为特征的子痈 6.2 卵子瘟 mumps orchitis 以睾丸肿痛 ,多继发于痄腮(腮腺炎)之后,一般不化脓为主要表现的疾病 L249 注: 相当于腮腺炎性睾丸炎。 6.3
+囊痈 sCrofal absCeSS 发生于阴囊部位的痈。 注:包括阴囊脓肿 ,阴囊蜂窝织炎。
+
+--- 第 19 页 ---
+GB/T 42467.2-2023
+脱囊 sCrotal necrosis 以急起阴囊红肿 ,继而溃烂皮脱.睾丸外露甚至脱落为主要表现的疾病 _ 6.5 马口异位 hypospadias 以尿道T不在龟头正中处为主要表现的男性前阴疾病 注:相当于尿道下裂 6.6 精癃 prostatic hypertrophy 年老肾虚 ,精窒肥大.以尿频 ,排尿困难 ,滴沥不尽 ,葚或尿闭为主要表现的男性生殖器疾病 注: 包括前列腺肥大.前列腺增生症 6.7 精浊 turbid sperm; chronic prostatitis 会阴坠胀疼痛 ,尿肘常有自色液体溢出为主要表现的男性生殖幂疾病_ 注:相当于慢性前列腺炎。 6.8 精囊炎 cystospermitis 血精 5 发生于精囊,以精液带血.伴会阴部及直肠内疼痛为主要表现的男性生殖#疾病 _ 6.9 不育 male infertility 以男性婚后 ,女方正常 ,有正常性生活而一年不能生育为主要表现的男科疾病 _ 6.9.1 精少 scant sperm; oligospermia 以精液稀少为主要表现的疾病 6.9.2 精薄 thin sperm 以精液稀薄而量多于8 mI , 影响生育力为主要表现的男性生殖疾病 6.9.3 精冷 cold sperm 以自觉射精时精液清冷 ,影响生育力为主要表现的男性生殖疾病 _ 6.9.4 精凝 coagulated sperm; sperm agglutination 以精液稠粘 ,混浊.良久不化.影响生育力为主要表现的男性生殖疾病_ 6.9.5 脓精 purulent sperm; pyospermia 以精液混浊.色黄,甚或有脓细胞.影响生育力为主要表现的男性生殖疾病_ 6.9.6 无精 aspermatism 以精液中无精子为主要表现的男性生殖疾病- 15
+
+--- 第 20 页 ---
+GB/I 42467.2-2023
+夭宦 congenital eunuch 以睾丸小 ,阴茎短 ,不生须.不能育为主要表现的男性生殖疾病 _ 注: 相当于先天性第二性征发育不全。 6.9.8 子隐 undescended testis 以阴囊一侧或双侧未触及睾丸为主要表现的男性前阴疾病 注: 相当于隐睾。 6.10
+子痰 tuberculosis Of epididymis 发生于附睾的痨病 CN 注: 相当于附睾结核。 6.11 阴茎痰核 phlegmatic tubercle Of penis; peyronie 以阴茎海绵体自膜发生纤维化硬结为主要表现的男性前阴疾病 _ 注: 相当于阴茎硬结症 = 6.12 包茎 phimosis 以包皮不能上翻.龟头不能外露为主要表现的男性前阴疾病 6.13
+旋螺风 balanoposthitis 以包皮发红 ,渗液 ,疼痛为主要表现的男性前阴疾病。 6.14
+石淋 stony strangury 以小便排出砂石为主症 ,或排尿时突然中断 ,尿道窘迫疼痛 ,腰腹绞痛难忍为主要表现的为淋证 = 注: 相当于泌尿系结石= 6.15 子岩 festicle cancer 以肾子(睾丸和附睾)出现无痛性.表面不平的坚硬肿块.增长迅速为主要表现的癌病
+7 瘿瘤岩疾病
+瘿 goiter 以颈前结喉下及两旁肿胀或结块为主要表现的甲状腺疾病 7.1.1 瘿痈 goiter abscess; thyroiditis 以甲状腺剧痛 ,全身不适 ,乏才肌肉疼痛 ,可有发热 ,兴奋 怕热 ,心慌 ,颤抖及多汗等为主要表现 的瘿 注: 相当于急性或亚急性甲状腺炎。 16
+
+--- 第 21 页 ---
+GB/T 42467.2-2023
+气瘿 qi goiter; simple goiter; endemic goiter 以颈前漫肿.肿块柔软无痛 ,可随喜怒丽消长为主要表现的瘿 注:包括单纯性甲状腺肿 ,部分地方性甲状腺肿 7.1.3 肉瘿 flesh goiter; thyroid adenoma 以颈前结喉单侧或双侧结块.柔韧而圆 ,如肉团随吞咽动作而上下移动为主要表现的瘿 注: 包括甲状腺瘤 ,甲状腺囊肿 7.1.4 石瘿 stony goiter; thyroid carcinoma 以颈前单侧或双侧结块坚硬如石.不可移动为主要表现的瘿 注: 相当于甲状腺癌 7.1.5 瘿气 goiter qi; hyperthyreosis 以颈前肿大.善饥消瘦.急躁心悸 ,畏热多汗 ,手颤 ,眼突等为主要表现的瘿 注: 相当于甲状腺功能亢进 7.1.6 瘿劳 goiter exhaustion; hypothyrea 以疲乏呆钝 ,嗜睡 ,畏冷 ,浮肿 ,毛发脱落 ,脉迟缓等为主要表现的疾病 注: 相当于甲状腺功能减退 7.1.7 侠瘿瘅[瘤] parathyroid glands accentuation 以颈前结节性肿块生长 ,疲乏 ,反应迟钝.食少便秘 ,多尿 ,腰痛 ,尿血.骨骼疼痛 ,畸形 ,甚至骨折为 主要表现的疾病 注:相当于甲状旁腺功能亢进 7.2
+瘤 fumor 瘀血.痰滞 ,浊气停留于机体组织闻而产生局限性肿块的疾病 7.2.1 气瘤 qi tumor 以肌肤闻发生单个或多个柔软肿核 ,按之凹陷.放手突起 ,状若有气.皮色如常或有褐色斑为特征 的瘤 7.2.2
+血瘤 blood tumor; angioma 以病变局部色泽红赤或暗紫.或局限性柔软肿块.或边界不清为特征的瘤 注: 相当于血管瘤 _ LN 7.2.3 肉瘤 flesh tumor; lipoma 以皮下肿块 ,大小不一.按之稍软 ,皮色不娈 ,无痛为特征的瘤 _ 注: 相当于脂肪瘤
+
+--- 第 22 页 ---
+GB/I 42467.2-2023
+7.2.4 筋瘤 tendon tumor; nodular varicosity 以好发于下肢.色暗红.青筋垒垒.或盘曲成团为特征的瘤 7.2.5 骨瘤 bone tumor osteoma 以肿块生长于骨坚硬如石为特征的瘤 7.2.6 脂瘤 adipose tumor ; sebaceous Cyst 以皮下出现圆形质软的肿块.溃破后可见粉渣样物溢出为特征的瘤 注: 相当于皮脂腺囊肿 7.3
+岩 Cancer; carcinoma 以肿块坚硬如石.表面凹凸不平,形如岩石为主要表现的恶性肿瘤 7.3.1 茧唇 lip cancer 生于日唇部位.形似蚕茧的岩 注: 相当于唇癌。 7.3.2 舌岩 lingual carcinoma 舌菌 生于舌部的岩 7.3.3 失荣 cervical malignancy with cachexia 以岩转移颈部出现肿块.面容憔悴.形体消瘦 ,犹如树木之枝枯皮焦.失去荣华为主要表现的恶性肿瘤= 注: 包括颈部淋巴结转移癌 ,原发性恶性肿瘤 7.3.4 肾岩 penis Carcinoma 好发于阴茎冠状沟及外尿道口边缘的岩 549 注: 相当于阴茎癌
+周围血管疾病
+青蛇毒 blue-snake toxin ; acute thrombophlebitis 以小腿肚结块长约二三寸.色青紫.肿硬疼痛 ,头大尾小.形如青蛇 ,全身憎寒壮热为主要表现的疾病。 注: 相当于急性血栓性静脉炎。 8.2 恶脉 Varicose vein; superficial phlebitis 以脉管条索状突起.红胂疼痛.形如蚯蚓为主要表现的疾病 注: 相当于血栓性浅静脉炎。 18
+
+--- 第 23 页 ---
+GB/T 42467.2-2023
+青筋腿 Varicose vein 0f leg 以下肢出现浅静脉明显怒张.迂曲 ,如蚯蚓状为主要表现的疾病 注: 相当于下肢静脉曲张。 8.4
+臁疮 Chronic shank ulcer 发生于小腿下1/3 内外臁(胫骨)处的慢性溃疡 注: 相当于慢性下肢溃疡。 8.5 脱疽 gangrene 发生于四肢未端.以局部疼痛.坏死 ,严重时趾(指)节坏死脱落为主要的慢性周围血管疾病。 8.6 脚板红 erythromelalgia ; erythralgia 以手足(以足为主)遇 32 %C以上出现肢端红肿热痛为主要表现的末梢血管功能性疾病 注: 相当于原发性红斑性肢痛症。 8.7 膈病 superficial thrombophlebitis 以沿下肢浅静脉走行出现红热疼痛为主要表现的疾病 注: 相当于急性游走性血栓性浅静脉炎。 8.8
+小腿黧黑斑 pigmentation 0f calf 以小腿足靴区皮肤出现褐色 暗褐色 ,或暗黑色的色斑为主要表现的疾病 注:相当于小腿色素沉着 = 8.9
+湿毒疮 stasis dermatitis Of calf 以小腿皮肤出现色素沉着 ,干燥脱屑.渗液 ,葚至糜烂等为主要表现的疾病_ 注:相当于小腿淤积性皮炎。
+9 ^其他
+疝气 hernia 以阴囊.小腹疼痛肿起 ,涉及腰.胁.背以及心窝部.脐周 ,伴有四肢厥冷 ,冷气抢心 ,止作无时为主要 表现的疾病 9.1.1 寒疝 cold hernia; cold colic i abdomen and Vulva 受凉后出现的以腹部及外阴部抽痛为主要表现的疾病 9.1.2
+水疝 water hernia; hydrocele 以皮色光亮 ,状如水晶 ,肿痛不消 ,脉弦数为主要表现的疾病 =
+
+--- 第 24 页 ---
+GB/I 42467.2-2023
+注: 相当于鞘膜积液。 9.1.3
+血疝 blood hernia; hernia due to blood stasis 以阴囊部血肿 ,皮色紫暗为主要表现的疾病 9.1.4 气疝 qi hernia 气怒郁于下焦,以腹部及外阴部疼痛为主要表现的疾病 9.1.5 狐疝 indirect hernia 以昼则肿坠.夜则入腹.按之有声.如狐之昼出夜归为主要表现的疾病 _ 注: 相当于斜疝 9.1.6 癞疝 serious indirect hernia 以阴囊肿缒.如升如斗 ,不痒不痛为主要表现的疾病 注: 相当于大的斜疝 9.1.7 筋疝 sinew hernia; penitis; varicocele 以阴囊筋脉曲张 ,伴有坠胀为主要表现的疾病 注: 相当于精索静脉曲张。 9.2
+冻疮 Chilblain 暴露部位遭受寒邪侵袭.以肿硬暗红发凉 ,瘙痒疼痛 ,甚至皮肤紫暗 ,溃烂为主要表现的疾病 = 注:相当于冻伤。 9.3 破伤风 tetanus 破伤风杆菌外毒素引起的以全身或局部肌肉持续性收缩和阵发性痉挛为主要表现的特异性感染 = 9.3.1 金创痉 traumatic tetanus 外伤所致的破伤风。 9.3.2 产后痉 postpartum tetanus 产后发生的破伤风。 9.3.3 小儿脐风 Ieonatal telanus 新生儿断脐所致的破伤风。 9.4 烧伤 burn 受火焰.热水.电灼 ,化学物品及放射性物质侵害皮肤所致的疾病 9.5 猛兽伤 preyer injury 被猛兽抓咬伤所致的疾病 = 20
+
+--- 第 25 页 ---
+GB/T 42467.2-2023
+毒蛇咬伤 Venomous snake bite 毒蛇咬伤引起的申毒性疾病 9.7 内痈 internal abscess 生于脏腑的痈 9.7.1 肝痈 liver abscess 发生于肝脏 ,以急起发热 ,右胁腹部疼痛拒按 ,右胁下肿块为主要表现的痈_ 9.7.2 肠痈 intestinal abscess 发于肠腑的痈_ 9.8 象皮肿 elephantiasis 淋巴回流障碍.以肢体体积增大肿胀.皮肤角化或疣状增生为主要表现的疾病 _ 9.9
+大脚风 elephantiasis 0f leg 以下肢皮肤紧张发亮 ,按之有压痕 ,继丽皮厚.粗糙.下肢增粗娈硬.状如象皮为主要表现的疾病 _ 注: 相当于象皮腿
+
+--- 第 26 页 ---
+GB/T 42467.2-2023
+参 考 文 献
+[1] GB/T 10112- 2019 术语工作 原则与方法 [2] GB/T 15657-2021 中医病证分类与代码 [3] GB/T 16751.1一2023 中医临床诊疗术语 笫1部分:疾病 [4] GB/T 20001.1一2001 标准编写规则 笫1部分:术语 [5] ZY/T001.1-1994 中医内科病证诊断疗效标准 [6] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词[M].北京:科学出版 社 ,2004. [7] 李经纬 ,区永欣 ,余瀛鳌.等.中医大辞典[M].北京:人民卫生出版社 ,1995. [8] 中国医学百科全书.中医学编辑委员会.中国医学百科全书:中医学[M].上海:上海科学技 术出版社,1997. [9] 李日庆.中医外科学[0].北京:中国申医药出版社 ,2002. [10] 王永炎.王沛.今月中医外科 [M].北京:人民卫生出版社,2000. [11] 陆德铭 ,谭新华.中医外科学[M].上海:上海科学技术出版社,1997. [12] 王沛.中医外科学[V].北京:中医古籍出版社 ,1988. [13] 顾佾康.中医外科学[M].上海:上海科学技术出版社,1986. [14] 顾佾华.实用中医外科学[M].上海:上海科学技术出版社 ,1985. [15] 王沛.中医外科学[M].北京:中医古籍出版社,1994. [16] 朱仁康.中医外科学[M].北京:人民卫生出版社 ,1987. [17] 顾佾康.中医外科学[M].北京:人民卫生出版社 ,1987. [18] 陆德铭 ,谭新华.中医外科学[M].北京:人民卫生出版社 ,2001. [19] 陈淑长 ,贾玉淼.中医外科学[M].北京:中国工人出版社,1999. [20] 李彪 ,龚景林.新编中医外科学[M].北京:人民军医出版社,1999. [21] 陆德铭 ,何清湖.中医外科学[M].北京:中国中医药出版社,2004. [22] 陆德铭.实用中医乳房病学[M].上海:上海中医药大学出版社 ,1993. [23] 尚德俊.新编中医外科学[U].济南:济南出版社.1995. [24] 上海中医学院.中医外科临床手册[M].上海:上海科学技术出版社 ,1970. [25] 金魁和.汊英医学大词典:笫 2版[M].北京:人民卫生出版社 ,2004. [26] Nigel Wiseman, Feng Ye. 实用英文中医辞典:英文笫 2 版 [M]. 北京:人民卫生出版 社 ,2002. C [27] 方廷钰 ,陈锋 ,壬梦琼.新汊英中医学词典[M].北京:中国医药科技出版社,2003. [28] 谢竹藩.中医药常用名词术语英译[M].北京:中国中医药出版社 ,2004. [29] 北京外国语学院英语系《汊英词典》编写组.汉英词典[M].北京:商务印书馆,1978. [30] 欧明.汉英中医辞典[M].广州:广东科技出版社 ,1986. [31] 原一祥 ,任继学 ,黄龙 ,等.汉英双解中医大辞典[M].北京:人民卫生出版社 ,1997. [32] 谢竹藩 ,楼之岑 ,黄孝楷.汊英申医药分类辞典[M].北京:新世界出版社,1994. [33] 北京中医药大学.汊英中医药学词典[M].北京:中医古籍出版社 ,1994.
+
+--- 第 27 页 ---
+GB/T 42467.2-2023
+[34] 湖北申医学院《汉英中医药分类词典》编委会.汊英中医药分类词典 (计算机词库范本 ) [M].北京:科学出版社,1996. [35] 李照国.简明汉英中医词典[M].上海:上海科学技术出版社 ,2002. [36] 壬晓鹰 ,章宜华.汉英医学词典[M].北京:外语教学与研究出版社 ,2003. [37] 世界中医药学会联合会.中医基本名词术语中英对照国际标准[M].北京:人民卫生出版 社 ,2008. [38] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词:外科学 皮肤科学 肛肠科学 眼科学 耳鼻喉科学 骨伤科学[M].北京:科学出版社.2014. [39] 朱建平 ,蔡永敏 ,黄涛 ,等中医名词考证与规范:第 1-5卷[M]. 上海:上海科学技术出版 社,2020. [40] 李日庆 ,何清湖.中医外科学[M].北京:中国中医药出版社 ,2012. [41] 陈红风.中医外科学[M]. 北京:中国中医药出版社 ,2021. [42] World Health Organization Western Pacific Region WHO International Standard Termi- nologies 01 Traditional Medicine in the Western Pacific Region [M]. Manila: World Health Organization , 2007. [43] WIO ICD-IlSupplementary chapter traditional medicine conditions Module:
+
+--- 第 28 页 ---
+GB/I' 42467.2-2023
+索
+引
+汉语拼音索引
+发际疮 发际疖 6.12 发颐 4.7.2 反唇疔 4.8.1.13 腓喘发 4.3.1.6 粉刺性乳痈 4.5.6 伏兔疽 8.7 伏兔痈 4.8.1.3 附骨疽 6.9 附骨痰 腹皮痈
+包茎 抱头火丹 背疽 鼻疔 臂痈 膈病 鬓疽 不育
+4.5.19 4.5.19
+4.12.1.4 4.5.12
+产后痉 产后痈 肠痈 承浆疔 穿拐痰 疮疡 唇疔
+4.5.24 肝痈 9.7.2 千陷 4.3.1.9 股疽 4.12.1.8 股痈 4.1 骨瘤 4.3.1.5 龟背痰
+大脚风 丹毒 疔疮 冬瓜串 冻疮 毒蛇咬伤 对脐发疽
+9.9 寒疝 4.7 合谷疔 4.3 鹤膝痰 4.5.7 红丝疔 9.2 狐疝 9.6 虎须疔 4.8.1.14 环跳疽 环项发 黄瓜痈 8.2 火陷 4.3.1.11
+恶脉 耳疔
+急性附骨疽 4.6 急性子痈
+发
+
+--- 第 29 页 ---
+GB/I 42467.2-2023
+颊车痈 肩疽:. 茧唇 脚板红 疖 疖病 金创痉 筋瘤 筋疝 精薄 精冷 精癃 精囊炎 精凝 精少 精浊 井疽: 颈痈 胫疽. 疽 疽毒内陷
+4.8.1.8 7.3.1 马刀侠瘿 8.6 马口异位 4.2 慢性附骨疽:一 4.2.5 慢性子痈 9.3.1 眉疔 7.2.4 眉心疽 : 9.1.7 猛兽伤 6.9.2
+6.9.3 6.6 囊痈 6.8 脑疽:一 6.9.4 内发丹毒 6.9.1 内陷 6.7 内痈 4.8.2.3 脓精
+4.8.2.6 4.8 蟠蛇疬 4.8.1.16 皮肤浅表脓肿 破伤风
+颏痈 胯腹痈 溃疡
+4.5.3 4.5.23.3 脐上疽 4.1.2 脐痈 气瘤 气疝 4.3.4 气瘿 4.12 髂窝流注 4.12.1.11 蜣螂蛀 4.8.1.15 青筋腿 8.4 青蛇毒 4.7.3 颧疔 4.12.1 颧疽:一 4.11 颧痈 7.2 缺盆疽 4.2.4
+烂疔 痨病 肋疽 厉疽 臁疮 流火 流痰 流注 瘤 蝼蛄疖 卵子瘟 瘰疬
+4.12.2 人中疔
+
+--- 第 30 页 ---
+GB/I' 42467.2-2023
+肉瘤 肉瘿 乳癌 乳发 乳疳 乳核 乳疽 乳痨 乳疬 乳漏 乳衄 乳癖 乳泣 乳悬 乳岩 乳痈 褥疮 软疖
+7.2.3 石瘿 7.1.3 手发背 5.12 手足疔疮 5.3 暑疖 5.13 暑湿流注 5.14 鼠瘘 5.4 水白疔 5.7 水疝 5.6 锁喉痈 5.8 锁口疔 5.9
+5.5 5.10 痰毒 5.11 天宦 5.12 天柱疽 5.1 癞疝 4.13 臀痈 4.2.3 托盘疔 托腮痈 脱疽 4.6.5 脱囊 4.8.1.17
+三里发 三陷变局 膻中疽 疝气 烧伤 少腹疽 舌菌 舌岩 蛇背疔 蛇腹疔 蛇头疔 蛇眼疔 肾岩 肾俞漏 肾俞虚痰 失荣 湿毒疮 石疖 石淋 石榴疽 26
+4.8.1.10 9.1 外痈 9.4 腕疽 4.8.1.12 腕痈 7.3.2 尾闾发 7.3.2 委中毒 4.3.2.7 无精 4.3.2.2 无名肿毒 4.3.2.1 无头疽 4.3.2.4
+7.3.4 4.12.1.3 膝弯痈 4.12.1.2 膝痈 7.3.3 侠瘿瘅[瘤 8.9 象皮肿 4.2.2 小儿脐风 6.14 小腿黧黑斑 4.8.1.9 胁疽:
+
+--- 第 31 页 ---
+GB/I 42467.2-2023
+胁痈 虚陷 悬痈 旋螺风 血精 血瘤 血疝
+4.5.11 有头疽 4.8.1.17.3 瘀血流注 4.5.17 余毒流注 6.13 玉顶疽. 6.8 渊疽
+9.1.3 脂瘤 中脘痈 4.5.10 中医外科学 7.3 肿疡 4.3.2.8 肘痈 4.3.1 蛀节疔 4.3.1.1 子痰 4.8.1.6 子岩 4.5.15 子隐 4.5.23.2 子痈 4.3.5 走黄 6.11 足底疔 7.1 足发背 7.1.6 足跟疽 7.1.5 足踝疽 - 7.1.1 坐板疮 4.5 坐板疖
+丫痈 岩 沿爪疔 颜面疔疮 眼胞疔 夭疽: 腰带痈 腋痈 疫疔 阴茎痰核
+瘿劳 瘿气 瘿痈 痈
+汉语笔画索引
+子痈 子隐 4.3.1.10 子痰 马刀侠瘿 马口异位 g 4.6.5
+旧
+人中疔
+三里发 三陷娈局 千陷 大脚风 小儿脐风 小腿黧黑斑 丫痈 子岩
+四画
+4.8.1.17.2 井疽:一 9.9 天柱疽 9.3.3 天宦 8.8 无头疽 4.5.10 无名肿毒 6.15 无精
+
+--- 第 32 页 ---
+GB/I' 42467.2-2023
+不育 少腹疽 中医外科学 中脘痈 内发丹毒 内痈 内陷 水白疔 水疝 手发背 手足疔疮 气疝 气瘤 气瘿 夭疽 反唇疔 丹毒 火陷
+6.9 耳疔 4.8.1.12 有头疽 3.1 肉瘤 4.5.13 肉瘿 4.7.1 舌岩 9.7 舌菌 4.8.1.17 伏兔疽 4.3.2.9 伏兔痈 9.1.2 血疝 4.6.3 血精 4.3.2 血瘤 9.1.4 合谷疔 7.2.1 肋疽: 7.1.2 产后痈 4.8.1.6 产后痉 4.3.1.4 阴茎痰核 4.7 红丝疔 4.8.1.17.1
+七画
+五画
+走黄 4.8.1.1 足发背 4.8.1.15 足底疔 4.2.2 足跟疽 6.14 足踝疽 4.8.1.9 余毒流注 7.1.4 坐板疖 7.3.3 坐板疮 4.5 肝痈 4.5.7 肘痈 6.12 4.5.1 肠痈 4.6 龟背痰 4.2.5.1 卵子瘟 4.2.5.1 冻疮 4.9 疔疮 4.8.1.14 疖 疖病 尾闾发 4.3.2.3 附骨疽: 4.5.4 附骨痰
+玉顶疽 厉疽 石疖 石淋 石榴疽 石瘿 失荣 外痈 冬瓜串 包茎 皮肤浅表脓肿 发 发际疖 发际疮 发颐 对脐发疽
+4.12.1.9 4.8.2.7
+9.7.1 4.5.8
+六画
+托盘疔 托腮痈 28
+
+--- 第 33 页 ---
+GB/I 42467.2-2023
+八画
+九画
+环项发 环跳疽 青蛇毒 青筋腿 抱头火丹 软疖 虎须疔 肾岩 肾俞虚痰 肾俞漏 岩 委中毒 侠瘿瘅[瘤 金创痉 乳发 乳岩 乳泣 乳疬 乳核 乳衄 乳疳 乳疽 乳痈 乳悬 乳痨 乳漏 乳癌 乳癖 肿疡 股疽 股痈 胁疽: 胁痈 狐疝 疝气 沿爪疔 肩疽. 承浆疔
+4.6.1 毒蛇咬伤 4.8.2.4 茧唇 8.1 背疽 8.3 骨瘤 4.7.2 胫疽: 4.2.3 急性子痈 4.3.1.2 急性附骨疽 7.3.4 疮疡 4.12.1.2 疫疔 4.12.1.3 烂疔 7.3 穿拐痰 4.5.22 眉心疽 7.1.7 眉疔 9.3.1
+十画
+5.12 恶脉 5.10 唇疔 5.6 破伤风 5.14 缺盆疽 5.9 胯腹痈 5.13 脂瘤 5.4 脐上疽 5.1 脐痈 5.11 脑疽: 5.7 脓精 5.8 疽 5.12 疽毒内陷 5.5 痈 4.1.1 粉刺性乳痈 4.5.18 烧伤 4.5.18 流火 4.12.1.10 流注 4.5.11 流痰 9.1.5
+十一画
+4.3.2.8 黄瓜痈 4.8.1.8 虚陷 4.3.1.9 眼胞疔
+
+--- 第 34 页 ---
+GB/I' 42467.2-2023
+悬痈 蛀节疔 蛇头疔 蛇背疔 蛇眼疔 蛇腹疔 脚板红 脱疽 脱囊 象皮肿 猛兽伤 旋螺风 渊疽. 颈痈
+4.5.17 痰毒 4.3.2.5
+十四画
+4.3.2.1 4.3.2.7 鼻疔 4.3.2.4 精少 4.3.2.2 精冷 8.6 精浊 8.5 精薄 6.4 精癃 9.8 精凝 9.5 精囊炎 6.13 慢性子痈 4.12.1.12 慢性附骨疽 - 4.5.23.1
+十五画
+十二画
+蝼蛄疖 4.5.5 膝弯痈 4.2.1 膝痈 4.11.1 瘤 4.3.1.3 颜面疔疮 4.6.2 褥疮 9.1.7 鹤膝痰 7.2.4
+颊车痈 暑疖 暑湿流注 锁口疔 锁喉痈 筋疝 筋瘤 腓喘发 腋痈 腕疽 腕痈 痨病 颏痈 湿毒疮 溃疡 寒疝
+十六画
+4.6.6 4.5.23.2 瘰疬 4.12.1.6 瘿 4.5.9 瘿气 4.12 瘿劳 4.5.3 瘿痈
+十七画
+4.1.2 9.1.1 膻中疽 臁疮 臀痈 4.12.1.7 臂痈
+十三画
+蜣螂蛀 鼠瘘 腰带痈 腹皮痈 膈病 瘀血流注 30
+十八画
+4.5.15 4.5.12 蟠蛇疬 8.7 髂窝流注
+
+--- 第 35 页 ---
+GB/I 42467.2-2023
+二十画
+二十三画
+鬓疽
+4.8.1.3 颧疔 颧疽:一 颧痈 9.1.6
+二十一画
+癞疝
+二十二画
+囊痈
+英文对应词索引
+absCCsS (isease
+abscess around Waist
+ACUC bone-attaching abscess acute epididymilis and orchilis acute Iymphangitis aCule mastitis ACUC pyogenic axillary Iymphadenitis aCUlC pyogenic inguinal Iymphadenitis acute pyogenic Iymphadenitis O[ neck acute pyogenic popliteal Iymphadenitis aCute subcutaneOus pyogenic infection acute suppurative osteomyelitis aCule testicular abscess
+acute thrombophlebitis adipose tumor angioma ankle absCCss
+arm absCCSS
+aspermatism axillary abscess axillary chest and hypochondrium scrofula
+balanoposthitis bedsore
+belly abscess
+
+--- 第 36 页 ---
+GB/I' 42467.2-2023
+beside phillrum ding blood hernia
+blood tumor
+blue-snake toxin
+boil 0[ external audilory mealus bone tumor bone-atlaching abscess bone-attaching phlegm breast abscess
+breast Cancer
+breast lump buccal absCess
+Calf CCllulilis
+Carbuncle and abscess
+Carbuncle O[ back
+Carbuncle O[ mastoid
+carbuncle 0[ temple
+Carbuncle On Iateral aspect O[ foot Carcinoma
+CCllulilis O[ foot dorsum
+Cellulilis O[ hand dorsum
+cervical abscess
+Cervical CCllulitis
+cervical malignancy with cachexia CCrvical scrofula
+chengjiang (CV 24- ding chest and hypochondrium tuberculosis Chilblain
+Chin absCess
+4.5.3 4.3.1.9
+Chin boil chronic bonc-attaching abscess chronic epididymitis and orchitis chronic prostatitis 32
+
+--- 第 37 页 ---
+GB/I' 42467.2-2023
+Chronic shank ulcer
+chronic suppurative osteomyelitis Chronic testicular abscess coagulated sperm coccygeal abscess Coiled snake scrofula
+Cold Colic in abdomen and vulva
+Cold hernia
+Comedomastilis
+congenital eunuch consumptive disease conlra-umbilicus Carbuncle
+Crane' s Knee phlegm
+CulanCOus absCeSS
+CulalcOus anlhrax
+cyslospermitis
+danhong(CV 17 )carbuncle dazhui( GV 14 Carbuncle
+deep multiple abscess deep multiple abscess due t0 remanent toxin deep multiple abscess due t0 static blood deep multiple abscess due t0 summer dampness deep multiple abscess Of iliac fossa deep-rooled sore deep-rooted sore 0[ hand and foot deficiency inward sinking dermatology 0[ traditional Chinese medicine ding [sore_ ding along nail edge ding inside lip ding 0[ eyebrow ding of hand and foot ding O[ lip ding 0[ sole dryness inward sinking dung beetle erosion
+
+--- 第 38 页 ---
+GB/I 42467.2-2023
+Car ding CIhOw abscess
+elephantiasis elephantiasis 0[ leg endemic goiter endogenous erysipelas epididymitis and orchilis erysipelas erythralgia erythromelalgia eyelid ding
+facial boil
+[acial deep-rooted sore facial ding [ibroadenoma Of breast
+finger web abscess [ire inward sinking flesh goiter flesh tumor [lowing phlegm [olliculitis abscedens el suffoiens
+[urunculosis
+[ulu (SI 32)abscess
+gas gangrene glabellar carbuncle gluteal cellulitis goiter goiter abscess goiter Cxhauslion goiter qi gynecomastia
+
+--- 第 39 页 ---
+GB/I 42467.2-2023
+hairline furuncle
+head erysipelas headed] carbuncle
+headless absCCss
+hegu (LI 4 ding hernia
+hernia duc f0 bloodl stasis
+huantiao(GB 30 )abscess
+huiyin (CV 1 ) absCess
+hydrocele hyperthyreosis hypochondrium abscess hypospadias hypothyrea
+indirect hernia
+inguinal abscess innominate swelling toxin ilernal abscess interphalangeal ding intesfinal abscess inward sinking inward sinking 0[ carbuncle toxin
+jiache (SI 6)abscess
+讥
+knee abscess
+lateral lower abdominal carbuncle
+lingual carcinoma l cancer
+lipoma liver abscess
+
+--- 第 40 页 ---
+GB/I' 42467.2-2023
+male infertilily mammary Cellulitis mammary deep absCeSs mammary fistula
+mammary hyperplasia mammary Iecrosis
+mammary nodule
+mammary fuberculosis
+masloptosis
+midpalmar space infection mole Crickel [uruncle
+mouth-locking ding multiple olliculitis O[ buttock multiple [olliculitis O[ nape Mumps orchilis
+nape carbuncle
+Dasa1 ding neonalal telalus
+nipple blecding nodular varicositly
+Olecranon Carbuncle
+oligospermia Osteoma
+osteomyelitis around huantiao(GB 30)
+palmar blister ding parathyroid glands accentuation paravertebral abscess paronychia parotid gland region abscess penis carcinoma penitis pericervical scrofula 35
+
+--- 第 41 页 ---
+GB/I 42467.2-2023
+perilumbar abscess pestilent ding peyronie philtrum boil phimosis phlegm toxin phlegmatic tubercle of penis phthisis pigmentation 0[ calf plasma cell mastitis poples abscess postpartum abscess postpartum tetanus precardial abscess preyer injury prostatic hypertrophy purulent sperm pyospermia
+qi goiter qi hernia qi tumor quepen (S1 12 sCrofula
+red [ilamenl
+renzhong (GV 26 ding rib-side abscess running yellow
+sCanl Sperm
+scrofula in supraclavicular fossa sCrofula with [istula
+sCrotal ahscess
+sCrotal IeCrosis
+scal [uruncle
+sebaceous Cyst
+septicemic [urunculosis
+
+--- 第 42 页 ---
+GB/I' 42467.2-2023
+serious indirect hernia
+shank abscess
+shank erysipelas shenshu BL 23 ) fislula
+shoulder carbuncle simple goiter sinew hernia snake-back ding snake-belly ding snake-eye ding snake-head ding SOfI furuncle
+SOTC and ulcCI disease / disorder
+sperm agglutination spinal tuberculosis in shenshu(BL 23 spontaneous lactation stasis Cermalilis Of calf
+stony furuncle stony goiter stony strangury subaxillary tuberculosis summer boil superficial phlebitis superficial thrombophlebitis suppurative coxitis suppurative osteomyelitis suppurative osteomyelitis and arthritis suppurative osteomyelitis Of tibia suppurative parotitis sUpra umbilical carbuncle swOllen sore
+TCM dermatology tendon tumor
+testicle cancer
+teslicular abscess
+thelorrhagia thigh abscess 38
+
+--- 第 43 页 ---
+GB/I 42467.2-2023
+thin sperm thoracic spine tuberculosis throat-locking cellulitis thyroid adenoma thyroid carcinoma thyroiditis tortoise-back phlegm traditional Chinese dermatology traumalic tetanus
+7.1.3 7.1.4
+tray-shaped palmar ding tuberculosis 0[ bone and joint tuberculosis O[ costal region fuberculosis 0[ epididymis g tuberculosis 0[ finger joint tuberculosis O[ heel tuberculosis 0[ hip joint fuberculosis 0[ knee joint tuberculous arthritis Of the ankle joint tuberculous arthrilis O[ wrist
+turbid sperm
+ulceraled ding umbilical abscess
+undescended testis
+Wper arm abscess
+Varicose vCin
+varicose vein O[ leg VCnOIOUS snake bile
+Vertex carbuncle
+water hernia
+weizhong BL 40 )abscess Whitlow
+
+--- 第 44 页 ---
+GB/I 42467.2-2023
+wrist abscess
+xiphoid abscess
+zhongwan (CV 12 )abscess zusanli (SI 36- cellulilis
+Tygomalic abscess rygomatic carbuncle zygomatic ding

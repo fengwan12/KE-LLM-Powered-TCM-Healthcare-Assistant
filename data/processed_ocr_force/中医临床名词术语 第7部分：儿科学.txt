@@ -1,0 +1,259 @@
+--- 第 1 页 ---
+ICS 01.040.11 (CS ( 10
+@昌 巾华人民共利国国'家标 佳 GB/1' 42467.7-2023
+中医临床名词术语 第7 部分:儿科学
+Clinical terminology 0[ traditional Chinese medicinc- Part 7 : Pedintrics
+2023-03-17 发布
+2023-03-17 实施
+国家市场监督管琪总局 发 布 困家标-化管琪委员会
+
+--- 第 2 页 ---
+GB/I 42467.7-2023
+目 ^次
+前言 引言 1 范围 2 规范性引用文件 3 总论 4 新生儿疾病 5 儿科时行病 6 肺系病 7 脾胃系病 8 心肝系病 9 肾系病 10 气血津液病一 11 小儿虫病 12 其他 参考文献 索引
+
+--- 第 3 页 ---
+GB/T 42467.7-2023
+前 ^言
+本文件按照 GB/I 1.1 2020《标准化工作导则 笫1部分:标准化文件的结构和起草规则》的规定 起草 本文件是 GB/T 42467《中医临床名词术语》第7部分 GB/T 42467己经发布了以下部分: 笫1部分:内科学; 笫2部分:外科学; 笫3部分:皮肤科学; 笫4部分:肛肠科学; 笫5部分:骨伤科学; 第6部分:妇科学; 第7 部分:儿科学; 第8部分:眼科学; 笫9部分:耳鼻喉科学= 请注意本文件的某些内容可能涉及专利。本文件的发布机构不承担识别专利的责任。 本文件由国家中医药管理局提出 本文件由全国中医标雄化技术委员会(SAC/TC 478)归口 本文件起草单位:中国中医科学院中国医史文献研究所 ,全国科学技术名词审定委员会中医药学名 词审定委员会.中华中医药学会 中国中医科学院酉苑医院.南京中医药大学 ,云南中医药大学 ,辽宁中 医药大学附属医院 ,河南中医药大学笫一附属医院.浙江省中医药研究院。 本文件主要起草人:朱建平 ,壬永炎.高新颜.洪梅 ,蔡景峰 ,苏祥飞 ,吴潇湘 ,赵艳 ,吴文清 ,汪受传 , 安效先 赵霞 任献青.熊磊 王雪峰 江凌圳.刘鹏伟。
+
+--- 第 4 页 ---
+GB/T 42467.7-2023
+引 ^言
+中医药学是我国传统的科学技术中唯一能完整地保留至今并以自身独特的体系仍在继续发展的学 科 ,有很强的生命力。这种生命力来自于它所具有的独特理论体系及确切的临床疗效。中医药独特的 理论是由独特的概念构成的 ,而中医药独特的概念是由中国独特的语言所构成的中医药术语来表述的 。 中医药术语的标准化.是中医药学制定标准.学科规范的基础性工作 ,是一项十分重要的系统工程。 它对于中医药知识的传播 ,国内外医药交流 ,学科与行业间的沟通 ,中医药科技成果的推广使用和生产 技术的发展.中医药书刊和教材的编辑出版 ,特别是对中医药现代化.产业化.国际化.都具有十分重要 而深远的意义。 GB/T 42467《中医临床名词术语 》是指导中医教学,医疗 ,科学研究,管理 ,生产 经营,新闻出版及 学术交流中有关"中医临床名词术语"规范使用的基础性和通用性标准 按照国家中医药管理局中医药 重点学科建设专家委员会中医药学科建设规划指导目录 ,GB/T 42467《中医临床名词术语 》由 9个部分 构成。 笫1部分:内科学。目的在于规范内科疾病名词术语的使用 笫2部分:外科学。 目的在于规范外科疾病名词术语的使用 笫3部分:皮肤科学。 目的在于规范皮肤科疾病名词术语的使用 笫4部分:肛肠科学 = 目的在于规范肛肠科疾病名词术语的使用 笫5部分:骨伤科学。 目的在于规范骨伤科疾病名词术语的使用_ 笫6部分:妇科学= 目的在于规范妇科疾病名词术语的使用 笫7 部分:儿科学 目的在于规范儿科疾病名词术语的使用 笫8部分:眼科学 目的在于规范眼科疾病名词术语的使用 -笫9部分:耳鼻喉科学。目的在于规范耳鼻喉科疾病名词术语的使用。 GB/T 42467《中医临床名词术语 》选词原则:坚持能中不酉 ,切合临床实用.相对的完整性;选词范 围:以中医各专科疾病为主.适当选取部分西医病名且属中医优势病种 ,概念内涵明确(如糖尿病视网膜 病娈 子宫内膜异位症等).中医文献原无记载属新近出现的疾病(如艾滋病等) ,部分古病名(如心衰,肾 衰等) 本文件规范的儿科疾病名词术语是目前本领域专家的长期共识,而临床上出现的新疾病 ,尚未规范 的新病名 ,有待临床发展和学术进步 ,领域专家达到共识后 ,予以补充。
+
+--- 第 5 页 ---
+GB/T 42467.7-2023
+中医临床名词术语 第7部分:儿科学
+1 范围
+本文件界定了中医儿科学总论和疾病.包括新生儿疾病.儿科时行病.肺系病.脾胃系病 ,心肝系病 一 肾系病.气血津液病.小儿虫病.其他等术语的中文名 ,英文名.定义。 本文件适用于中医教学医疗.科学研究,管理.生产 经营.新闻出版及学术交流等。
+2 规范性引用文件
+本文件没有规范性引用文件
+3 总论
+3.1 中医儿科学 pediatrics of traditional Chinese medicine; traditional Chinese pediatrics; TCM pedi- atrics 以中医学理论体系为指导 ,用中医治疗方法为手段.研究从胎儿至青春期的生长发育.生理病理.喂 养保健 ,以及各类疾病预防和治疗的一门临床中医学科 _ 4
+4 新生儿疾病
+胎怯 fetal debility 先天不足.以出生后形体消瘦 ,体重较轻 ,皮肤脆薄 ,毛发不生,形寒肢冷.面黄无华.目无精彩为主 要表现的新生儿疾病 4.2 胎黄 neonatal jaundice 以巩膜.皮肤.黏膜.小便发黄为主要表现的新生儿疾病 4.3 赤游丹 wandering erysipelas 以发病部位出现皮肤红肿 ,形如云片 ,色赤如丹 _游走不定为主要表现的新生儿疾病 = 4.4 胎肥 neonatal adiposis 以出生后肌肉肥厚.遍身色红.满月后渐渐肌瘦.五心热 ,大便难,时时吐涎为主要表现的新生儿 疾病 4.5 胎热 neonatal fever 以出生后目赤面赤 ,眼胞浮肿.遍体壮热.日气热.肘哭叫.胎便深黄质稠为主要表现的新生儿疾病
+
+--- 第 6 页 ---
+GB/T 42467.7-2023
+4.6 胎寒 neonatal cold 以婴儿出生后出现四肢不温 ,面色青自.时有啼哭.腹胀下利 ,不肯饮乳或廿噤不开为主要表现的新 生儿疾病 4.7 臀红 diaper dermatitis 以臀部 ,会阴 ,大腿尿布包裹部位内侧皮肤及外阴黏膜出现红斑 _糜烂.渗液为主要表现的小儿皮 肤病 4.8 脐风 fefanus neonalorun 以唇青[撮 ,牙关紧闭 ,口噤反张 ,强直瘛疯为主要表现的新生儿疾病 - 4.9 脐湿 umbilical dampness 以脐带脱落后.脐眼湿润 ,浸渍不干 ,甚者有水液溢出为主要表现的新生儿疾病 4.10 脐疮 umbilical sore 以脐部红肿热痛,甚则糜烂.脓水流溢 ,或伴有发热 ,唇红 ,烦躁啼哭为主要表现的新生儿疾病 4.11 脐肿 umbilical swelling 以婴儿脐孔周围稍见红肿为主要表现的新生儿疾病 4.12 脐血 umbilical bleeding 以断脐后脐部渗血.出血经久不愈为主要表现的新生儿疾病 4.13 脐突 umbilical hernia 以脐部膨出 ,虚大光浮 ,葚或红肿为主要表现的新生儿疾病 4.14 新生儿肺炎 neonatal pneumonia 以不乳.吐沫.气促.气急为主要表现的新生儿疾病 4.15 五硬 five ifant stiffness 手硬 ,足硬 ,颈硬.肉硬.腰硬的总称= 4.15.1 手硬 Sliff hand 以小儿手部肌肤冰冷僵硬为主要表现的疾病 4.15.2 足硬 sliff foot 以小儿足部肌肤冰冷僵硬为主要表现的疾病 4.15.3 颈硬 Stiff neck 以小儿颈部肌肤冰冷僵硬为主要表现的疾病。 4.15.4 肉硬 sliff muscle 以小儿全身肌肤冰冷僵硬为主要表现的疾病_ 2
+
+--- 第 7 页 ---
+GB/T 42467.7-2023
+4.15.5 腰硬 stiff Ioin 以小儿腰部肌肤冰冷僵硬为主要表现的疾病。
+5 儿科时行病
+麻疹 measles 感染麻毒 ,以初热期发热.咳嗽.流涕 ,眼结膜充血 ,畏光等,2天~3天后口腔颊黏膜粗糙 ,细小自点 麻疹黏膜斑) ,皮肤红疹为主要表现的出疹性儿科肘行病 5.2 奶麻 roseola infantum 感染外邪 ,以哺乳期婴儿或幼儿初期骤起高热 ,热退后肌肤出现玫瑰色细散皮疹为主要表现的出疹 性儿科时行病 5.3 风疹 rubella 感染风疹病毒.以轻度发热 ,咳嗽.全身皮肤出现细沙样玫瑰色斑丘疹.耳后及枕部淋巴结肿大为主 要表现的出疹性儿科肘行病 = 5.4 水痘 Varicella 感染水痘病毒.以发热.咳嗽.全身皮肤分批出现皮疹 ,斑丘疹.疱疹.结痂同时存在为主要表现的出 疹性儿科时行病 5.5 小儿烂喉丹痧 infantile scarlet fever 感受丹痧肘邪 ,以发热 ,咽喉肿痛或伴腐烂.猩红色皮疹 ,杨梅舌 ,疹后脱皮为主要表现的出疹性儿 科时行病 5.6 痄腮 numps 感染腮腺炎病毒,以发热 _耳下腮部漫肿疼痛为主要表现的儿科时行病 5.7 顿咳 whooping coush 感染百日咳杆菌.以阵发性痉挛性咳嗽.咳后有鸡鸣样吸气性吼声 ,咯出痰涎而暂停为特征的儿科 肘行病。 5.8 小儿暑温 infantile summerheat warm disease 感受暑热时邪,以高热 ,头痛 ,呕吐.嗜睡 ,惊厥昏迷为主要表现的儿科时行病 _ 5.9 小儿麻痹症 infantile paralysis; poliomyelitis 感受风热暑湿疫毒之邪 ,以初期呈双峰热 ,肢体疼痛 ,伴咳嗽 ,咽痛 ,后期出现肢体瘫痪 ,骨骼畸形为 主要表现的儿科时行病 5.10 小儿痢疾 infantile dysentery 感受痢疾时邪 ,以腹痛腹泻 ,里急后重 ,大便下脓血为主要表现的儿科肘行病 _ 3
+
+--- 第 8 页 ---
+GB/T 42467.7-2023
+5.11 小儿疫毒痢 infantile fulminant dysentery 感受痢疾时邪疫毒.以发病急骤.高热 ,烦躁口渴 ,腹痛剧烈.大便脓血 ,甚或神昏抽搐 ,肢厥为主要 表现的小儿重度痢疾。 5.12 白喉 diphtheria 感受疫邪 ,以发热 ,咽痛 ,咽 ,喉 ,鼻等处出现自色假膜不易剥脱 ,甚则导致窒息为主要表现的肘 行病 5.13 夭花 Smallpox 感染天花病毒.以严重的毒血症和皮肤损害为主要表现的急性接触性烈性传染病_
+6 肺系病
+6.1 小儿感冒 ifantile common cold 小儿感受外邪.以发热恶寒 ,头身疼痛 ,鼻塞流涕 ,咽痒咳嗽.甚或伴见高热.咽喉肿痛等为主要表现 的疾病。 6.2 小儿咳嗽 infantile cough 发生于小儿的以咳嗽为主要表现的疾病 = 6.2.1 小儿外感咳嗽 infantile exogenous cough 外邪袭肺 ,以咳声高扬 ,洪亮有力 ,咽喉发痒.伴外感表证为特征的小儿咳嗽 6.2.2 小儿内伤咳嗽 infantile endogenous cough 内伤七情.劳倦及饮食失调等 ,或外感咳嗽日久入内导致肺失宣肃 ,以咳时痰多或干咳少痰.无外感 表证为特征的小儿咳嗽 6.3 肺炎喘嗽 pneumonia with dyspneic coush 发生于小儿的以发热 ,咳嗽 ,痰壅,气急为主要表现的疾病 6.4 小儿哮喘 ifantile asthma 发生于小儿的以喉申哮鸣有声 ,呼吸困难 ,葚则喘息不得平卧为主要表现 ,反复发作的疾病。 6.4.1 热性哮喘 heat asthma L 热盛于内.痰因热动,以咳喘哮鸣 ,痰黄色稠 ,发热面红,胸闷膈满,渴喜冷饮,声高息涌,呼气延 长 ,小便黄赤 ,大便干燥或秘结 ,舌红 ,苔薄黄或黄腻,脉滑数为特征的小儿哮喘。 6.4.2 寒性哮喘 cold asthma 风寒外袭 ,引动伏痰 ,以喉间有哮鸣声 ,咳痰清稀色自 ,呈泡沫状.形寒无汗,面色晦暗带青,四肢不 温 ,T中不渴 ,或渴喜热饮 ,舌苔薄自或自腻.脉浮紧或浮缓为特征的小儿哮喘。
+
+--- 第 9 页 ---
+GB/T 42467.7-2023
+6.5 小儿乳蛾 infantile tonsillitis 发生于小儿的以发热.咽痛 ,喉核红肿胀大.形如蚕蛾 ,或表面呈黄自色脓血 ,或喉核肿大 质硬 ,暗 红等为主要表现的疾病。
+7 脾胃系病
+鹅口疮 thrush 以小儿口腔黏膜.舌头上布满白屑状物 ,状如鹅口为主要表现的疾病 _ 7.2 小儿口疮 infantile oral ulcer 发生于小儿的以口腔内的唇 舌.颊及上腭等处黏膜见单个或多个淡黄色或灰卣色溃烂点 ,灼热疼 痛反复发作为主要表现的疾病 7.3 小儿眍吐 infantile vomiting 发生于小儿的以胃中乳食从日吐出为主要表现的疾病 7.4 小儿腹痛 infantile abdominal pain 发生于小儿的以胃脘以下.脐之两旁及耻骨以上部位疼痛为主要表现的疾病 7.5 小儿泄泻 ifantile diarrhea 发生于小儿的以粪便稀薄而不成形 ,排便次数增加为主要表现的疾病 7.6 Ss 小儿便秘 infantile constipation 发生于小儿的以大便干燥坚硬.次数减少或闻隔时间延长.葚或秘结不通为主要表现的疾病。 7.7 小儿厌食 infantile anorexia 发生于小儿的以长期厌恶进食 ,食量减少但精神尚好为主要表现的疾病 7.8 积滞 stagnation Of food 乳食内积 ,脾胃受损 ,以小儿乳食减少,口中气味 ,大便酸腐 ,腹胀,腹痛 ,泄泻或便秘 ,呕吐为主要表 现的疾病 7.8.1 虫积 parasitic amassment 虫病月久 ,虫食停滞 ,以腹内虫多 ,积聚成块为主要表现的儿科疾病_ 7.9 疳证 gan disease; infantile malnutrition 以小儿慢性营养不良 形体虚弱羸瘦为特征的疾病 7.9.1 疳积 gan disease with food stagnation 以形体明显消瘦 ,四肢枯细.腹部膨隆.青筋显露为特征的疳证=
+
+--- 第 10 页 ---
+GB/T 42467.7-2023
+7.9.2 疳气 mild gan disease 病程短暂,病情较轻,以形体偏瘦.食欲不振为特征的疳证 7.9.3 干疳 severe gan disease 疳证后期 ,以皮肤干瘪起皱 ,骨瘦如柴为特征的疳证 _ 7.9.4 疳肿胀 gan disease with edema and abdominal distention 兼见浮肿腹胀的疳证 _ 7.9.5 五脏疳 gan disease 0f five zang-viscera 肝疳.肺疳疳 脾疳 肾疳的总称 7.9.5.1 肝疳 liver gan disease 以面目 ,爪甲发青.眼涩而睁眼困难.目视昏暗.或夜盲 ,甚见单腹胀大.青筋暴露 ,大便色青等为特 征的疳证 = 7.9.5.2 肺疳 lung ga disease 以咳嗽 ,气喘 ,斤鼻生疮 ,面色自 ,毛发枯焦 ,肌肤干燥 ,或见恶寒发热 ,常流清涕等为特征的疳证。 7.9.5.3 心疳 heart gan disease 以时时惊烦 ,咬牙弄舌 ,口舌生疮 ,面色红,卣睛有红丝,口渴心烦 ,睡喜伏卧 ,纳呆消瘦 ,或见发热汗 出为特征的疳证。 7.9.5.4 5749 脾疳 spleen gan disease 以腹胀肚大 ,水谷不消 ,泄下酸臭 ,或嗜食异物.面色黄,身热.困倦喜卧 ,纳杲消瘦.兼见吐泻 ,或夹 有蛔虫为特征的疳证。 7.9.5.5 肾疳 kidney gan disease 以下部生疮 ,大便滑泄 ,脱肛不收,面色微黑,口渴 ,夜啼 ,手足逆冷 ,消瘦 ,或见耳内出脓 ,臭秽 ,连年 不愈为特征的疳证 = 7.9.6 眼疳 eye gan disease 以初起夜盲 ,葚则眼角干涩 ,畏光羞明.黑睛混浊.白翳遮腈 ,[渴 ,善食而消瘦.腹胀泄泻等为特征 的疳证 = 7.9.7 口疳 Oral gan disease 以口舌生疮 ,口糜 ,口臭,面赤唇红 ,烦躁哭闹 ,惊悸不安,夜卧不宁为特征的疳证。 7.9.8 牙疳 gingival gan disease 以牙龈腐烂为特征的疳证。
+
+--- 第 11 页 ---
+GB/T 42467.7-2023
+7.9.9 走马疳 Dona 以牙龈肿烂 ,口气臭秽 ,潮热.进食困难 ,齿缝出血 ,牙齿松动 ,齿色紫黑,甚则下痢脓血.阴部湿痒生 疮为特征的疳证。
+8 心肝系病
+小儿心悸 infantile palpitation 发生于小儿的以自觉心跳 ,惊慌不安 ,不能自主为主要表现的疾病_ 8.2 惊风 infantile convulsion 以小儿神昏.抽搐为主要表现 ,以搐 ,搦 ,掣 ,颤 ,反.引 ,窜 ,视八候 ,痰 ,热 惊 ,风四证为特征的疾病 _ 8.2.1 急惊风 acute infantile convulsion 以发病急骤 ,发热.抽搐 ,昏迷为特征的惊风。 8.2.2 慢惊风 recurrent infanlile convulsion 病势缓慢 ,以反复抽搐.嗜睡或昏迷为特征的惊风。 8.3 夜啼 night crying 以婴儿月闻安静 ,夜闻啼哭不安为主要表现的疾病 - 8.4 小儿癫瘤 infantile epilepsy 发生于小儿的以突然昏仆 ,口吐涎沫.肢体抽搐 ,移时苏醒 ,反复发作为主要表现的疾病 8.4.1 惊瘤 fright seizure; fright epilepsy 以起病前常有惊吓史 ,发作肘昏仆 ,四肢抽搐 ,T吐涎沫.惊叫 ,急啼 ,面色肘红时自 ,惊惕不安,吐 舌 ,苔薄自 ,脉弦滑乍大乍小 ,指纹色青为特征的小儿癫瘸。 8.4.2 风瘤 wind epilepsy 以发作时昏仆 ,四肢抽搐 ,日吐涎沫,两目上视或斜视,手指抽动 ,屈伸如数物状 ,颈项强直,苔自 腻,脉弦滑为特征的小儿癫瘸 8.4.3 痰瘤 phlegm epilepsy 以发作时昏仆 ,痰涎壅盛,喉间痰鸣 ,口角流涎.瞪目直视.神志痴呆 ,面色无华 ,手足抽搐不葚明 显 ,骤发骤止 ,月久不愈 ,苔自腻.脉弦滑为特征的小儿癫瘸 8.4.4 瘀血瘸 static blood epilepsy 以曾有外伤史或产伤史 ,发作时头晕昏仆 ,四肢抽搐 ,大便干结.形体消瘦 ,肌肤枯燥 ,面色青紫 ,口 唇发绀 ,舌暗 ,或有瘀斑 ,脉细涩为特征的小儿癫瘸
+
+--- 第 12 页 ---
+GB/T 42467.7-2023
+8.5 儿童多动综合征 Children 5 hyperkinesis syndrome 以眢力基本正常 ,与年龄不相称的注意力不集中 ,不分场合地过度活动.情绪冲动 ,并可有认知障碍 和学习困难为主要表现的一种精神行为异常性儿科疾病 _ 8.6 客忤 sudden frightening in infant 以小儿骤见生人异物 ,或骤阐巨大声响 ,突然惊叫啼哭.葚或面色娈异 ,呕吐 ,腹痛.腹泻 ,手足瘛痂 等为主要表现的儿科疾病 8.7 抽动障碍 tic disorders = I 以突然.快速.反复.无节奏的运动或发声抽动等一组神经精神症状为主要表现的儿科疾病
+9 肾系病
+小儿水肿 ifantile edema 发生于小儿的以水肿为主要表现的疾病。 9.1.1 小儿阳水 infantile yang edema 以面部先肿 ,肿势明显 ,按之凹陷即起.病体不虚为特征的小儿水肿 9.1.2 小儿阴水 infantile yin edema 以面浮足肿 ,或下肢先肿 ,肿势难消.按之凹陷不易恢复为特征的小儿水肿 9.2 小儿尿频 infantile frequent urination 发生于小儿的以小便次数过多为主要表现的疾病_ 9.3 小儿淋证 ifantile strangury 发生于小儿的以小便频急.淋漓不尽 ,尿道涩痛 ,小腹拘急 ,痛引腰腹为主要表现的疾病的统称。 9.4 小儿遗尿 ifantile enuresis 以小儿巳达到膀胱应能控制排尿的年龄 ,入睡后仍有不随意排尿为主要表现的疾病 _ 9.5 小儿尿浊 infantile urinary turbidity 发生于小儿的以尿液混浊为主要表现的疾病
+10 气血津液病
+小儿紫癜 infantile purpura 发生于小儿的以皮肤黏膜出现紫色瘀点瘀斑为主要表现的疾病
+
+--- 第 13 页 ---
+GB/T 42467.7-2023
+小儿厥证 infantile syncope 发生于小儿的以四肢逆冷 ,或突然昏倒 ,不省人事 ,伴有四肢逆冷为主要表现的疾病 10.2.1 小儿气厥 infantile qi syncope 小儿大哭吵闹后.气机怫郁上逆 ,以突然昏倒 ,不省人事.四肢逆冷 ,口唇发绀 ,胸膈喘满为特征的小 儿厥证。 10.2.2 小儿食厥 infantile crapulent syncope 暴饮暴食 ,阻塞气机 ,以暴饮暴食之后 ,骤然昏厥不醒 ,胸脘窒满 ,舌苔厚腻,脉弦滑而实为特征的小 儿厥证。 10.2.3 小儿热厥 infantile heat syncope 热盛厥深 ,阴阴气不相顺接 ,以四肢逆冷 ,伴身热面赤 ,畏热喜冷 ,1渴喜冷饮 ,烦躁不眠.气粗喘 闷 ,大便秘结 ,或泄利下重 ,小便短赤 ,呕吐酸臭 ,或有谵妄 ,舌苔黄糙.脉滑数为特征的小儿厥证。 10.2.4 小儿寒厥 infantile cold syncope 阳气衰微 ,阴寒内盛,以四肢逆冷 ,伴形寒面青,神疲乏力,嗜卧,唇白,口不渴 ,小便清长 ,大便泄 泻 ,舌淡 ,苔白润.脉沉弱或微迟为特征的小儿厥证 10.2.5 小儿血厥 infantile blood syncope 血不养脑 ,以突然晕厥 ,面色苍自 ,四肢逆冷震颤.舌淡 ,苔自 ,脉细无力为特征的小儿厥证。 10.2.6 小儿痰厥 infantile phlegm syncope 痰盛气闭 ,以突然气闷痰鸣 ,不省人事 ,四肢逆冷 ,或呕吐涎沫 ,舌苔薄白或厚腻 ,脉弦滑为特征的小 儿厥证 10.3 小儿脱证 infantile collapse 发生于小儿的以神情淡漠.葚则昏迷 ,气息微弱 ,大汗淋漓 ,口开手撒,脉微细欲绝为主要表现的 疾病。
+11 小儿虫病
+11.1 小儿蛔虫病 infanlile ascariasis 小儿感染蛔虫引起的以食欲不振 ,脐周疼痛 ,葚则体瘦.腹大 ,巩膜.面颊 ,指甲有虫斑 ,大便排出蛔 虫为主要表现的寄生虫病= 11.2 蛔厥 syncope due t0 ascariasis 以因蛔虫腹痛而致手足厥逆.甚至昏厥为主要表现的蛔虫病 = 11.3 虫瘢 parasitic abdominal mass 以虫积肠道 ,腹部结块 ,阻碍气机 ,聚散不定为主要表现的虫病 =
+
+--- 第 14 页 ---
+GB/T 42467.7-2023
+11.4 小儿蛲虫病 infantile oxyuriasis 小儿感染蛲虫引起的以夜间肛门或阴部奇痒难忍 ,或因抓搔引起肛周糜烂.湿疹或出血为主要表现 的寄生虫病 11.5 小儿钩虫病 infantile ancylostomiasis 小儿感染钩虫引起的以善食易饥 ,疲乏.皮肤萎黄.浮肿 ,粪便检查有钩虫卵 ,伴见贫血.嗜食异物等 为主要表现.影响小儿生长发育的寄生虫病。 11.6 小儿绦虫病 infantile taeniasis 小儿感染绦虫引起的以腹痛.腹泻 ,或泻出自色虫节片 ,善食而瘦为主要表现的寄生虫病 11.7 小儿姜片虫病 infantile fasciolopsiasis 小儿感染姜片虫引起的以粪便检查有姜片虫卵 ,伴见腹痛.腹泻 ,面黄体瘦 ,葚至影响小儿生长发育 为主要表现的寄生虫病 11.8 小儿血吸虫病 infanlile schistosomiasis 小儿感染血吸虫引起的以皮肤瘙痒 ,咳嗽 ,腹痛.腹泻 ,胁下痞块.消瘦,腹水等为主要表现的寄生 虫病 11.9 小儿丝虫病 infantile filariasis 小儿感染丝虫引起的以发热 ,下肢皮肤红肿灼痛 ,睾丸肿痛 ,小便混浊.下肢及阴囊肿大为主要表现 的寄生虫病 11.10 2749 小儿囊虫病 infantile cysticercosis 小儿感染囊虫引起的以皮下触及痰核包囊.痫病时作,视力障碍等为主要表现的寄生虫病
+12 其他
+12.1 佝偻病 rickels 婴幼儿维生素 D 及其活性代谢物缺乏而引起的钙.磷代谢紊乱 ,以骨质娈软.骨骺发育障碍.畸形 为主要表现的疾病 12.2 五迟 five retardations five developmental delays 立迟.行迟.齿迟.发迟 ,语迟的总称 12.2.1 立迟 retardation in standing 以小儿周岁仍不能站立为主要表现的疾病 _ 12.2.2 行迟 retardation in walking 以小儿18个月仍不能行走为主要表现的疾病 _ 10
+
+--- 第 15 页 ---
+GB/T 42467.7-2023
+12.2.3 齿迟 retardation in tooth eruption 以小儿12个月时尚未出牙.以及此后牙齿萌出过慢为主要表现的疾病 12.2.4 发迟 retardation in hair growth 以小儿初生无发.月久不长.或长发迟缓 ,发稀萎黄为主要表现的疾病 12.2.5 语迟 retardation in speaking 以小儿2岁以后仍不会说话为主要表现的疾病 12.3 五软 five infant flaccidity; five infant limpness 头项软口软 手软,足软.肌肉软的总称 12.3.1 头项软 flaccidity 0f neck 以小儿头项软弱下垂为主要表现的疾病 12.3.2 口软 flaccidity 0f mastication 以小儿咀嚼无力.时流清涎为主要表现的疾病 _ 12.3.3 手软 flaccidity Of hand 以小儿双手软弱无力为主要表现的疾病 12.3.4 足软 flaccidity 0f foot 以小儿双足软弱无力为主要表现的疾病 12.3.5 肌肉软 flaccidily 0f muscle 以小儿肌肉松软无力为主要表现的疾病 12.4 呆小病 crefinism 以小儿发育迟缓 ,身材矮小.特殊外貌.眢力迟钝为主要表现的疾病 12.5 小儿痴呆 infantile dementia 因先天禀赋不足 ,或后天疾病所致 ,以小儿眢力低下为主要表现的疾病 12.6 解颇 metopism 以小儿颅囟应合而不合,颅缝开解.头颅增大,叩之呈破壶音 ,目珠下垂如落月状为主要表现的 疾病 7 12.7 性早熟 sexual prematurily 以女孩8岁以前 ,男孩 9岁以前.出现笫二性征为主要表现的内分泌疾病 _ 12.8 夏季热 Summer fever 婴幼儿伤于暑气,以长期发热 ,日渴 ,多尿 ,无汗或少汗为主要表现的肘令性热病 11
+
+--- 第 16 页 ---
+GB/T 42467.7-2023
+12.9 小儿疰夏 summer non-acclimatization in infant 小儿伤于暑湿 ,以夏季倦怠嗜卧 ,低热 ,纳差为主要表现的时令疾病 12.10 小儿痿病 ifantile flaccidity 发生于小儿的以四肢筋脉弛缓 ,软弱无力 ,日久不用 ,渐至肌肉萎缩 ,不能随意运动为主要表现的 疾病 12.11 小儿脱肛 infantile proctoptosis 发生于小儿的以直肠黏膜或直肠全层脱出肛外为主要表现的疾病 12.12 奶癣 infantile eczema 以哺乳期婴儿面部出现的湿性或干性皮疹 ,破后出现点状糜烂.渗液.结痂并伴剧烈瘙痒为主要表 现的皮肤病
+
+--- 第 17 页 ---
+GB/T 42467.7-2023
+参 考 文 献
+[1] GB/T 10112- 2019 术语工作 原则与方法 [2] GB/T 15237.1一2000 术语工作 词汇 笫1部分:理论与应用 [3] GB/T 15657-2021 中医病证分类与代码 [4] GB/T 16785-2012 术语工作 概念和术语的协调 [5] GB/T 20001.1-2001 标准编写规则 笫1部分:术语 [6] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词[M].北京:科学出版 社,2004. [7] 李经纬 ,区永欣 ,余瀛鳌 ,等.中医大辞典 [M].北京:人民卫生出版社 ,1995. [8] 吴兰成.中医药学主题词表[M].北京:中医古籍出版社 ,1996. [9] 李振吉.中医药常用名词术语辞典[M].北京:中国中医药出版社 ,2001. [10] 中国大百科全书.传统医学卷编委会.中国大百科全书:传统医学卷[M].北京:中国大百科 全书出版社1992. [11] 中国医学百科全书.中医学编辑委员会.中国医学百科全书:中医学[A].上海:上海科学技 术出版社,1997. [12] 姚乃礼.中医症状鉴别诊断学[M].北京:人民卫生出版社 ,2000. [13] 壬萍芬.中医儿科学[M].上海:上海科学技术出版社 ,1997. [14] 苏树蓉.中医儿科学[M].北京:人民卫生出版社.2003. [15] 汪受传.中医儿科学[M].北京:中国中医药出版社 ,2002. [16] 壬永炎 ,壬庆文.今月中医儿科[M].北京:人民卫生出版社 ,2000. [17] 赵霞 ,李新民.中医儿科学[M].北京:中国中医药出版社 ,2021. [18] 金魁和.汉英医学大词典:笫 2版[M].北京:人民卫生出版社,2004. [19] Nigel Wiseman, Feng Ye. 实用英文中医辞典:英文笫 2 版 [M]. 北京:人民卫生出版 社 ,2002. [20] 方廷钰 ,陈锋 ,王梦琼 ,等.新汊英中医学词典[M].北京:中国医药科技出版社 ,2003. [21] 谢竹藩.中医药常用名词术语英译[M].北京:中国中医药出版社 ,2004. [22] 北京外国语学院英语系《汉英词典》编写组.汉英词典[M].北京:商务印书馆,1978. C [23] 欧明.汊英中医辞典[M].广州:广东科技出版社.1986. [24] 原一祥 ,任继学 ,黄龙 ,等.汊英双解中医大辞典[M].北京:人民卫生出版社 ,1997. [25] 谢竹藩 ,楼之岑 ,黄孝楷.汉英中医药分类辞典[M].北京:新世界出版社,1994. [26] 北京中医药大学.汊英中医药学词典[M].北京:中医古籍出版社,1994. [27] 湖北中医学院《汊英中医药分类词典》编委会.汉英中医药分类词典:计算机词库范本 [M].北京:科学出版社,1996. [28] 李照国.简明汊英中医词典[M].上海:上海科学技术出版社 ,2002. [29] 王晓鹰 ,章宜华.汉英医学词典[M].北京:外语教学与研究出版社 ,2003. [30] 世界中医药学会联合会.中医基本名词术语中英对照国际标准[M].北京:人民卫生出版 社 ,2008. [31] 全国科学技术名词审定委员会中医药学名词审定委员会.中医药学名词:内科学 妇科学 儿 科学[M].北京:科学出版社 ,2011. 13
+
+--- 第 18 页 ---
+GB/T 42467.7-2023
+[32] 朱建平 ,蔡永敏,黄涛 ,等.中医名词考证与规范:1-5 卷 [M]. 上海:上海科学技术出版 社 ,2020. [33] World Health Organization Western Pacific Region. WHIO International Standard Termi- nologies 0n Traditional Medicine in the Western Pacific Region [ M]. Manila: World Health Organization , 2007. [34] WHO ICD 11 Supplementary chapter traditional medicine conditions- Module 工
+
+--- 第 19 页 ---
+GB/I' 42467.7-2023
+索 引
+汉语拼音索引
+白喉
+肌肉软 积滞 急惊风 解颅 惊风 惊瘸 颈硬
+齿迟 赤游丹 虫积 虫瘢 抽动障碍
+12.6 8.2 8.4.1
+客忤 口疳 口软
+8.6 7.9.7 12.3.2
+呆小病 顿陔
+鹅口疮 儿童多动综合征
+立迟
+麻疹 慢惊风
+发迟 肺疳 肺炎喘嗽 风瘸 风疹
+奶麻 奶癣
+千疳 肝疳 疳积 疳气 疳证 疳肿胀 佝偻病
+7.9.3 7.9.5.1
+脾疳
+脐疮 脐风 脐湿 脐突 脐血 脐肿
+寒性哮喘 蛔厥
+
+--- 第 20 页 ---
+GB/I' 42467.7-2023
+小儿痢疾 小儿淋证 小儿麻痹症 小儿囊虫病 小儿蛲虫病 小儿内伤咳嗽 小儿尿频 小儿尿浊 小儿眍吐 小儿气厥 小儿热厥 小儿乳蛾 小儿食厥 小儿暑温 小儿水肿 小儿丝虫病 小儿痰厥 小儿绦虫病 小儿脱肛 小儿脱证 小儿外感咳嗽 小儿痿病 小儿哮喘 小儿泄泻 小儿心悸 小儿血厥 小儿血吸虫病 小儿厌食 小儿阳水 小儿遗尿 小儿疫毒痢 小儿阴水 小儿疰夏 小儿紫癜 心疳 新生儿肺炎 行迟 性早熟
+5.10 9.3 5.9 11.10 11.4
+热性哮喘 肉硬
+6.4.1 4.15.4
+肾疳 手软 手硬 水痘
+7.9.5.5 12.3.3
+胎肥 胎寒 胎黄 胎怯 胎热 痰瘤 夭花 头项软 臀红
+10.2.6 11.6 12.11
+五迟 五软 五硬 五脏疳
+11.8 7.7 9.1.1
+夏季热 小儿便秘 小儿痴呆 小儿癫瘤 小儿腹痛 小儿感冒 小儿钩虫病 小儿寒厥 小儿蛔虫病 小儿姜片虫病 小儿厥证 小儿咳嗽 小儿口疮 小儿烂喉丹痧 15
+12.8 7.6 12.5 8.4
+9.1.2 12.9 10.1
+7.9.5.3 4.14
+10.2.4 11.1
+11.7 10.2 6.2
+牙疳 眼疳 腰硬
+7.9.8 7.9.6 4.15.5
+
+--- 第 21 页 ---
+GB/I' 42467.7-2023
+夜啼 瘀血瘤 语迟
+小儿疫毒痢 小儿姜片虫病 小儿烂喉丹痧 小儿热厥 小儿哮喘 小儿疰夏 小儿绦虫病 小儿脱肛 小儿脱证 小儿麻痹症 小儿淋证 小儿厥证 小儿紫癜 小儿暑温 小儿遗尿 小儿蛲虫病 小儿蛔虫病 小儿痢疾 小儿寒厥 小儿感冒 小儿腹痛 小儿痴呆 小儿痿病 小儿痰厥 小儿癫瘤 小儿囊虫病
+5.5 10.2.3 6.4
+痄腮 中医儿科学 走马疳 足软 足硬
+12.9 11.6 12.11 10.3 5.9 9.3
+汉语笔画索引
+9.4 11.4 11.1 5.10 10.2.4
+画
+儿童多动综合征
+佃
+千疳 口软 口疳 小儿口疮 小儿内伤咳嗽 小儿气厥 小儿心悸 小儿水肿 小儿外感咳嗽 小儿丝虫病 小儿厌食 小儿血吸虫病 小儿血厥 小儿阳水 小儿阴水 小儿呕吐 小儿尿浊 小儿尿频 小儿乳蛾 小儿泄泻 g 小儿咳嗽 小儿钩虫病 小儿便秘 小儿食厥
+7.9.3 12.3.2 7.9.7 7.2 6.2.2 10.2.1 8.1
+12.5 12.10 10.2.6 8.4
+囤
+天花 五迟 五软 五脏疳 五硬 牙疳 中医儿科学 手软 手硬 风疹 风瘤 心疳 水痘
+5.13 12.2 12.3 7.9.5 4.15 7.9.8
+11.9 7.7 11.8 10.2.5 9.1.1
+7.5 6.2 11.5 7.6
+7.9.5.3 5.4
+五 画
+白喉
+
+--- 第 22 页 ---
+GB/I' 42467.7-2023
+立迟 头项软 奶麻 奶癣 发迟
+12.2.1 12.3.1 5.2 12.12 12.2.4
+热性哮喘 顿咳 积滞 脐风 脐血 脐肿 脐疮 脐突 脐湿 疳气 疳证 疳肿胀 疳积 痄腮
+虫积 虫瘢 肉硬 行迟 肌肉软
+4.15.4 12.2.2 12.3.5
+7.9.2 7.9 7.9.4
+七 画
+走马疳 赤游丹 呆小病 足软 足硬 佝偻病 肝疳
+十一画
+12.4 12.3.4
+眼疳 麻疹 惊风 惊瘸 颈硬
+画
+十二画
+抽动障碍 齿迟 肾疳 肺炎喘嗽 肺疳 夜啼 性早熟
+蛔厥 鹅口疮 脾疳 寒性哮喘
+12.2.3 7.9.5.5
+十三画
+腰硬 解颅 瘀血瘤 痰瘤 新生儿肺炎
+4.15.5 12.6 8.4.4
+九 画
+胎肥 胎怯 胎热 胎黄 胎寒 急惊风 客忤 语迟
+十四画
+慢惊风
+十七画
+臀红
+夏季热 18
+
+--- 第 23 页 ---
+GB/I' 42467.7-2023
+英文对应词索引
+acule infanlile convulsion
+Children s hyperkinesis syndrome cold asthma Crelinism
+8.5 6.4.2 12.4
+diaper dermatitis diphtheria
+eye ga disease
+fetal debility five developmental delays five infanl [laccidily five infant limpness five infant stifness [ive relardations [laccidity O[ foot [laccidity Of hand [laccidily Of mastication [laccidily Of muscle [laccidily Of neck fright epilepsy fright seizure
+12.2 12.3 12.3 4.15
+12.2 12.3.4 12.3.3 12.3.2 12.3.5 12.3.1 8.4.1 8.4.1
+gan disease gan disease O[ [ive rang-viscera gan disease with edema and abdominal distention gan disease with food stagnation gingival gan disease
+7.9 7.9.5 7.9.4 7.9.1
+hearl gan disease heat asthma
+7.9.5.3 6.4.1
+infantile abdominal pain
+
+--- 第 24 页 ---
+GB/I' 42467.7-2023
+infanlile ancylostomiasis infantile anorexia infantile ascariasis infantile asthma infanlile blood syncope infanlile cold syncope infantile collapse infantile common cold infantile constipalion infantile convulsion infanlile cough infantile crapulent syncope infanlile cysticercosis infantile dementia infantile diarrhea infanlile dysentery infantile eCzema ifantile edema infantile endogenous cough infantile enuresis infantile epilepsy infantile exogenous cough infantile [asciolopsiasis infanlile [ilariasis infantile [laccidity infantile [requent urination infanlile [ulminant dysentery infanlile heat syncope infantile malnulrition infantile oral ulcer infantile Oxyuriasis infantile palpitation infantile paralysis infantile phlegm syncope infanlile proctoptosis infanlile purpura infantile qi syncope infantile scarlel [ever infanlile schistosomiasis infantile strangury infantile summerheal warm disease infanlile syncope infanlile taeniasis infantile tonsillitis
+10.2.5 10.2.4 10.3 6.1
+10.2.2 11.10 12.5
+5.10 12.12 9.1
+11.7 11.9 12.10 9.2 5.11 10.2.3 7.9 7.2 11.4 8.1
+5.9 10.2.6 12.11 10.1
+11.8 9.3 5.8
+
+--- 第 25 页 ---
+GB/I' 42467.7-2023
+infantile urinary turbidity infantile vomiting infantile yang edema infantile yin edema
+7.3 9.1.1 9.1.2
+kidney gan disease
+liver gan disease lung gan disease
+7.9.5.1 7.9.5.2
+metopism mild San disease IUIDS
+12.6 7.9.2 5.6
+neonatal adiposis neonalal Cold
+4.6 4.5 4.2 4.14
+neonalal [ever
+neonatal jaundice neonatal pneumonia night crying 101a
+oral gan disease
+parasitic ahdominal mass parasitic amassment pediatrics 0[ traditional Chinese medicine phlegm epilepsy pneumonia with dyspneic cough poliomyelitis
+recurrent infanlile convulsion
+8.2.2 12.2.4 12.2.5 12.2.1 12.2.3
+retardalion in hair growth retardalion in speaking retardation in standing relardation in tooth eruption
+
+--- 第 26 页 ---
+GB/I' 42467.7-2023
+relardalion in walking rickels roscola ifanlum rubella
+12.2.2 12.1 5.2
+severe gan disease sexual prematurity smallpox Spleen ga disease stagnation O[ food stalic blood epilepsy stif[ [oot sliff hand stif[ Ioin sliff Iuscle slif[ neck sudden frightening in infanl Summer [ever Summer non-acclimalization in infant Syncope due [0 ascariasis
+7.9.3 12.7 5.13 7.9.5.4 7.8 8.4.4
+4.15.2 4.15.1 4.15.5 4.15.4 4.15.3 8.6 12.8 12.9 11.2
+ICMI pedialrics ID fCfanus Iconalorum
+thrush fic disorders traditional Chinese pedialrics
+umbilical bleeding umbilical dampness umbilical hernia umbilical sore umbilical swelling
+4.9 4.13 4.10 4.11
+wandering erysipelas whooping coush wind epilepsy
